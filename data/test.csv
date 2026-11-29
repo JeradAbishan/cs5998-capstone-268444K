@@ -1,0 +1,101 @@
+query_id,question,label,label_status,empirical_label,source_id,scenario_id,split,domain,topic
+Q-003c28dc49,What evidence of a new safety risk would justify an interim change before the existing custody order is reviewed?,Hybrid,provisional_heuristic,,L4644.1,S-9955d95c,test,family,child custody and adoption
+Q-04b9d61276,What is interim guardianship of a grandchild?,BM25,provisional_heuristic,,L3335.1,S-2bcfa1e8,test,family,child custody and adoption
+Q-05d3cc4210,What is an interlocutory partition decree's effect on tenancy?,BM25,provisional_heuristic,,L2959.1,S-9e13d73f,test,property,residential tenancy
+Q-06dd5e239d,Could someone occupying under an informal lease claim compensation for improvements made in good faith?,Hybrid,provisional_heuristic,,L3037.1,S-223886c1,test,property,residential tenancy
+Q-07352f7749,What parts of the Rent Act cover tender or deposit of rent and defending an ejectment claim after a disputed transfer?,Hierarchical,provisional_heuristic,,L2977.1,S-363f044c,test,property,residential tenancy
+Q-076ee568ca,"Where in the Rent Act are withdrawal of services, pressure to leave and the remedies for each dealt with?",Hierarchical,provisional_heuristic,,L2915.1,S-c0643992,test,property,residential tenancy
+Q-09423f653e,"I got a full month's warning, but it ends mid-month. Do I have to move on that date?",Dense,provisional_heuristic,,L3038.1,S-65e850e6,test,property,residential tenancy
+Q-0bb1ae52c2,"Our school needs a decision this week. Where in the custody procedure can I find the notice rules, temporary direction and final order?",Hierarchical,provisional_heuristic,,L0733.1,S-c0d8664b,test,family,child custody and adoption
+Q-0c9093521e,Does an interlocutory partition decree end my tenancy or just change the person entitled to the rent?,Hybrid,provisional_heuristic,,L2959.1,S-9e13d73f,test,property,residential tenancy
+Q-0e83ba8fb7,"The house I rent has been divided between its owners. Who gets my next payment, and do I have to leave?",Dense,provisional_heuristic,,L2959.1,S-9e13d73f,test,property,residential tenancy
+Q-1065438f2a,"In an adoption proceeding, at what point are consents checked, the child's welfare assessed and parental status changed?",Hierarchical,provisional_heuristic,,L3950.1,S-a57142ae,test,family,child custody and adoption
+Q-1416f942a3,Would a District Court petition or habeas corpus fit an ordinary disagreement about a child's home?,Hybrid,provisional_heuristic,,L0486.1,S-5b3d6f26,test,family,child custody and adoption
+Q-14891539a8,Which sections of the Rent Act concern repairs and loss of amenities?,BM25,provisional_heuristic,,L2964.1,S-8c2dd2a4,test,property,residential tenancy
+Q-165e5f051c,How would a probation report support my petition to adopt an orphaned relative?,Hybrid,provisional_heuristic,,L0676.1,S-ddb5e9e8,test,family,child custody and adoption
+Q-19ea7d66a5,Which parts of the vesting order and the tenancy judgment determine when the property changed hands and what happened to the letting?,Hierarchical,provisional_heuristic,,L3024.1,S-8fc8f8db,test,property,residential tenancy
+Q-1a28fc74dc,How can an existing custody order help a parent seeking return of a child taken abroad?,Hybrid,provisional_heuristic,,L1808.1,S-71bd2131,test,family,child custody and adoption
+Q-1ab6469447,Someone is keeping my child from me despite the existing order. Can I get a judge to act urgently?,Dense,provisional_heuristic,,L0442.1,S-11db0c9b,test,family,child custody and adoption
+Q-22dc55528b,Can we adopt a child we've raised for years without a parent's agreement?,Dense,provisional_heuristic,,L0523.1,S-5925df18,test,family,child custody and adoption
+Q-2ce42b735b,Could a section 21 deposit protect me from arrears when two co-owners each demand the same rent?,Hybrid,provisional_heuristic,,L2991.1,S-b7488387,test,property,residential tenancy
+Q-2cef962342,Where in the informal lease decisions do courts distinguish a defective lease from a claim for the value of improvements?,Hierarchical,provisional_heuristic,,L3037.1,S-223886c1,test,property,residential tenancy
+Q-2e2618240a,Can grandparents rely on school records to support an interim custody request if both parents are using drugs?,Hybrid,provisional_heuristic,,L3335.1,S-2bcfa1e8,test,family,child custody and adoption
+Q-305741207f,My niece has lost both parents. What will the court want to know before she can join our family permanently?,Dense,provisional_heuristic,,L0676.1,S-ddb5e9e8,test,family,child custody and adoption
+Q-32a5ef0177,Does a notice to quit have to follow the rental month's end date if the landlord gave a full month?,Hybrid,provisional_heuristic,,L3038.1,S-65e850e6,test,property,residential tenancy
+Q-3309d86602,Who is an authorised recipient of rent under section 21(1)?,BM25,provisional_heuristic,,L2953.1,S-ff888121,test,property,residential tenancy
+Q-34d5ae7960,How did Hassanally v. Cassim treat improvements under an informal lease?,BM25,provisional_heuristic,,L3037.1,S-223886c1,test,property,residential tenancy
+Q-41814d0f26,What status does section 39 of the Rent Act give Rent Board proceedings?,BM25,provisional_heuristic,,L3044.1,S-0a1c5898,test,property,residential tenancy
+Q-4960651789,"How do the Rent Act provisions on repairs, loss of services and proposed demolition fit together in one complaint?",Hierarchical,provisional_heuristic,,L2964.1,S-8c2dd2a4,test,property,residential tenancy
+Q-4a42209d9e,I pay every month in cash but my landlord won't give me a receipt. How do I prove I've paid?,Dense,provisional_heuristic,,L2953.1,S-ff888121,test,property,residential tenancy
+Q-4d6af193b4,What is an application to vary a custody order?,BM25,provisional_heuristic,,L4644.1,S-9955d95c,test,family,child custody and adoption
+Q-4dad829e01,"If we adopt, when do we legally become the child's parents and how do the records change?",Dense,provisional_heuristic,,L3950.1,S-a57142ae,test,family,child custody and adoption
+Q-4efcda196f,Where do the Rent Act and Evidence Ordinance deal with the link to the premises and the documents needed to prove the conviction?,Hierarchical,provisional_heuristic,,L2978.1,S-33a7f0b1,test,property,residential tenancy
+Q-4f5afacb5a,"In Sabapathipillai v. Ramapillai, where does the court discuss the purchaser's notice and the tenant's conduct after it?",Hierarchical,provisional_heuristic,,L3042.1,S-39983b10,test,property,residential tenancy
+Q-5153145e15,Our deed predates the adoption. Does its reference to children overcome the section 6(3) proviso?,Hybrid,provisional_heuristic,,L0492.1,S-9fac0957,test,family,child custody and adoption
+Q-51f96ace7e,"My child needs to change schools, but the other parent objects. How can the school get a clear decision?",Dense,provisional_heuristic,,L0733.1,S-c0d8664b,test,family,child custody and adoption
+Q-52d6df68a2,"Which parts of the matrimonial procedure cover temporary care, proof of the children's expenses and enforcement before trial?",Hierarchical,provisional_heuristic,,L3970.1,S-5d50451f,test,family,child custody and adoption
+Q-57347ee811,Which adoption provision concerns a de facto adoption without parental consent?,BM25,provisional_heuristic,,L0523.1,S-5925df18,test,family,child custody and adoption
+Q-57ff70c372,I paid to improve the house I rented on a handshake. Can I get anything back when I leave?,Dense,provisional_heuristic,,L3037.1,S-223886c1,test,property,residential tenancy
+Q-588c2f517e,Can I pay an authorised person under section 21 after the landlord repeatedly refuses to issue rent receipts?,Hybrid,provisional_heuristic,,L2953.1,S-ff888121,test,property,residential tenancy
+Q-589bfeacfd,Could proof of tender help me resist section 22 ejectment while the new owner's right to collect rent is disputed?,Hybrid,provisional_heuristic,,L2977.1,S-363f044c,test,property,residential tenancy
+Q-5bf0b1026a,What rule about an adopted child's inheritance was considered in Ghouse v. Ghouse?,BM25,provisional_heuristic,,L3196.1,S-1dd0241d,test,family,child custody and adoption
+Q-5cf3124a19,My child lives with my former partner. How can we set regular times when I can see them?,Dense,provisional_heuristic,,L4573.1,S-fb4e250d,test,family,child custody and adoption
+Q-6020887155,Where does section 21 of the Rent Act provide for rent deposits?,BM25,provisional_heuristic,,L2991.1,S-b7488387,test,property,residential tenancy
+Q-60659fef3c,A family deed was signed before we adopted our daughter. Can she receive anything under it?,Dense,provisional_heuristic,,L0492.1,S-9fac0957,test,family,child custody and adoption
+Q-616bf3e187,What is an interim custody order?,BM25,provisional_heuristic,,L3970.1,S-5d50451f,test,family,child custody and adoption
+Q-635a054844,What services does section 15 of the Rent Act protect?,BM25,provisional_heuristic,,L2915.1,S-c0643992,test,property,residential tenancy
+Q-655592a3d4,"Which parts of the guardianship process cover evidence from grandparents, an urgent placement and review if the parents recover?",Hierarchical,provisional_heuristic,,L3335.1,S-2bcfa1e8,test,family,child custody and adoption
+Q-664e4329a0,Which court can issue directions about a school transfer during a custody dispute?,BM25,provisional_heuristic,,L0733.1,S-c0d8664b,test,family,child custody and adoption
+Q-6a82e410cb,We disagree about where our child lives. Where do we file the case?,Dense,provisional_heuristic,,L0486.1,S-5b3d6f26,test,family,child custody and adoption
+Q-6ae02a4e2e,How would an adoption order affect my share under Muslim intestate succession when my adoptive parent left no will?,Hybrid,provisional_heuristic,,L3196.1,S-1dd0241d,test,family,child custody and adoption
+Q-6bc1cb9f2a,Which parts of the monthly tenancy decisions explain the traditional expiry date and the later approach to a full month's notice?,Hierarchical,provisional_heuristic,,L3038.1,S-65e850e6,test,property,residential tenancy
+Q-74a6f36d4f,Two owners want the same month's rent. Whom do I pay?,Dense,provisional_heuristic,,L2991.1,S-b7488387,test,property,residential tenancy
+Q-7723e1073f,What Sri Lankan procedure concerns international parental child abduction?,BM25,provisional_heuristic,,L1808.1,S-71bd2131,test,family,child custody and adoption
+Q-77b0b36313,What protection from ejectment does section 22 of the Rent Act provide?,BM25,provisional_heuristic,,L2977.1,S-363f044c,test,property,residential tenancy
+Q-7a5d60225a,What evidence of the child's best interests would support an interim school-transfer direction?,Hybrid,provisional_heuristic,,L0733.1,S-c0d8664b,test,family,child custody and adoption
+Q-7f2cbbf4f1,A buyer denies I'm the tenant and won't take my rent. How can I keep my home while the sale is disputed?,Dense,provisional_heuristic,,L2977.1,S-363f044c,test,property,residential tenancy
+Q-80c9f576dd,Where do the partition and tenancy authorities distinguish a change of landlord from the grounds for ending occupation?,Hierarchical,provisional_heuristic,,L2959.1,S-9e13d73f,test,property,residential tenancy
+Q-81b885ada3,Where in the jurisdiction and procedure rules can I identify the custody court and the papers it expects with a petition?,Hierarchical,provisional_heuristic,,L0486.1,S-5b3d6f26,test,family,child custody and adoption
+Q-831262eec3,"When I read the adoption provision alongside the family deed, which dates and wording should I check to see who benefits?",Hierarchical,provisional_heuristic,,L0492.1,S-9fac0957,test,family,child custody and adoption
+Q-836df0ba80,"If a Rent Board hearing counts as judicial proceedings, how does that affect a witness who gives false evidence?",Hybrid,provisional_heuristic,,L3044.1,S-0a1c5898,test,property,residential tenancy
+Q-8604fce05e,Which court hears a relative's petition for an adoption order?,BM25,provisional_heuristic,,L0676.1,S-ddb5e9e8,test,family,child custody and adoption
+Q-861249a4cf,"Where in the rules for parental access should I look for the initial application, the welfare inquiry and enforcement of a visiting schedule?",Hierarchical,provisional_heuristic,,L4573.1,S-fb4e250d,test,family,child custody and adoption
+Q-86ff60504a,Can a landlord establish section 22(1)(d) ejectment by describing a conviction without producing the record?,Hybrid,provisional_heuristic,,L2978.1,S-33a7f0b1,test,property,residential tenancy
+Q-8734c5d079,How does the two-year period matter to a section 8 application when consent is missing?,Hybrid,provisional_heuristic,,L0523.1,S-5925df18,test,family,child custody and adoption
+Q-8a58024da1,Which statute governs an adoption order in Sri Lanka?,BM25,provisional_heuristic,,L3950.1,S-a57142ae,test,family,child custody and adoption
+Q-8b78d70e02,Can I seek repairs under section 13 if my landlord is withholding them while trying to demolish the building?,Hybrid,provisional_heuristic,,L2964.1,S-8c2dd2a4,test,property,residential tenancy
+Q-8f91f6c671,Can an interim custody application also address school expenses before the divorce trial?,Hybrid,provisional_heuristic,,L3970.1,S-5d50451f,test,family,child custody and adoption
+Q-953ad1f46e,"I'm preparing for a Rent Board hearing. Where does section 39 address public access, the board members and evidence given there?",Hierarchical,provisional_heuristic,,L3044.1,S-0a1c5898,test,property,residential tenancy
+Q-9558a9f8ef,"Which stages of a relative's adoption application cover guardian consent, interim care and updating records after the order?",Hierarchical,provisional_heuristic,,L0676.1,S-ddb5e9e8,test,family,child custody and adoption
+Q-969968f2f2,Which court has original custody jurisdiction under the Judicature Act reforms?,BM25,provisional_heuristic,,L0486.1,S-5b3d6f26,test,family,child custody and adoption
+Q-96f1e1edc3,How does Ghouse v. Ghouse connect the adoption order with the rules used to distribute an intestate Muslim estate?,Hierarchical,provisional_heuristic,,L3196.1,S-1dd0241d,test,family,child custody and adoption
+Q-9977479e67,What is habeas corpus in a child custody dispute?,BM25,provisional_heuristic,,L0442.1,S-11db0c9b,test,family,child custody and adoption
+Q-9b5ca488a7,What does reasonable access mean for a non-custodial parent?,BM25,provisional_heuristic,,L4573.1,S-fb4e250d,test,family,child custody and adoption
+Q-9e638764bf,I stayed on after the buyer's letter but paid nothing and signed nothing. Could that amount to attornment?,Hybrid,provisional_heuristic,,L3042.1,S-39983b10,test,property,residential tenancy
+Q-9ea7830461,What does attornment mean when rented premises are sold?,BM25,provisional_heuristic,,L3042.1,S-39983b10,test,property,residential tenancy
+Q-9f14767d09,Could a non-custodial parent ask for set visiting days if informal contact keeps breaking down?,Hybrid,provisional_heuristic,,L4573.1,S-fb4e250d,test,family,child custody and adoption
+Q-a07d650797,My landlord cut off the water to make me leave. Who can order it turned back on?,Dense,provisional_heuristic,,L2915.1,S-c0643992,test,property,residential tenancy
+Q-a0a095f69f,A bank has taken over the house I rent. Do I keep the same protections?,Dense,provisional_heuristic,,L3024.1,S-8fc8f8db,test,property,residential tenancy
+Q-a193fbc3a8,Does the Rent Act still cover my home after a vesting order in favour of the Ceylon State Mortgage Bank?,Hybrid,provisional_heuristic,,L3024.1,S-8fc8f8db,test,property,residential tenancy
+Q-acd8159d73,What is a vesting order under section 70C(3) of the Ceylon State Mortgage Bank legislation?,BM25,provisional_heuristic,,L3024.1,S-8fc8f8db,test,property,residential tenancy
+Q-add15b95ee,My child's other parent took them overseas without telling me. Who can help bring them back?,Dense,provisional_heuristic,,L1808.1,S-71bd2131,test,family,child custody and adoption
+Q-afabfec6e5,"When does habeas corpus address a child's detention, and when should I ask the District Court to change its order?",Hybrid,provisional_heuristic,,L0442.1,S-11db0c9b,test,family,child custody and adoption
+Q-b17e7b69cf,What expiry rule for a notice to quit was considered in Loku Menika v. Charles Sinno?,BM25,provisional_heuristic,,L3038.1,S-65e850e6,test,property,residential tenancy
+Q-bd20fa6acf,How would section 15 apply if the landlord switched off the water to pressure us into leaving?,Hybrid,provisional_heuristic,,L2915.1,S-c0643992,test,property,residential tenancy
+Q-bd7cd8c985,The owner wants to demolish our building and has let everything break down. Can we make the owner put it right?,Dense,provisional_heuristic,,L2964.1,S-8c2dd2a4,test,property,residential tenancy
+Q-bfab2cb338,"Where in the adoption rules are the period of care, the welfare inquiry and the discretion to dispense with consent dealt with?",Hierarchical,provisional_heuristic,,L0523.1,S-5925df18,test,family,child custody and adoption
+Q-c4fad07998,Whose consent would the Adoption of Children Ordinance require before our parental rights are recorded?,Hybrid,provisional_heuristic,,L3950.1,S-a57142ae,test,family,child custody and adoption
+Q-c9e8a24738,"Where in the writ procedure should I look for the affidavit, evidence of danger and limits where a custody order already exists?",Hierarchical,provisional_heuristic,,L0442.1,S-11db0c9b,test,family,child custody and adoption
+Q-cec8eb5d22,My child no longer feels safe staying with their father. How can I ask for the arrangements to change quickly?,Dense,provisional_heuristic,,L4644.1,S-9955d95c,test,family,child custody and adoption
+Q-cedef55b01,"Both parents are struggling with drugs. Could the children stay with us, their grandparents, while their parents get help?",Dense,provisional_heuristic,,L3335.1,S-2bcfa1e8,test,family,child custody and adoption
+Q-d057875467,"My children were taken overseas. Where do I start, and which part of the return process involves the authorities there?",Hierarchical,provisional_heuristic,,L1808.1,S-71bd2131,test,family,child custody and adoption
+Q-de29ab3d39,My adoptive Muslim parents died without wills. How is my place in the family taken into account?,Dense,provisional_heuristic,,L3196.1,S-1dd0241d,test,family,child custody and adoption
+Q-df90b44e03,What ground for ejectment is set out in section 22(1)(d) of the Rent Act?,BM25,provisional_heuristic,,L2978.1,S-33a7f0b1,test,property,residential tenancy
+Q-e1aba5b108,My landlord says I was convicted of something and wants me out. Is saying it in court enough?,Dense,provisional_heuristic,,L2978.1,S-33a7f0b1,test,property,residential tenancy
+Q-e2aec1075a,"Is a Rent Board hearing open to people outside the dispute, and what happens if a witness lies?",Dense,provisional_heuristic,,L3044.1,S-0a1c5898,test,property,residential tenancy
+Q-e481d5b4b9,Our divorce hearing is months away. Who decides where the children stay and how their expenses are paid until then?,Dense,provisional_heuristic,,L3970.1,S-5d50451f,test,family,child custody and adoption
+Q-e843d8729d,Which parts of the rent payment rules let me use another recipient and keep proof if arrears are later alleged?,Hierarchical,provisional_heuristic,,L2953.1,S-ff888121,test,property,residential tenancy
+Q-e9bbe4f513,The buyer asked me to accept him as landlord. I stayed but never answered. What does my silence count for?,Dense,provisional_heuristic,,L3042.1,S-39983b10,test,property,residential tenancy
+Q-eeb79cd523,Which Rent Act provisions cover depositing disputed rent and relying on those payments if either owner claims arrears?,Hierarchical,provisional_heuristic,,L2991.1,S-b7488387,test,property,residential tenancy
+Q-f42137092e,What is the section 6(3) proviso on pre-adoption instruments?,BM25,provisional_heuristic,,L0492.1,S-9fac0957,test,family,child custody and adoption
+Q-fee078edb6,"Which parts of the custody procedure address urgent protection, evidence of changed conditions and a permanent change?",Hierarchical,provisional_heuristic,,L4644.1,S-9955d95c,test,family,child custody and adoption

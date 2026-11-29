@@ -1,0 +1,801 @@
+query_id,question,label,label_status,empirical_label,source_id,scenario_id,split,domain,topic
+Q-005d9588ca,Which parts of the Kandyan and Muslim divorce procedures would a couple compare to see how agreement is recorded and given effect?,Hierarchical,provisional_heuristic,,L4754.1,S-38a80ff5,train,family,divorce and separation
+Q-00a1b0fe1e,"Under section 2, what evidence of the children's expenses matters if their father no longer lives with us?",Hybrid,provisional_heuristic,,L4372.1,S-e14e476b,train,family,maintenance
+Q-010a22ba3e,What is a possessory action following dispossession?,BM25,provisional_heuristic,,L3871.1,S-5861bf67,train,property,land use and ownership
+Q-01199dc489,Our land case was dismissed because we didn't show that more than one of us owns it. What can we do now?,Dense,provisional_heuristic,,L2878.1,S-cab75523,train,property,partition
+Q-013763aabe,Which case on a married woman's land agreement is Grigoris v. Tillekeratne?,BM25,provisional_heuristic,,L2161.1,S-7789162c,train,family/property,matrimonial property
+Q-016bf011bd,What categories of inherited property does Thesawalamai distinguish?,BM25,provisional_heuristic,,L2118.1,S-f39e440a,train,family/property,succession and probate
+Q-027f541932,How did Sellathurai v. Anneledchumy treat a promise to retransfer dowry land?,BM25,provisional_heuristic,,L2511.1,S-896979f9,train,family/property,gifts
+Q-03756330f1,"How do the title-registration provisions handle claims, identification of shares and limits on further subdivision of a fragmented parcel?",Hierarchical,provisional_heuristic,,L3590.1,S-d5b853f3,train,property,land registration
+Q-03ac3132ba,What does section 48A of the Land Development Ordinance address?,BM25,provisional_heuristic,,L1938.1,S-2939ab61,train,family/property,matrimonial property
+Q-03d247d598,Their father moved out and I pay all the children's bills. How can I get him to contribute?,Dense,provisional_heuristic,,L4372.1,S-e14e476b,train,family,maintenance
+Q-03dfca7dcf,What is hotchpot under section 35 of the Matrimonial Rights and Inheritance Ordinance?,BM25,provisional_heuristic,,L3654.1,S-a9057ba4,train,family/property,succession and probate
+Q-0553c24bdc,Does the Prescription Ordinance affect older instalments even though my maintenance order is still in force?,Hybrid,provisional_heuristic,,L2705.1,S-5831264e,train,family,maintenance
+Q-0591d9ade3,What is separation a mensa et thoro?,BM25,provisional_heuristic,,L1454.1,S-8c5212db,train,family,divorce and separation
+Q-05ace239fa,What is the difference between damages and specific performance for a land sale?,BM25,provisional_heuristic,,L4057.1,S-c49d02fa,train,property,sales and conveyances
+Q-05d1556711,Does registration cure missing notarial formalities on an inter vivos donation of land?,Hybrid,provisional_heuristic,,L4222.1,S-1ca73fbe,train,property,gifts
+Q-0654f2031a,Which provisions should I consult to challenge the consent to a marital agreement and then apply for maintenance?,Hierarchical,provisional_heuristic,,L4463.1,S-08db6a9e,train,family,maintenance
+Q-0696d17f5f,Which Partition Law section governs substitution on death?,BM25,provisional_heuristic,,L2804.1,S-6d3da3cd,train,property,partition
+Q-06dcb9eda5,My share of the family land secures a loan. What happens to the lender's claim when the land is divided?,Dense,provisional_heuristic,,L2811.1,S-f5277203,train,property,partition
+Q-06ee0d396d,Where in the wills authorities can I find the rule on freedom of disposition and the limits relevant to an adulterous relationship?,Hierarchical,provisional_heuristic,,L3214.1,S-6ece7b64,train,family/property,succession and probate
+Q-070a840302,What is a plaint in a matrimonial action?,BM25,provisional_heuristic,,L4778.1,S-6a709f10,train,family,divorce and separation
+Q-074d658c06,What steps in the maintenance procedure cover proof of a child's new income and a decision on ending payments?,Hierarchical,provisional_heuristic,,L4540.1,S-67d969d4,train,family,maintenance
+Q-0784090dda,Which condominium plan identifies the unit being transferred?,BM25,provisional_heuristic,,L0907.1,S-ea848d9f,train,property,land use and ownership
+Q-07a04722d9,I think the magistrate got my payments wrong. Where can I challenge the decision and must I keep paying meanwhile?,Dense,provisional_heuristic,,L0354.1,S-805bb377,train,family,maintenance
+Q-084838788e,What part does the Quazi play when a husband gives notice of talaq?,Hybrid,provisional_heuristic,,L0895.1,S-8772294d,train,family,divorce and separation
+Q-0849dd9b77,"How do minimum lot size, planning approval and registration of the resulting parcels fit together before a subdivision sale?",Hierarchical,provisional_heuristic,,L3626.1,S-712c99c4,train,property,land use and ownership
+Q-0850a27c92,What is the partition court's duty to investigate title?,BM25,provisional_heuristic,,L3747.1,S-7f6b6f54,train,property,partition
+Q-08c1bf6379,I stayed on the plot while waiting to be paid for improvements. Can I be charged for that period?,Dense,provisional_heuristic,,L3746.1,S-6acc7d4a,train,property,partition
+Q-08f7772edf,What kind of promise was enforceable in Jayawickreme v. Amarasuriya?,BM25,provisional_heuristic,,L4280.1,S-fe6d18d3,train,property,gifts
+Q-0927bffb4e,"Which procedures deal with financial support and occupation of the family home, and what evidence does each require?",Hierarchical,provisional_heuristic,,L3707.1,S-21405aa0,train,family/property,matrimonial property
+Q-092cb0c393,How do the joint account terms affect a surviving spouse's claim if the estate also claims the balance?,Hybrid,provisional_heuristic,,L4053.1,S-3f832cda,train,family/property,matrimonial property
+Q-0978c406af,Can we make wills that work together after one of us dies?,Dense,provisional_heuristic,,L4665.1,S-a676857f,train,family/property,succession and probate
+Q-09978641e2,Which section of the Prevention of Frauds Ordinance concerns notarial wills?,BM25,provisional_heuristic,,L3691.1,S-bc1c0eb2,train,family/property,succession and probate
+Q-09af77c7b6,What payment direction does section 7 of the Maintenance Act cover?,BM25,provisional_heuristic,,L0370.1,S-a00ad2b1,train,family,maintenance
+Q-09db8d0126,I put property in my spouse's name but never meant to give it away. Can I get it back?,Dense,provisional_heuristic,,L0169.1,S-f8a88484,train,family/property,matrimonial property
+Q-0a00bc8731,My brothers say the family land must go to sons. Does it matter how our parents acquired it?,Dense,provisional_heuristic,,L2118.1,S-f39e440a,train,family/property,succession and probate
+Q-0a21395ba9,Our flats stand on land granted by the State. How do we get a separate title for each apartment?,Dense,provisional_heuristic,,L3619.1,S-ad4ea25f,train,property,land registration
+Q-0bb8839440,What do we do after my husband says he has pronounced the divorce?,Dense,provisional_heuristic,,L0895.1,S-8772294d,train,family,divorce and separation
+Q-0bcaaaf39e,Can I change one gift without replacing my whole will?,Dense,provisional_heuristic,,L4647.1,S-09eb202e,train,family/property,succession and probate
+Q-0be3a5c308,How do I answer a section 83 trust claim when the seller also alleges the price amounted to laesio enormis?,Hybrid,provisional_heuristic,,L2452.1,S-19fb698d,train,property,sales and conveyances
+Q-0c6cde83dc,What does section 2(1) of the Partition Law require about common ownership?,BM25,provisional_heuristic,,L2878.1,S-cab75523,train,property,partition
+Q-0cb3558da1,I learned I was divorced only after the court made the order. How can I show that nobody notified me?,Dense,provisional_heuristic,,L3779.1,S-2db76d99,train,family,divorce and separation
+Q-0d2df73328,"An estate beneficiary is accused of killing the deceased. Which rules establish exclusion, and which say where the excluded share goes?",Hierarchical,provisional_heuristic,,L3213.1,S-d4b0c6fe,train,family/property,succession and probate
+Q-0d5f5a50e2,Where do the testamentary procedure rules distinguish settling the estate from deciding a contested claim to ownership of one asset?,Hierarchical,provisional_heuristic,,L3257.1,S-b22acffb,train,family/property,succession and probate
+Q-0d6406cfe7,Family land was sold by the person who held it before me. Is there a way for the next family beneficiary to buy it back?,Dense,provisional_heuristic,,L3469.1,S-bff8da7b,train,property,sales and conveyances
+Q-0d6fe4576a,Can I succeed in rei vindicatio without having lived in the house if the occupier cannot show a better title?,Hybrid,provisional_heuristic,,L3861.1,S-eb45df79,train,property,land use and ownership
+Q-0ddb2c5385,"Which legal sources would I consult separately for an interest in the harvest, proof of contributions and a maintenance order?",Hierarchical,provisional_heuristic,,L3962.1,S-5b4aaa21,train,family,maintenance
+Q-0ec9b1f249,"Follow a lender's security through a partition. When is it disclosed, when can the lender appear and where is it reflected in the decree?",Hierarchical,provisional_heuristic,,L2811.1,S-f5277203,train,property,partition
+Q-0edff883d0,What is delivery of possession under section 52 of the Partition Law?,BM25,provisional_heuristic,,L3026.1,S-170d5842,train,property,partition
+Q-0f8012eef5,Which registration provision addresses priority on a double sale?,BM25,provisional_heuristic,,L3637.1,S-30e74b02,train,property,land registration
+Q-0f8ee62319,Could failure to investigate title justify appealing an interlocutory partition decree?,Hybrid,provisional_heuristic,,L3747.1,S-7f6b6f54,train,property,partition
+Q-0fe24df77e,The surveyor measured a different piece of land from the one in our claim. Can the judge still divide it?,Dense,provisional_heuristic,,L2785.1,S-40a53766,train,property,partition
+Q-100fabac99,Someone says the signature on the will is fake. Must we prove who signed it as strictly as in a criminal case?,Dense,provisional_heuristic,,L3259.1,S-924fb802,train,family/property,succession and probate
+Q-101b7b3cf0,A road reservation appears on my survey. Which local and road authority records would confirm the line before I pay for the plot?,Hierarchical,provisional_heuristic,,L0914.1,S-2cebf4c5,train,property,land use and ownership
+Q-104057b0dc,What could I seek under the Maintenance Act if my spouse has stopped paying and is also excluding me from our home?,Hybrid,provisional_heuristic,,L3707.1,S-21405aa0,train,family/property,matrimonial property
+Q-1152a41b49,Does section 597 affect where I file for divorce if I also need financial support?,Hybrid,provisional_heuristic,,L0136.1,S-b0b3dca1,train,family,divorce and separation
+Q-116b5525a8,How do the evidence rule on active confidence and the deed remedies apply from proving the adviser's influence to correcting the title?,Hierarchical,provisional_heuristic,,L4436.1,S-be35a3e3,train,property,gifts
+Q-11899acdd4,Several of us are still owed money more than a year after probate. Can we ask the court to act together?,Dense,provisional_heuristic,,L1547.1,S-df035dc5,train,family/property,succession and probate
+Q-11d3ae9cb4,What is a continuation folio under the Registration of Documents Ordinance?,BM25,provisional_heuristic,,L3635.1,S-23767e27,train,property,land registration
+Q-11fea1c0b9,Would registering my parcel under the Registration of Title Act reduce the need to reconstruct the deed chain for each mortgage?,Hybrid,provisional_heuristic,,L3628.1,S-82ce4af4,train,property,land registration
+Q-122fe2093d,The court decided the land appeal after my parent died and nobody told us. Can we ask to be heard?,Dense,provisional_heuristic,,L2804.1,S-6d3da3cd,train,property,partition
+Q-126aa5e889,A child's share was decided while nobody represented the child. Can the order be reviewed?,Dense,provisional_heuristic,,L2897.1,S-7dad7c8a,train,property,partition
+Q-128ac8a2b7,My spouse disputes who fathered a child born while we were married. What evidence would a court consider?,Dense,provisional_heuristic,,L1640.1,S-86965929,train,family,divorce and separation
+Q-129864e132,"We never married, but my partner is violent. Can I still ask a judge for protection?",Dense,provisional_heuristic,,L4043.1,S-886beba3,train,family,domestic protection
+Q-12c7f89070,The paper calls itself a gift but also makes me do something in return. How do we tell what kind of deal it is?,Dense,provisional_heuristic,,L4265.1,S-981dc586,train,property,gifts
+Q-12eab24b7a,What rule on restitution of a completed donation appears in Ammah v. Setupulle?,BM25,provisional_heuristic,,L4269.1,S-e93cc766,train,property,gifts
+Q-12ffbbad8c,How should a non-possessory mortgage be treated when another creditor seizes the secured property?,Hybrid,provisional_heuristic,,L1233.1,S-98f17aa1,train,property,mortgages
+Q-13363289dc,How can a certified survey plan help distinguish the corpus in the decree from the plot being occupied?,Hybrid,provisional_heuristic,,L2054.1,S-21bdab86,train,property,partition
+Q-136f4ca1e2,My cousin has quietly used one end of our common field for years. Does that alone make it hers?,Dense,provisional_heuristic,,L2911.1,S-2fce6202,train,property,prescription
+Q-13f6fe0b67,The owner became incapacitated after time began running. Does the clock stop?,Dense,provisional_heuristic,,L2698.1,S-ae427d6d,train,property,prescription
+Q-1465039799,Should I seek possession under section 52 or rely on the Civil Procedure Code if someone resists delivery of my allotment?,Hybrid,provisional_heuristic,,L3026.1,S-170d5842,train,property,partition
+Q-15159a1f2d,What is a preliminary issue under section 147 of the Civil Procedure Code?,BM25,provisional_heuristic,,L3505.1,S-70d9360f,train,property,gifts
+Q-156af6bb70,"How should the transfer clauses, any consideration and the evidence rules on written terms be examined to classify this document?",Hierarchical,provisional_heuristic,,L4265.1,S-981dc586,train,property,gifts
+Q-17116d48d8,"Where in the deed formalities should I check who must sign together, what the notary certifies and the effect of a defective signing?",Hierarchical,provisional_heuristic,,L3545.1,S-0ae720df,train,property,gifts
+Q-172017d439,Does section 2 allow a deed of gift to stand when the witnesses signed outside the donor's presence?,Hybrid,provisional_heuristic,,L3545.1,S-0ae720df,train,property,gifts
+Q-1757205e71,Which personal laws govern succession to land in Sri Lanka?,BM25,provisional_heuristic,,L3627.1,S-640d9734,train,family/property,succession and probate
+Q-17d2d26f61,Which case concerns payment to a minor legatee in Ratnayake v. Caspersz?,BM25,provisional_heuristic,,L3362.1,S-38d9a3fb,train,family/property,succession and probate
+Q-1801f84388,Can the extended family prove a resulting trust if both the deed and payment records point to me as buyer?,Hybrid,provisional_heuristic,,L3965.1,S-b6c3b05a,train,property,sales and conveyances
+Q-18462c129b,Could dependence on a relative have affected my mother's decision to give away her house?,Dense,provisional_heuristic,,L4272.1,S-8139b39b,train,property,gifts
+Q-18a24bc128,How can an adult applicant establish disability and dependence in a Maintenance Act claim?,Hybrid,provisional_heuristic,,L4374.1,S-86f73cbc,train,family,maintenance
+Q-18b348958d,How would a street-line certificate help me interpret a reservation marked on the survey plan?,Hybrid,provisional_heuristic,,L0914.1,S-2cebf4c5,train,property,land use and ownership
+Q-18bb965207,What is a sale with a pact to retransfer?,BM25,provisional_heuristic,,L1923.1,S-0518a46b,train,property,mortgages
+Q-18c9e3afea,What preliminary survey deposit does the Partition Law require?,BM25,provisional_heuristic,,L2789.1,S-9f65a7f0,train,property,partition
+Q-18eadcd827,My late husband wanted to take back a gift but never filed a case. Can I bring it after his death?,Dense,provisional_heuristic,,L4419.1,S-cc186f03,train,property,gifts
+Q-1982b4b3e3,"How do public notice, investigation of title and section 48 finality explain the reach of a partition judgment?",Hierarchical,provisional_heuristic,,L2780.1,S-85531d5a,train,property,partition
+Q-1a696c518b,Does an express renunciation in a Kandyan gift deed meet the section 5(1)(d) requirement?,Hybrid,provisional_heuristic,,L3530.1,S-894911b5,train,property,gifts
+Q-1aad2ed4c2,What does section 404 of the Civil Procedure Code cover on transfer of an interest?,BM25,provisional_heuristic,,L2020.1,S-426c5057,train,property,sales and conveyances
+Q-1aad88d0af,What does section 92 of the Evidence Ordinance say about written terms?,BM25,provisional_heuristic,,L2468.1,S-f091e9bc,train,property,land use and ownership
+Q-1acda1d153,What happens if the codicil changes one gift but does not expressly revoke the rest of my will?,Hybrid,provisional_heuristic,,L4647.1,S-09eb202e,train,family/property,succession and probate
+Q-1aff362965,"How do the mortgage and possession authorities treat discharge of the secured debt, reimbursement and a claim to retain the land?",Hierarchical,provisional_heuristic,,L4000.1,S-8db3a0a1,train,property,mortgages
+Q-1b08b9689f,"Which parts of the probate procedure address producing the will, evidence of destruction and objections before probate is granted?",Hierarchical,provisional_heuristic,,L3356.1,S-5621cb2f,train,family/property,succession and probate
+Q-1b0ddfac4b,Which Kandyan provision concerns revocability of a dowry gift?,BM25,provisional_heuristic,,L3536.1,S-4e8279e6,train,family/property,gifts
+Q-1b4d9c78f3,My husband stopped sending the amount a judge ordered after he went overseas. What records should I keep?,Dense,provisional_heuristic,,L4371.1,S-05edebc8,train,family,maintenance
+Q-1b675de5be,How do the registration rules allocate responsibility for linking folios and determine a purchaser's priority when the link is missing?,Hierarchical,provisional_heuristic,,L3598.1,S-16e65617,train,property,land registration
+Q-1bb18276c7,What is compensation for improvements under the Land Acquisition Act?,BM25,provisional_heuristic,,L2209.1,S-a41f6401,train,property,land use and ownership
+Q-1d1b3ae8ae,What should we look for in the wakf instrument and appointment rules to identify the trustee and resolve rival claims?,Hierarchical,provisional_heuristic,,L4579.1,S-b78ea871,train,family/property,succession and probate
+Q-1d6440951d,I have the court sale papers. How do I get from confirmation to actual possession if the old owner refuses to go?,Hierarchical,provisional_heuristic,,L2139.1,S-5792d401,train,property,land use and ownership
+Q-1db24ab060,How do the intestacy provisions on lifetime benefits and the children's shares work together when the estate is divided?,Hierarchical,provisional_heuristic,,L3654.1,S-a9057ba4,train,family/property,succession and probate
+Q-1db6745a0f,"If a mortgaged share becomes a separate lot, how should the mortgagee's interest appear in the partition proceedings?",Hybrid,provisional_heuristic,,L2811.1,S-f5277203,train,property,partition
+Q-1dbc83ce55,"Does leave to refile preserve my old partition plaint, or must I begin a new action and register it?",Hybrid,provisional_heuristic,,L3750.1,S-ef5c1106,train,property,partition
+Q-1e87e5d16c,How should I connect the survey and deed schedules with the dates of occupation before choosing a boundary remedy?,Hierarchical,provisional_heuristic,,L2069.1,S-e95dea59,train,property,land use and ownership
+Q-1f4272494b,I have receipts for years of council rates. Are those enough to show I was the person occupying the house?,Dense,provisional_heuristic,,L3067.1,S-5c93fd92,train,property,prescription
+Q-1fb30b3ce0,Can a beneficiary bring omitted receipts before the court after judicial settlement of the executor's account?,Hybrid,provisional_heuristic,,L1549.1,S-705c54cb,train,family/property,succession and probate
+Q-1fb4ad5f1f,Could a deed donating all my property include land I acquired only after the donation?,Hybrid,provisional_heuristic,,L4267.1,S-aa586d53,train,property,gifts
+Q-2043a54191,What did Jayasuriya v. Samaranayake say about revocation for ingratitude after the donor dies?,BM25,provisional_heuristic,,L4419.1,S-cc186f03,train,property,gifts
+Q-20484a36aa,"Which parts of the Maintenance Act deal with establishing default, attaching salary and directing future payments?",Hierarchical,provisional_heuristic,,L0391.1,S-e172f155,train,family,maintenance
+Q-2129cef71f,How can I check that the seller has not already sold the same field to someone else?,Dense,provisional_heuristic,,L3637.1,S-30e74b02,train,property,land registration
+Q-212fb80e73,Our family never recorded the deed but has occupied the land for years. Is the old paper useful at all?,Dense,provisional_heuristic,,L3587.1,S-35c2b435,train,property,land registration
+Q-2167701347,Can section 712 help me get an interim account if the executor may be concealing receipts?,Hybrid,provisional_heuristic,,L1544.1,S-3ad3bae1,train,family/property,succession and probate
+Q-22387a63d5,Can I amend my section 404 application to reflect a share bought after the action against the trespasser began?,Hybrid,provisional_heuristic,,L2020.1,S-426c5057,train,property,sales and conveyances
+Q-227ee58b0e,What is a donatio propter nuptias?,BM25,provisional_heuristic,,L3523.1,S-51f20e64,train,property,gifts
+Q-22c1dc2bb8,A parcel listed in my father's estate belongs to me. How do I get ownership decided?,Dense,provisional_heuristic,,L3257.1,S-b22acffb,train,family/property,succession and probate
+Q-2347d82b35,Does section 7 protect my earlier registered mortgage against a purchaser at a later Fiscal's sale?,Hybrid,provisional_heuristic,,L3583.1,S-901644ea,train,property,mortgages
+Q-23935202ab,Could section 7 give a prospective fidei commissary a right to buy back land already sold by the fiduciary?,Hybrid,provisional_heuristic,,L3469.1,S-bff8da7b,train,property,sales and conveyances
+Q-23c6e9bc87,We've agreed on the boundary lines. How do we get from the surveyor's plan to a registered lot for each former co-owner?,Hierarchical,provisional_heuristic,,L4312.1,S-e5e3c44d,train,property,partition
+Q-24bddf92e7,Does section 34 apply once a search beyond the tenth degree produces no heir?,Hybrid,provisional_heuristic,,L3185.1,S-e52ae5a9,train,family/property,succession and probate
+Q-24d20308a2,How do the registration provisions for wills and later deeds affect the beneficiary's claim against a purchaser from the heirs?,Hierarchical,provisional_heuristic,,L3582.1,S-bc336e80,train,property,land registration
+Q-24da00b255,Which ordinance sets the proper-folio requirement for deeds?,BM25,provisional_heuristic,,L3578.1,S-4e5593ee,train,property,land registration
+Q-257afe0a96,Can I pursue a Protection Order and maintenance together if leaving an abusive home cuts off my income?,Hybrid,provisional_heuristic,,L4174.1,S-4291cec4,train,family,maintenance
+Q-2594c74805,"Where in the Muslim divorce procedure can I trace notice to the Quazi, efforts at reconciliation and the eventual register entry?",Hierarchical,provisional_heuristic,,L0895.1,S-8772294d,train,family,divorce and separation
+Q-260208b544,The borrower paid some interest before it fell due. Which date matters for working out when a claim expires?,Dense,provisional_heuristic,,L2567.1,S-6e15ce1b,train,property,mortgages
+Q-261d2d39de,Which ordinance concerns gifts of land between spouses under section 2?,BM25,provisional_heuristic,,L4257.1,S-f6826188,train,family/property,gifts
+Q-266d8f0c7d,What is the prescriptive period for a Paulian action?,BM25,provisional_heuristic,,L3992.1,S-c5477475,train,property,prescription
+Q-2729045817,What details should a section 7 order give if I want maintenance deposited at my bank?,Hybrid,provisional_heuristic,,L0370.1,S-a00ad2b1,train,family,maintenance
+Q-27449da9e7,What is specific performance of an existing agreement to sell land?,BM25,provisional_heuristic,,L2526.1,S-6f1e9b29,train,property,sales and conveyances
+Q-275be7b2de,"If the promised donation was land, does a moral duty dispense with the notarial formalities?",Hybrid,provisional_heuristic,,L4280.1,S-fe6d18d3,train,property,gifts
+Q-28001e7aae,What does the section 12(1) declaration in a partition action contain?,BM25,provisional_heuristic,,L2790.1,S-71624df4,train,property,partition
+Q-28049dc0e1,The person who sold me the house now says I was only holding it for them. How can I show it was a real purchase?,Dense,provisional_heuristic,,L1925.1,S-ebbafeda,train,property,sales and conveyances
+Q-28280ecd25,How does unworthiness to inherit affect distribution while the allegation against a beneficiary is being examined?,Hybrid,provisional_heuristic,,L3213.1,S-d4b0c6fe,train,family/property,succession and probate
+Q-28758a02a4,Could a police officer make the section 2 application if the person facing violence cannot approach the court safely?,Hybrid,provisional_heuristic,,L4039.1,S-774de431,train,family,domestic protection
+Q-28bf85bdf7,What did Appuhamy v. Mudalihamy say about a gift made in contemplation of marriage?,BM25,provisional_heuristic,,L4255.1,S-e977d61c,train,property,gifts
+Q-28e597543f,What facts must my section 533 objection identify if I dispute how the will was signed?,Hybrid,provisional_heuristic,,L3290.1,S-0d8326b1,train,family/property,succession and probate
+Q-2954493ef6,I spent my own money improving land before the State took it back. How can I show what my work was worth?,Dense,provisional_heuristic,,L2209.1,S-a41f6401,train,property,land use and ownership
+Q-2996093ae3,I bought my co-owner's share after starting a case against an occupier. Can I now claim the whole property?,Dense,provisional_heuristic,,L2020.1,S-426c5057,train,property,sales and conveyances
+Q-2aa1b7f2fe,How would a missing section 4(2) nomination affect substitution if the partition defendant dies?,Hybrid,provisional_heuristic,,L2801.1,S-5c88db24,train,property,partition
+Q-2b2277b80b,What register records talaq before the Quazi?,BM25,provisional_heuristic,,L0895.1,S-8772294d,train,family,divorce and separation
+Q-2b8cd708d2,Does knowing about an earlier deed by itself establish collusion under section 7(2)?,Hybrid,provisional_heuristic,,L3621.1,S-a158907a,train,property,land registration
+Q-2c0a0292f5,Would a possessory action help me recover the field promptly while ultimate title remains disputed?,Hybrid,provisional_heuristic,,L3871.1,S-5861bf67,train,property,land use and ownership
+Q-2c1535da9a,How is a maintenance application dismissed for default restored?,BM25,provisional_heuristic,,L4093.1,S-1f0cdc1a,train,family,maintenance
+Q-2c2ac2b325,What is a rei vindicatio action?,BM25,provisional_heuristic,,L2271.1,S-fcc68e0e,train,property,land use and ownership
+Q-2caca84f9b,Can a former partner claim restitution just because a completed donation was made during cohabitation?,Hybrid,provisional_heuristic,,L4269.1,S-e93cc766,train,property,gifts
+Q-2d5b462fb3,Can several creditors use section 720 together if a year has passed and the estate has paid none of them?,Hybrid,provisional_heuristic,,L1547.1,S-df035dc5,train,family/property,succession and probate
+Q-2d7814bf4d,"How do the prescription and partition provisions deal with exclusion, evidence of shared title and a final allocation of shares?",Hierarchical,provisional_heuristic,,L2748.1,S-757ef85d,train,property,land use and ownership
+Q-2d9f34ea01,Could substituted service help my maintenance claim proceed if my partner deliberately avoids the summons?,Hybrid,provisional_heuristic,,L4563.1,S-ae24264a,train,family,maintenance
+Q-2dd0b0e1ae,What is a street-line certificate?,BM25,provisional_heuristic,,L0914.1,S-2cebf4c5,train,property,land use and ownership
+Q-2dd0c40ff0,Which ordinance sets formal requirements for a promise to transfer land?,BM25,provisional_heuristic,,L1932.1,S-930ea97e,train,family/property,matrimonial property
+Q-2de8014190,Where do the evidence and possession rules distinguish entry by permission from a later denial of the owner's title?,Hierarchical,provisional_heuristic,,L2055.1,S-52b70d1d,train,property,land use and ownership
+Q-2def76a187,What should a prescriptive claimant check if the Grama Niladhari's partition notice never identified their interest?,Hybrid,provisional_heuristic,,L2806.1,S-9292e9ba,train,property,partition
+Q-2f0893c9be,I want to live apart under a court order without ending the marriage. Where do I begin?,Dense,provisional_heuristic,,L1454.1,S-8c5212db,train,family,divorce and separation
+Q-2f1d64564b,"How does section 7 of the abolition legislation identify an eligible claimant, the sale concerned and the procedure for repurchase?",Hierarchical,provisional_heuristic,,L3469.1,S-bff8da7b,train,property,sales and conveyances
+Q-2f44f24d12,What is a Fiscal's conveyance after a judicial sale?,BM25,provisional_heuristic,,L2139.1,S-5792d401,train,property,land use and ownership
+Q-2fa7a2b41f,How does Kanagasunderam v. Sinniah apply when a widow needs someone to seek administration for her?,Hybrid,provisional_heuristic,,L3360.1,S-5e9fc003,train,family/property,succession and probate
+Q-2fc3a1b763,I signed the divorce settlement without understanding it. What would persuade a judge to look at it again?,Dense,provisional_heuristic,,L2146.1,S-2f0c1fa3,train,family,divorce and separation
+Q-2fc8345b8f,"How should the deed, payment trail and trust provisions be read together when the registered owner's extended family claims the land?",Hierarchical,provisional_heuristic,,L3965.1,S-b6c3b05a,train,property,sales and conveyances
+Q-30565a9ec4,"How do the probate and evidence rules deal with capacity at signing, medical records and the people who saw the will executed?",Hierarchical,provisional_heuristic,,L3229.1,S-c32416c5,train,family/property,succession and probate
+Q-3071d31a53,How do the testamentary procedure rules distinguish intervention in an open estate case from challenging an order after closure?,Hierarchical,provisional_heuristic,,L3369.1,S-b68f1307,train,family/property,succession and probate
+Q-307c6bdbd3,"Which provisions connect proof of common ownership, the title inquiry and an appeal after dismissal of a partition action?",Hierarchical,provisional_heuristic,,L2878.1,S-cab75523,train,property,partition
+Q-30b6efb409,What does section 3 of the Prescription Ordinance require of possession?,BM25,provisional_heuristic,,L3067.1,S-5c93fd92,train,property,prescription
+Q-3104a7b120,We all agree where to draw the lines on our shared land. How can each of us get a separate lot without a court case?,Dense,provisional_heuristic,,L4312.1,S-e5e3c44d,train,property,partition
+Q-3198c7c7a3,How do the will-execution rules and the civil evidence rules fit together when attesting witnesses answer a forgery allegation?,Hierarchical,provisional_heuristic,,L3259.1,S-924fb802,train,family/property,succession and probate
+Q-31c4f1e7d6,My family gave me property when I married. How do I prove it was meant for me?,Dense,provisional_heuristic,,L4052.1,S-03eab65a,train,family/property,matrimonial property
+Q-31ed34c1e7,What is the remedy under section 52A of the Partition Law?,BM25,provisional_heuristic,,L2903.1,S-97d622ac,train,property,partition
+Q-329f53ca69,Why might a decision dividing land affect someone who never appeared in court?,Dense,provisional_heuristic,,L2780.1,S-85531d5a,train,property,partition
+Q-32adc587c8,What does section 14 of the Prescription Ordinance say about later disability?,BM25,provisional_heuristic,,L2698.1,S-ae427d6d,train,property,prescription
+Q-33767722a8,"How should a title plaint set out the deed history, the separate facts of adverse occupation and the declaration requested?",Hierarchical,provisional_heuristic,,L2278.1,S-dc7f59ee,train,property,prescription
+Q-33886adc65,Which provision of the Maintenance Act governs the maintenance application?,BM25,provisional_heuristic,,L3674.1,S-d8ea3a10,train,family,maintenance
+Q-338e8ac4ea,Does delay in bringing a specific-performance claim mean the earlier contract has ceased to exist?,Hybrid,provisional_heuristic,,L2526.1,S-6f1e9b29,train,property,sales and conveyances
+Q-33929950fe,Would a termination letter justify varying the maintenance order before I fall into arrears?,Hybrid,provisional_heuristic,,L4175.1,S-cada5ce0,train,family,maintenance
+Q-33dfbe0735,"I bought land the seller had promised to give back. Which terms of the settlement matter, and where does notice to a buyer come in?",Hierarchical,provisional_heuristic,,L2511.1,S-896979f9,train,family/property,gifts
+Q-33fadca540,What is ouster between co-owners for prescription?,BM25,provisional_heuristic,,L2911.1,S-2fce6202,train,property,prescription
+Q-34c77b9cd0,Can a donor rely on donatio propter nuptias if it was the donor who refused to marry?,Hybrid,provisional_heuristic,,L4254.1,S-c88904d2,train,property,gifts
+Q-34fa0e73c0,What vesting provision is in section 15(2) of the Ceiling on Housing Property Law?,BM25,provisional_heuristic,,L3874.1,S-95d88a81,train,family/property,succession and probate
+Q-3508345f91,What is required for a Kandyan deed of gift to be irrevocable under section 5(1)(d) of the Kandyan Law Declaration and Amendment Ordinance in Sri Lanka?,BM25,provisional_heuristic,,L3530.1,S-894911b5,train,property,gifts
+Q-35539535b2,I recorded my security before another creditor sold the land through court. Is my interest protected?,Dense,provisional_heuristic,,L3583.1,S-901644ea,train,property,mortgages
+Q-3576398d26,What is restitution of an advance after a failed land sale?,BM25,provisional_heuristic,,L4055.1,S-b8fb5a43,train,property,sales and conveyances
+Q-35a43223df,What benefit records would support enforcing a property settlement that specifically includes my former spouse's gratuity?,Hybrid,provisional_heuristic,,L4089.1,S-32549557,train,family/property,matrimonial property
+Q-3604409aa9,What is a variation of a maintenance order?,BM25,provisional_heuristic,,L4175.1,S-cada5ce0,train,family,maintenance
+Q-373b64c4f9,What happens to the estate if nobody can find even a distant relative?,Dense,provisional_heuristic,,L3185.1,S-e52ae5a9,train,family/property,succession and probate
+Q-37807c05d8,I've occupied a plot for years but a later buyer recorded a deed first. Does registration wipe out my claim?,Dense,provisional_heuristic,,L2609.1,S-b1fb7e68,train,property,prescription
+Q-3818e92932,I bought first but the same seller's second buyer recorded first. Which other facts could change who gets the plot?,Dense,provisional_heuristic,,L3599.1,S-324196a3,train,property,land registration
+Q-38339abac2,"I lent money against land, but the papers never say it must be returned. What other evidence can explain our agreement?",Dense,provisional_heuristic,,L2453.1,S-3d6a3966,train,property,sales and conveyances
+Q-3861f0eae7,I've taken shelter in another district. Must I return home to ask a court to protect me?,Dense,provisional_heuristic,,L4041.1,S-f6783d3a,train,family,domestic protection
+Q-387adc3bba,Which State Lands Ordinance provision concerns a preferential grant?,BM25,provisional_heuristic,,L3552.1,S-badd00d4,train,property,land use and ownership
+Q-393aea6578,Which provision deals with an intestate estate when no heir can be traced?,BM25,provisional_heuristic,,L3185.1,S-e52ae5a9,train,family/property,succession and probate
+Q-398f252e3e,"How do the original State grant, condominium plan and title-registration provisions fit together before unit titles are issued?",Hierarchical,provisional_heuristic,,L3619.1,S-ad4ea25f,train,property,land registration
+Q-39cda39b80,Which documents establish the deceased's personal law and the status of the land before the applicable succession provision is chosen?,Hierarchical,provisional_heuristic,,L3627.1,S-640d9734,train,family/property,succession and probate
+Q-3a372f1798,"Land was meant to pass on through the family, but the first holder sold it to pay tax. Could they do that alone?",Dense,provisional_heuristic,,L3440.1,S-e05aa3fa,train,family/property,succession and probate
+Q-3a9920e469,Do I need two lawsuits over the same land deal if I want a ruling on ownership and payment of the remaining price?,Dense,provisional_heuristic,,L2300.1,S-f39c1d97,train,property,sales and conveyances
+Q-3aba052f41,Which Evidence Ordinance provision limits oral evidence against a written land sale?,BM25,provisional_heuristic,,L1924.1,S-0e4524ea,train,property,mortgages
+Q-3b0fe813f6,I missed the hearing and my case was closed. How can I explain my absence and get another date?,Dense,provisional_heuristic,,L4093.1,S-1f0cdc1a,train,family,maintenance
+Q-3b98ff4437,What is a composite maintenance order?,BM25,provisional_heuristic,,L0487.1,S-efc13ff5,train,family,maintenance
+Q-3c0b99f66b,"Which jurisdiction rules distinguish a divorce plaint from a separate maintenance application, and how is the proper district chosen?",Hierarchical,provisional_heuristic,,L0136.1,S-b0b3dca1,train,family,divorce and separation
+Q-3c17191640,What would a Sri Lankan court consider about domicile and notice before recognising my spouse's foreign divorce?,Hybrid,provisional_heuristic,,L2366.1,S-93c88006,train,family,divorce and separation
+Q-3c893ab98a,Our order gives one amount for several people. How can we work out what each person is owed?,Dense,provisional_heuristic,,L0487.1,S-efc13ff5,train,family,maintenance
+Q-3e0a4a27c0,Which ordinance sets out attestation requirements for wills?,BM25,provisional_heuristic,,L3142.1,S-95c1ad39,train,family/property,succession and probate
+Q-3f0335bf6e,"How do the title records, evidence of delay and rules on remedies bear on compensation versus removal of a minor encroachment?",Hierarchical,provisional_heuristic,,L2028.1,S-0edf77a4,train,property,land use and ownership
+Q-3f041072d3,My spouse has locked me out and cut off all money. What can I do about shelter and expenses?,Dense,provisional_heuristic,,L3707.1,S-21405aa0,train,family/property,matrimonial property
+Q-3f4b3acd5f,How do the partition provisions on improvements and delivery of possession affect a later demand for occupation profits?,Hierarchical,provisional_heuristic,,L3746.1,S-6acc7d4a,train,property,partition
+Q-3f611cd151,How should our organisation trace the trust from the wording of the will through identification of the trustee to enforcement?,Hierarchical,provisional_heuristic,,L3302.1,S-1280c177,train,family/property,succession and probate
+Q-3fd41a2aa5,"We signed one document together. After I die, can my spouse change what happens to the rest of the property?",Dense,provisional_heuristic,,L3662.1,S-f255e3a2,train,family/property,succession and probate
+Q-40371e6f4e,Do I pay the usual stamp charges on every paper in a case to divide family land?,Dense,provisional_heuristic,,L2783.1,S-72b75afb,train,property,partition
+Q-403e0204ea,"How should a couple read the reciprocal gifts, execution requirements and later probate steps together when preparing mutual wills?",Hierarchical,provisional_heuristic,,L4665.1,S-a676857f,train,family/property,succession and probate
+Q-40709bd5dc,A new survey shows the neighbour's old wall crosses the boundary by a little. Is it too late to raise it?,Dense,provisional_heuristic,,L2069.1,S-e95dea59,train,property,land use and ownership
+Q-40768fdf13,"Which parts of the estate procedure cover appointment of a substitute, taking inventory, paying debts and distributing the gifts?",Hierarchical,provisional_heuristic,,L0509.1,S-497e7f57,train,family/property,succession and probate
+Q-411a6c8f73,"How do the prescription and partition rules distinguish shared occupation, exclusion of the others and recognition of a divided share?",Hierarchical,provisional_heuristic,,L2911.1,S-2fce6202,train,property,prescription
+Q-41b05e749e,"How do the deed's wording, the evidence rule on written terms and the mortgage cases bear on a transfer said to secure a loan?",Hierarchical,provisional_heuristic,,L1924.1,S-0e4524ea,train,property,mortgages
+Q-41f073c755,What is unworthiness to inherit under Roman-Dutch law?,BM25,provisional_heuristic,,L3213.1,S-d4b0c6fe,train,family/property,succession and probate
+Q-4257f8eecd,"How should I compare the deceased's earlier deed, the administrator's authority and the registration sequence before deciding who has title?",Hierarchical,provisional_heuristic,,L3609.1,S-1816b7d7,train,property,mortgages
+Q-42fe544bb8,I paid a deposit and the seller has changed their mind. What can I do with the agreement and my receipt?,Dense,provisional_heuristic,,L1953.1,S-0b6c5072,train,property,sales and conveyances
+Q-434fdd8f84,Could a buyer rely on registration priority if another person's prescriptive title had already accrued?,Hybrid,provisional_heuristic,,L2609.1,S-b1fb7e68,train,property,prescription
+Q-4386942556,How would section 8 of the Matrimonial Rights and Inheritance Ordinance bear on an informal sale signed by the wife alone?,Hybrid,provisional_heuristic,,L2161.1,S-7789162c,train,family/property,matrimonial property
+Q-43af060219,Does section 48A protect a surviving spouse on permit land if another person was nominated?,Hybrid,provisional_heuristic,,L1938.1,S-2939ab61,train,family/property,matrimonial property
+Q-43eee15c03,I bought land and then learned it had been promised back to the family. Does that affect my purchase?,Dense,provisional_heuristic,,L2511.1,S-896979f9,train,family/property,gifts
+Q-443c4450d6,What is the corpus in a partition plaint?,BM25,provisional_heuristic,,L2785.1,S-40a53766,train,property,partition
+Q-4450ecdc26,Who runs a family charity when the heirs can't agree?,Dense,provisional_heuristic,,L4579.1,S-b78ea871,train,family/property,succession and probate
+Q-4483e1b274,How should reciprocal gifts in a mutual will be worded to avoid a dispute between the two families?,Hybrid,provisional_heuristic,,L4665.1,S-a676857f,train,family/property,succession and probate
+Q-44d723f4ff,I honestly thought the land was mine and paid off its loan. Can the true owner take it back without reimbursing me?,Dense,provisional_heuristic,,L4000.1,S-8db3a0a1,train,property,mortgages
+Q-45ea264aad,Which Irrigation Ordinance provision concerns revesting after an arrears sale?,BM25,provisional_heuristic,,L3847.1,S-bfd0ea79,train,family/property,succession and probate
+Q-46b052790d,"Where in the maintenance payment procedure are the account details, due date and proof of missed deposits dealt with?",Hierarchical,provisional_heuristic,,L0370.1,S-a00ad2b1,train,family,maintenance
+Q-46b6559be1,I recorded my purchase and now another buyer says the seller and I worked together to cheat them. What evidence matters?,Dense,provisional_heuristic,,L3621.1,S-a158907a,train,property,land registration
+Q-4766bfd710,I signed my land over after pressure from my religious adviser. What could show that the decision wasn't freely mine?,Dense,provisional_heuristic,,L4436.1,S-be35a3e3,train,property,gifts
+Q-47f61d2f79,Can receipts for irrigation arrears establish revesting under section 88 after an earlier sale of the land?,Hybrid,provisional_heuristic,,L3847.1,S-bfd0ea79,train,family/property,succession and probate
+Q-48aa606629,"How do the wording of the will, the charitable-purpose provisions and the abolition legislation bear on a church's claim?",Hierarchical,provisional_heuristic,,L3453.1,S-6eb3f7f7,train,property,gifts
+Q-48b05f49e6,Which Trusts Ordinance provision concerns a charitable purpose?,BM25,provisional_heuristic,,L3453.1,S-6eb3f7f7,train,property,gifts
+Q-4981282322,"If interest was prepaid, which date on the mortgage account matters to a plea of prescription?",Hybrid,provisional_heuristic,,L2567.1,S-6e15ce1b,train,property,mortgages
+Q-4993c200c7,What is a joint will between spouses and what limitations does it impose on the survivor in Sri Lankan law?,Hybrid,provisional_heuristic,,L3662.1,S-f255e3a2,train,family/property,succession and probate
+Q-49bd1a59a6,"In Menike v. Rohini, what features of the deed and the circumstances of marriage did the court use to classify the gift?",Hierarchical,provisional_heuristic,,L3523.1,S-51f20e64,train,property,gifts
+Q-4a483942bd,I have two addresses after leaving home. Which jurisdiction clauses let me file where I'm staying or where the violence took place?,Hierarchical,provisional_heuristic,,L4041.1,S-f6783d3a,train,family,domestic protection
+Q-4a73afe43b,Can I plead deed title and section 3 prescription together without treating possession under the deed as automatically adverse?,Hybrid,provisional_heuristic,,L2278.1,S-dc7f59ee,train,property,prescription
+Q-4b13e9941e,"If the original will is missing, what evidence in probate distinguishes deliberate revocation from accidental loss?",Hybrid,provisional_heuristic,,L3356.1,S-5621cb2f,train,family/property,succession and probate
+Q-4b28efcc9a,"My maintenance case was dismissed in my absence. Where in the procedure do I explain why, seek restoration and get a new hearing?",Hierarchical,provisional_heuristic,,L4093.1,S-1f0cdc1a,train,family,maintenance
+Q-4b5392d4f3,What does section 111 of the Evidence Ordinance say about active confidence?,BM25,provisional_heuristic,,L4436.1,S-be35a3e3,train,property,gifts
+Q-4ba76913e5,"How do the marriage-gift decisions deal with the purpose of the transfer, refusal to marry and the remedy for the donor?",Hierarchical,provisional_heuristic,,L4255.1,S-e977d61c,train,property,gifts
+Q-4bd2ee8636,Does the Prevention of Domestic Violence Act cover a cohabiting partner?,BM25,provisional_heuristic,,L4043.1,S-886beba3,train,family,domestic protection
+Q-4bf0845b62,What is mahar in a Muslim marriage settlement?,BM25,provisional_heuristic,,L4271.1,S-9627f3ff,train,family/property,gifts
+Q-4c048c8a6e,How do sections 13 and 14 distinguish a disability already present when the claim accrued from one arising later?,Hierarchical,provisional_heuristic,,L2698.1,S-ae427d6d,train,property,prescription
+Q-4ca72a2bf6,The seller promised me the land and then sold it to someone who knew of our deal. Can I still get the land?,Dense,provisional_heuristic,,L2491.1,S-d37aa5fc,train,property,sales and conveyances
+Q-4cb2075afc,The only relatives left are half siblings on one side of the family. How is their share worked out?,Dense,provisional_heuristic,,L3125.1,S-cbe0d778,train,family/property,succession and probate
+Q-4cf3f49702,My co-owner is starting a house on our shared paddy field. Can I have building paused while we sort out our shares?,Dense,provisional_heuristic,,L2841.1,S-6686ee4f,train,property,partition
+Q-4cfa5dace4,How do registration priority and the statutory period of adverse possession apply when the deed and occupation have different starting dates?,Hierarchical,provisional_heuristic,,L2609.1,S-b1fb7e68,train,property,prescription
+Q-4d9081fc5a,Can I still collect family support that went unpaid years ago?,Dense,provisional_heuristic,,L2705.1,S-5831264e,train,family,maintenance
+Q-4de0935557,"Where in the sale-and-retransfer decisions do courts examine the instruments, the parties' conduct and contrary oral evidence?",Hierarchical,provisional_heuristic,,L1923.1,S-0518a46b,train,property,mortgages
+Q-4df749531e,"When a widow needs a representative, how do the testamentary rules take the manager from petitioning to notifying the family?",Hierarchical,provisional_heuristic,,L3360.1,S-5e9fc003,train,family/property,succession and probate
+Q-4e788b9369,Would the section 92 rule affect the seller's claim that I accepted the conveyance only as a trustee?,Hybrid,provisional_heuristic,,L1925.1,S-ebbafeda,train,property,sales and conveyances
+Q-4e8d7efa2b,I signed over everything I own and everything I might buy later. Does the same promise cover both?,Dense,provisional_heuristic,,L4267.1,S-aa586d53,train,property,gifts
+Q-4ee4d74dde,I gave my fiancé land because we planned to marry. They called it off. Can I ask for the land back?,Dense,provisional_heuristic,,L4255.1,S-e977d61c,train,property,gifts
+Q-4f0686d67c,What evidentiary use of an unregistered deed is discussed in Silva v. Davith?,BM25,provisional_heuristic,,L3587.1,S-35c2b435,train,property,land registration
+Q-4f42e53b96,What is dissolution following a decree of judicial separation?,BM25,provisional_heuristic,,L1455.1,S-55926f1b,train,family,divorce and separation
+Q-4f6c25b4f8,Someone pushed me off a field I had occupied peacefully. Can I ask to be put back even though my title papers are incomplete?,Dense,provisional_heuristic,,L3871.1,S-5861bf67,train,property,land use and ownership
+Q-5017f3683e,"Could you trace a lifetime land gift from the notarial deed through acceptance, stamp requirements and registration?",Hierarchical,provisional_heuristic,,L4222.1,S-1ca73fbe,train,property,gifts
+Q-5042dee84e,What appeal is provided by section 14 of the Maintenance Act?,BM25,provisional_heuristic,,L0354.1,S-805bb377,train,family,maintenance
+Q-50b1329574,Does resuming life together affect an application to convert judicial separation into divorce?,Hybrid,provisional_heuristic,,L1455.1,S-55926f1b,train,family,divorce and separation
+Q-50b14692d1,What remedy does section 49 of the Partition Law provide?,BM25,provisional_heuristic,,L3724.1,S-6d260220,train,property,partition
+Q-50b47043f1,How do the Partition Law's delivery provisions and the Civil Procedure Code's execution provisions determine the procedure after allotment?,Hierarchical,provisional_heuristic,,L3026.1,S-170d5842,train,property,partition
+Q-5169047369,A judge already decided that my spouse had an affair. Can I use that finding in a different case?,Dense,provisional_heuristic,,L1596.1,S-589738c6,train,family,divorce and separation
+Q-51b8977a8f,Two families brought different deeds to the hearing about dividing our land. Does recording a deed settle who owns it?,Dense,provisional_heuristic,,L3614.1,S-41c56571,train,property,partition
+Q-51d4f2d85c,"What do the compromise provisions require for a valid settlement, and what do the limitation rules say about a much later challenge?",Hierarchical,provisional_heuristic,,L2223.1,S-e706eb7d,train,family/property,matrimonial property
+Q-52c2a0ff52,What is a donation inter vivos?,BM25,provisional_heuristic,,L4222.1,S-1ca73fbe,train,property,gifts
+Q-52d0e3958e,What priority issue arose in Punchirala v. Appuhamy?,BM25,provisional_heuristic,,L3609.1,S-1816b7d7,train,property,mortgages
+Q-532a736912,"Under the Irrigation Ordinance, how do sale for arrears, later payment and proof of revesting affect an heir's claim?",Hierarchical,provisional_heuristic,,L3847.1,S-bfd0ea79,train,family/property,succession and probate
+Q-53751b1010,What stamp duty provision is in section 74 of the Partition Law?,BM25,provisional_heuristic,,L2783.1,S-72b75afb,train,property,partition
+Q-5406d7a050,I agreed informally to sell land and my husband never agreed. What facts determine whether the sale can be enforced?,Dense,provisional_heuristic,,L2161.1,S-7789162c,train,family/property,matrimonial property
+Q-54d7e471f5,What relief can a minor seek under section 48 if the court divided the land without a guardian ad litem?,Hybrid,provisional_heuristic,,L2897.1,S-7dad7c8a,train,property,partition
+Q-56553c7fe1,The land register has missing pages. What else can prove my title?,Dense,provisional_heuristic,,L3611.1,S-2ce4a52d,train,property,land registration
+Q-5661552995,"How should I trace the earlier deed, possession history and registration entries to assess a prior buyer's competing claim?",Hierarchical,provisional_heuristic,,L3605.1,S-11a4ae69,train,property,land registration
+Q-566c5da701,"We have rival deeds in a partition suit. What should the judge check in the registry first, and what still has to be established at the title inquiry?",Hierarchical,provisional_heuristic,,L3614.1,S-41c56571,train,property,partition
+Q-56be9a68b4,My father left money to someone he had an affair with. Is that alone enough to challenge the gift?,Dense,provisional_heuristic,,L3214.1,S-6ece7b64,train,family/property,succession and probate
+Q-56e54d8ba3,"How should the registry entries, money decree and Fiscal's conveyance be traced to determine which interest has priority?",Hierarchical,provisional_heuristic,,L3583.1,S-901644ea,train,property,mortgages
+Q-57003b306a,My bills have changed. Which papers should I bring to a maintenance hearing?,Dense,provisional_heuristic,,L0435.1,S-8748fed6,train,family,maintenance
+Q-57021a8a04,The person I gave land to has already sold it. Could I still get the land back?,Dense,provisional_heuristic,,L4416.1,S-5de7a825,train,property,gifts
+Q-57b24c7239,Will a dated Mediation Board complaint help rebut a claim of uninterrupted possession under section 3?,Hybrid,provisional_heuristic,,L2724.1,S-e0a9d26a,train,property,prescription
+Q-57c0639a70,Can a composite order be varied so a salary attachment specifies an amount for each beneficiary?,Hybrid,provisional_heuristic,,L0487.1,S-efc13ff5,train,family,maintenance
+Q-57ce65c367,"Which rules govern signing a codicil, reading it with the earlier will and producing both documents in probate?",Hierarchical,provisional_heuristic,,L4647.1,S-09eb202e,train,family/property,succession and probate
+Q-58760c3d81,"Our sale agreement describes the plot badly, but there is only one piece it could mean. Can the sale still go ahead?",Dense,provisional_heuristic,,L4059.1,S-160974e4,train,property,sales and conveyances
+Q-58a18d20aa,Could section 551 allow me to establish my interest while testamentary proceedings are still open?,Hybrid,provisional_heuristic,,L3369.1,S-b68f1307,train,family/property,succession and probate
+Q-58cfde064c,I gave property to someone I was living with. Does the end of the relationship let me demand it back?,Dense,provisional_heuristic,,L4269.1,S-e93cc766,train,property,gifts
+Q-5951d17c6d,How would section 14(d) deal with co-owners of a fragmented parcel who cannot obtain separate marketable plots?,Hybrid,provisional_heuristic,,L3590.1,S-d5b853f3,train,property,land registration
+Q-59eab8c745,Can the residence terms of a protection order be changed if returning to the shared home still feels unsafe?,Hybrid,provisional_heuristic,,L4109.1,S-fb93c88f,train,family,domestic protection
+Q-59ee79f47d,How do I apply for letters with the will annexed if the executor named in it cannot act?,Hybrid,provisional_heuristic,,L0509.1,S-497e7f57,train,family/property,succession and probate
+Q-5a5a78cbd5,Would our community organisation need to identify both the trust property and its purpose under section 6?,Hybrid,provisional_heuristic,,L3302.1,S-1280c177,train,family/property,succession and probate
+Q-5ae26f38ac,What is a jus tertii defence?,BM25,provisional_heuristic,,L2255.1,S-88dc4c7c,train,property,prescription
+Q-5b4ec2adab,"How do the sale terms, earlier mortgage and registry search affect the routes to vacant possession, rescission or repayment?",Hierarchical,provisional_heuristic,,L1928.1,S-9adc7c03,train,property,mortgages
+Q-5b79354570,I bought a house but let the seller stay while deciding whether to buy it back. What is their right to remain?,Dense,provisional_heuristic,,L3092.1,S-edee74f2,train,property,sales and conveyances
+Q-5b86474fb4,How would the half-blood succession rules divide an estate when all the surviving siblings are on one side?,Hybrid,provisional_heuristic,,L3125.1,S-cbe0d778,train,family/property,succession and probate
+Q-5c296082b9,Would section 83 help establish my interest if the deed is in my spouse's name but I paid the purchase price?,Hybrid,provisional_heuristic,,L0169.1,S-f8a88484,train,family/property,matrimonial property
+Q-5c3a0f0683,Which partition papers qualify for special stamp treatment and which fee or registration requirements still apply later?,Hierarchical,provisional_heuristic,,L2783.1,S-72b75afb,train,property,partition
+Q-5c58a0a393,I have used this field for years but my name isn't on the deeds. How was I supposed to hear about the case to divide it?,Dense,provisional_heuristic,,L2806.1,S-9292e9ba,train,property,partition
+Q-5c8eaf1f81,"How do the withdrawal order, fresh partition plaint and registration of the new action affect a second filing?",Hierarchical,provisional_heuristic,,L3750.1,S-ef5c1106,train,property,partition
+Q-5cd3daf3a1,"How do the Land Development Ordinance provisions on a surviving spouse, nomination and succession apply after a permit holder dies?",Hierarchical,provisional_heuristic,,L1938.1,S-2939ab61,train,family/property,matrimonial property
+Q-5d3d479342,My parent says the land given to me can be taken back. What words in the deed would show the gift was final?,Dense,provisional_heuristic,,L3530.1,S-894911b5,train,property,gifts
+Q-5dd268a94b,What does section 6 of the Trusts Ordinance require for a trust?,BM25,provisional_heuristic,,L3302.1,S-1280c177,train,family/property,succession and probate
+Q-5de10b1698,Is a notarial partition deed enough to give each co-owner a separate lot if everyone accepts the survey plan?,Hybrid,provisional_heuristic,,L4312.1,S-e5e3c44d,train,property,partition
+Q-5de4b607ba,Does evidence that the money was a secured advance undermine a claim of laesio enormis based on the stated sale price?,Hybrid,provisional_heuristic,,L2479.1,S-52f637be,train,property,sales and conveyances
+Q-5e4d82ef3b,A will left land to our church to carry on its work. Is that a lasting trust or merely a restriction on who owns the land?,Dense,provisional_heuristic,,L3453.1,S-6eb3f7f7,train,property,gifts
+Q-5e5e74c1db,My adult son is abusing me at home. Can I ask a court to keep him away?,Dense,provisional_heuristic,,L4103.1,S-bf1f614c,train,family,domestic protection
+Q-5ec4b33af5,Can a bona fide possessor claim reimbursement from the owner for paying off the property's mortgage?,Hybrid,provisional_heuristic,,L4000.1,S-8db3a0a1,train,property,mortgages
+Q-5f4ba3d004,Which statute governs a Muslim charitable wakf?,BM25,provisional_heuristic,,L4579.1,S-b78ea871,train,family/property,succession and probate
+Q-60346ef9ad,How does registration priority interact with proof of possession when two people claim the same share in partition?,Hybrid,provisional_heuristic,,L3614.1,S-41c56571,train,property,partition
+Q-603be5a423,"What parts of the enforcement procedure cover proving the missed payments, identifying income and pursuing an order while the payer is abroad?",Hierarchical,provisional_heuristic,,L4371.1,S-05edebc8,train,family,maintenance
+Q-60548c3b01,I'm selling an apartment. How do I make sure the paperwork describes my flat and deals with the building fees?,Dense,provisional_heuristic,,L0907.1,S-ea848d9f,train,property,land use and ownership
+Q-606f68317a,Which Act governs a separated spouse's maintenance application?,BM25,provisional_heuristic,,L3707.1,S-21405aa0,train,family/property,matrimonial property
+Q-60f5082f3d,A serious step was missed in the case dividing our land. Can a final order still be challenged?,Dense,provisional_heuristic,,L2813.1,S-0728c626,train,property,partition
+Q-6117a74bac,"How do the vindicatory cases address the plaintiff's chain of title, the defendant's possession and an alleged third-party owner?",Hierarchical,provisional_heuristic,,L2271.1,S-fcc68e0e,train,property,land use and ownership
+Q-613ac3c26e,How could a notarial agreement help me obtain vacant possession of the replacement house I was promised?,Hybrid,provisional_heuristic,,L1932.1,S-930ea97e,train,family/property,matrimonial property
+Q-6163614ffb,Does confusion months before signing prove my father couldn't make a will?,Dense,provisional_heuristic,,L3229.1,S-c32416c5,train,family/property,succession and probate
+Q-61a70e8f46,The person occupying my plot says someone else acquired it years ago. How does that affect my claim against the occupier?,Dense,provisional_heuristic,,L2255.1,S-88dc4c7c,train,property,prescription
+Q-61fb7149f5,What is meant by a judgment in rem in the context of Sri Lankan partition law?,BM25,provisional_heuristic,,L2780.1,S-85531d5a,train,property,partition
+Q-628daa49fc,"How do the joinder rules deal with common transaction facts, the relief claimed and an objection that two claims should be tried separately?",Hierarchical,provisional_heuristic,,L2300.1,S-f39c1d97,train,property,sales and conveyances
+Q-62a764373d,What is judicial settlement of an executor's account under the Civil Procedure Code?,BM25,provisional_heuristic,,L1549.1,S-705c54cb,train,family/property,succession and probate
+Q-62cf6ffa6e,Which Evidence Ordinance provision addresses good faith in a relationship of active confidence?,BM25,provisional_heuristic,,L4463.1,S-08db6a9e,train,family,maintenance
+Q-635a0dfe54,Which Civil Procedure Code provision addresses disputed facts in probate proceedings?,BM25,provisional_heuristic,,L3290.1,S-0d8326b1,train,family/property,succession and probate
+Q-6530ff81ab,"What should the court compare in the transfer deed, proof of payment and trust evidence before deciding whether the buyer holds full title?",Hierarchical,provisional_heuristic,,L1925.1,S-ebbafeda,train,property,sales and conveyances
+Q-654579603e,Only half-siblings on one side survived. How do I trace their shares through sections 28 and 29?,Hierarchical,provisional_heuristic,,L3125.1,S-cbe0d778,train,family/property,succession and probate
+Q-65a69b0c34,I am administering an estate and the State says a house now belongs to it. What happens to the lawsuit already filed?,Dense,provisional_heuristic,,L3874.1,S-95d88a81,train,family/property,succession and probate
+Q-65f9be3fa4,My divorce is going to take months. Can I get money for living expenses while I wait?,Dense,provisional_heuristic,,L4541.1,S-53ccd384,train,family,maintenance
+Q-6613207d3a,One person has fenced the family plot and now denies any of us own a share. How can we stop that claim becoming established?,Dense,provisional_heuristic,,L2748.1,S-757ef85d,train,property,land use and ownership
+Q-66a8cc2519,What is a vendor's licence to occupy after sale?,BM25,provisional_heuristic,,L3092.1,S-edee74f2,train,property,sales and conveyances
+Q-66f9f794ca,We never put a replacement person's name in the papers. What happens if one of us dies during the land case?,Dense,provisional_heuristic,,L2801.1,S-5c88db24,train,property,partition
+Q-670e4c4a60,I have an old deed and have lived on the land for years. Can I rely on both in the same case?,Dense,provisional_heuristic,,L2278.1,S-dc7f59ee,train,property,prescription
+Q-67267896c7,"How do the marriage-gift authorities distinguish a conditional transfer, the person at fault and the donor's right to restitution?",Hierarchical,provisional_heuristic,,L4254.1,S-c88904d2,train,property,gifts
+Q-67ee27202a,"How do the possessory-action authorities distinguish prior possession, recent ouster and a separate inquiry into title?",Hierarchical,provisional_heuristic,,L3871.1,S-5861bf67,train,property,land use and ownership
+Q-69381f67eb,What is misjoinder of causes of action?,BM25,provisional_heuristic,,L2300.1,S-f39c1d97,train,property,sales and conveyances
+Q-6974fca75c,What estoppel is provided by section 116 of the Evidence Ordinance?,BM25,provisional_heuristic,,L2055.1,S-52b70d1d,train,property,land use and ownership
+Q-6986614c0b,The family is relying on a will we think my father deliberately destroyed. What evidence should we look for?,Dense,provisional_heuristic,,L3356.1,S-5621cb2f,train,family/property,succession and probate
+Q-6a9812d452,"The paper says I sold the land, but the money was a loan. What could show what we really agreed?",Dense,provisional_heuristic,,L1924.1,S-0e4524ea,train,property,mortgages
+Q-6adcff6f6b,"Which sections of the domestic violence statute cover the initial application, temporary terms and the hearing on a final order?",Hierarchical,provisional_heuristic,,L4035.1,S-8c3128f3,train,family,domestic protection
+Q-6b312d3859,How do the cases on moral obligation and the formal requirements for land transactions apply to a promised donation?,Hierarchical,provisional_heuristic,,L4280.1,S-fe6d18d3,train,property,gifts
+Q-6b4cbbe6b3,What is a guardian ad litem in a partition suit?,BM25,provisional_heuristic,,L2897.1,S-7dad7c8a,train,property,partition
+Q-6b53756e42,Which Evidence Ordinance provision limits contradiction of a written conveyance?,BM25,provisional_heuristic,,L1925.1,S-ebbafeda,train,property,sales and conveyances
+Q-6b87af8955,"How do the condominium plan, by-laws and management duties establish who must repair the leak and how an owner can enforce that duty?",Hierarchical,provisional_heuristic,,L1871.1,S-8b0ed472,train,property,land use and ownership
+Q-6b89a35b39,I have our deeds and years of payment records. How would I use each to establish a share before asking the court to divide the property?,Hierarchical,provisional_heuristic,,L2200.1,S-897825a8,train,family/property,matrimonial property
+Q-6bde3a37fe,I was given a provisional class of land title and someone challenged it within ten years. How do I defend it?,Dense,provisional_heuristic,,L3618.1,S-f6194849,train,property,land registration
+Q-6bf2d6d9fb,What affidavit accompanies an application for maintenance?,BM25,provisional_heuristic,,L0435.1,S-8748fed6,train,family,maintenance
+Q-6cec513b29,"If a Kandyan gift deed requires the land to be maintained, what evidence of neglect matters to revocation?",Hybrid,provisional_heuristic,,L3535.1,S-4e1f6841,train,property,gifts
+Q-6cfebdbdc9,"When the parents blame each other, can a Maintenance Act inquiry examine both incomes for the child's expenses?",Hybrid,provisional_heuristic,,L3754.1,S-9a324489,train,family,maintenance
+Q-6ddf9f9103,Our grown son cannot earn enough because of his disability. Can he still get help from his parents?,Dense,provisional_heuristic,,L0382.1,S-6c12e04a,train,family,maintenance
+Q-6e1b508daf,I complained to the village mediation body years ago. Could the complaint help show the other side's occupation was disputed?,Dense,provisional_heuristic,,L2724.1,S-e0a9d26a,train,property,prescription
+Q-6e2c1f49fd,How can a landowner check the vesting date under the acquisition ordinance against the entries in the land register?,Hybrid,provisional_heuristic,,L3579.1,S-4ac13ee4,train,property,land use and ownership
+Q-6e72a78a44,How do the rules on recovering maintenance and time limits apply when the arrears cover several different years?,Hierarchical,provisional_heuristic,,L2705.1,S-5831264e,train,family,maintenance
+Q-6e9ec9f414,Does the Definition of Boundaries Ordinance authorise the Government Agent to demand original deeds for this particular inquiry?,Hybrid,provisional_heuristic,,L4066.1,S-35e3b5e7,train,property,land use and ownership
+Q-6f39bdd8df,What scrutiny applies under the State Lands Ordinance if one applicant is offered unusually favourable grant terms?,Hybrid,provisional_heuristic,,L3552.1,S-badd00d4,train,property,land use and ownership
+Q-6fe6605432,What protection does section 130(1) of the Evidence Ordinance give a witness?,BM25,provisional_heuristic,,L1715.1,S-2f9cb7ef,train,property,mortgages
+Q-70225d9002,How is an existing child maintenance order discharged?,BM25,provisional_heuristic,,L4540.1,S-67d969d4,train,family,maintenance
+Q-706ad6ec47,Our apartment fees have gone up sharply. What figures can I ask to see before I challenge the increase?,Dense,provisional_heuristic,,L1872.1,S-a4af8a72,train,property,land use and ownership
+Q-7083213c16,What did Banda v. Sinnia say about fault when an intended marriage fails?,BM25,provisional_heuristic,,L4254.1,S-c88904d2,train,property,gifts
+Q-70f5fb5060,I bought land subject to a promise in a dowry deed. Does notice of that promise affect whether I must retransfer it?,Hybrid,provisional_heuristic,,L2511.1,S-896979f9,train,family/property,gifts
+Q-70f86e4f99,"A will set aside property for our community organisation, but nobody is carrying out the instructions. Who can act?",Dense,provisional_heuristic,,L3302.1,S-1280c177,train,family/property,succession and probate
+Q-70f9f532c4,"The court seized a debtor's property, but I already have security over it. How can I protect my place in line?",Dense,provisional_heuristic,,L1233.1,S-98f17aa1,train,property,mortgages
+Q-712dfafd42,We think the executor is keeping money out of the estate. Do we have to wait for the final accounts?,Dense,provisional_heuristic,,L1544.1,S-3ad3bae1,train,family/property,succession and probate
+Q-715b43d535,Does an executor's sale pass title if a registered transfer by the deceased already covers the same land?,Hybrid,provisional_heuristic,,L3609.1,S-1816b7d7,train,property,mortgages
+Q-7196837030,"Does a child's first full-time salary justify discharge of the maintenance order, or must I show financial independence?",Hybrid,provisional_heuristic,,L4540.1,S-67d969d4,train,family,maintenance
+Q-7220569f4d,Do transfers between spouses still need a notarial deed when the gift is land?,Hybrid,provisional_heuristic,,L4257.1,S-f6826188,train,family/property,gifts
+Q-7228c2236a,"Which parts of the deed, financial evidence and trust rules establish a loan before the court considers a challenge to the sale price?",Hierarchical,provisional_heuristic,,L2479.1,S-52f637be,train,property,sales and conveyances
+Q-723d0c0dc2,Does the Kandyan exception for dowry gifts prevent my parent from revoking this particular deed?,Hybrid,provisional_heuristic,,L3536.1,S-4e8279e6,train,family/property,gifts
+Q-72c0b067ab,Which ordinance addresses matrimonial property interests?,BM25,provisional_heuristic,,L2200.1,S-897825a8,train,family/property,matrimonial property
+Q-737f942997,"Which parts of the matrimonial procedure deal with an interim application, financial disclosure and the duration of temporary support?",Hierarchical,provisional_heuristic,,L4541.1,S-53ccd384,train,family,maintenance
+Q-738a2e329f,Which stages of a partition case allow the survey plan to be checked against the plaint and a discrepancy corrected before decree?,Hierarchical,provisional_heuristic,,L2785.1,S-40a53766,train,property,partition
+Q-73a3c9703f,"My neighbour says I promised to hold my land for them, though the deed says something different. Can they rely on that conversation?",Dense,provisional_heuristic,,L2468.1,S-f091e9bc,train,property,land use and ownership
+Q-742b581a03,What is a gratuitous disposition of land?,BM25,provisional_heuristic,,L4265.1,S-981dc586,train,property,gifts
+Q-746b62e364,Which ordinance sets the order of intestate succession for a surviving spouse under general law?,BM25,provisional_heuristic,,L3648.1,S-19befbc4,train,family/property,succession and probate
+Q-74aa145735,Which Evidence Ordinance provision concerns secondary evidence of documents?,BM25,provisional_heuristic,,L3611.1,S-2ce4a52d,train,property,land registration
+Q-74e81e4926,The other side calls the money a bargain price. I say it was a loan against the land. How can either account be proved?,Dense,provisional_heuristic,,L2479.1,S-52f637be,train,property,sales and conveyances
+Q-754877bc46,What is the section 408 rule on consent to a compromise?,BM25,provisional_heuristic,,L2222.1,S-c0369815,train,family/property,matrimonial property
+Q-75c6cb2ebe,"I've been sending money home, but my spouse says I never helped. How can I show what I paid?",Dense,provisional_heuristic,,L3674.1,S-d8ea3a10,train,family,maintenance
+Q-75fdd805f5,What is a survivorship clause in a joint bank account?,BM25,provisional_heuristic,,L4053.1,S-3f832cda,train,family/property,matrimonial property
+Q-763c44d9f4,"Which parts of the boundaries procedure cover the demand for deeds, production of records and an owner's response to the determination?",Hierarchical,provisional_heuristic,,L4066.1,S-35e3b5e7,train,property,land use and ownership
+Q-76c40f9981,"How do the formalities, rules on registration and possible trust remedies affect an unregistered agreement claimed against an owner?",Hierarchical,provisional_heuristic,,L1952.1,S-9f55d197,train,property,land use and ownership
+Q-76d178fc19,Could witnesses who saw the signing establish testamentary capacity even if the testator was sometimes confused?,Hybrid,provisional_heuristic,,L3229.1,S-c32416c5,train,family/property,succession and probate
+Q-76e868a605,Who gives public notice under section 15 of the Partition Law?,BM25,provisional_heuristic,,L2806.1,S-9292e9ba,train,property,partition
+Q-7712750871,I'm preparing to file for divorce. Which papers and witnesses should I organise first?,Dense,provisional_heuristic,,L4778.1,S-6a709f10,train,family,divorce and separation
+Q-77b5013f21,"I want my sister to own my plot now, while I am alive. What do we have to sign?",Dense,provisional_heuristic,,L4222.1,S-1ca73fbe,train,property,gifts
+Q-77f4041a40,My partner has gone into hiding so the court papers can't reach them. How can my case move forward?,Dense,provisional_heuristic,,L4563.1,S-ae24264a,train,family,maintenance
+Q-785d0c6ff7,"If both parties consent, does the way they obtain a divorce change under Kandyan or Muslim law?",Hybrid,provisional_heuristic,,L4754.1,S-38a80ff5,train,family,divorce and separation
+Q-78a894f884,What is a demonstrative legacy?,BM25,provisional_heuristic,,L0524.1,S-58953fbb,train,family/property,succession and probate
+Q-78c4f54a30,How did Mathes v. Punchihamy distinguish present property from future property?,BM25,provisional_heuristic,,L4267.1,S-aa586d53,train,property,gifts
+Q-78e6e37ca0,"We bought land at auction through court, but the previous owner is threatening us and refusing to leave. What can we do?",Dense,provisional_heuristic,,L2139.1,S-5792d401,train,property,land use and ownership
+Q-792a7be301,What residence restrictions can a protection order contain?,BM25,provisional_heuristic,,L4109.1,S-fb93c88f,train,family,domestic protection
+Q-7945dc2e1f,I have the final order giving me the lot. Which court process gets me onto the land?,Dense,provisional_heuristic,,L3026.1,S-170d5842,train,property,partition
+Q-7a203a68b4,Which Act provides an interim protection order for domestic violence?,BM25,provisional_heuristic,,L4035.1,S-8c3128f3,train,family,domestic protection
+Q-7b29a12269,"How do the transfer formalities, evidence of the bargain and remedies for failure to give possession fit together?",Hierarchical,provisional_heuristic,,L1932.1,S-930ea97e,train,family/property,matrimonial property
+Q-7ba8aa564b,I gave someone land on the understanding that they would care for it. They've let it fall into ruin. Can I take it back?,Dense,provisional_heuristic,,L3535.1,S-4e1f6841,train,property,gifts
+Q-7bf03cb918,Could delay in objecting to an encroachment affect whether I get compensation or removal of the building?,Hybrid,provisional_heuristic,,L2028.1,S-0edf77a4,train,property,land use and ownership
+Q-7c9ee2b969,Does waiting to sue mean my agreement to buy the land has expired?,Dense,provisional_heuristic,,L2526.1,S-6f1e9b29,train,property,sales and conveyances
+Q-7cf227b5f8,Could section 93 apply if the second buyer knew of my earlier enforceable agreement to buy the same land?,Hybrid,provisional_heuristic,,L2491.1,S-d37aa5fc,train,property,sales and conveyances
+Q-7d245084a1,Where do the gift authorities distinguish a donor's unfiled claim from a pending action and discuss other grounds open to a widow?,Hierarchical,provisional_heuristic,,L4419.1,S-cc186f03,train,property,gifts
+Q-7d2805ae14,"How do the by-laws, accounts and management resolutions fit together when an owner disputes the basis of a service charge?",Hierarchical,provisional_heuristic,,L1872.1,S-a4af8a72,train,property,land use and ownership
+Q-7d3ecbedd2,What is adverse possession by one co-owner against another?,BM25,provisional_heuristic,,L2748.1,S-757ef85d,train,property,land use and ownership
+Q-7d917b4d6f,Would prompt registration protect a new buyer against a prior buyer who has already acquired prescriptive title?,Hybrid,provisional_heuristic,,L3605.1,S-11a4ae69,train,property,land registration
+Q-7dfa8af7b4,The defendant objects to my gift claim before trial. Where do the pleading rules say what facts I need and when the court decides the objection?,Hierarchical,provisional_heuristic,,L3505.1,S-70d9360f,train,property,gifts
+Q-7e497bc371,I bought land during an ownership dispute. Can I join the case?,Dense,provisional_heuristic,,L2022.1,S-c398ebd3,train,property,sales and conveyances
+Q-7f1f4fa227,Whose title must be proved in rei vindicatio if the occupier claims another person owns the land?,Hybrid,provisional_heuristic,,L2271.1,S-fcc68e0e,train,property,land use and ownership
+Q-7fb2993542,I need to leave an unsafe home but I depend on my spouse's income. How can I get protection and money for essentials?,Dense,provisional_heuristic,,L4174.1,S-4291cec4,train,family,maintenance
+Q-808901efb6,An official plans to give public land to someone on special terms. What checks should there be on that decision?,Dense,provisional_heuristic,,L3552.1,S-badd00d4,train,property,land use and ownership
+Q-80d45201e7,Can section 92 evidence help show that an apparent sale was meant as security if the deed uses absolute terms?,Hybrid,provisional_heuristic,,L1924.1,S-0e4524ea,train,property,mortgages
+Q-81254e5793,How can bank records help me enforce a Sri Lankan maintenance order against a payer now working abroad?,Hybrid,provisional_heuristic,,L4371.1,S-05edebc8,train,family,maintenance
+Q-817e469993,Different relatives say different inheritance rules apply to the same plot. How do we decide where to start?,Dense,provisional_heuristic,,L3627.1,S-640d9734,train,family/property,succession and probate
+Q-821c4a8807,Would mutual fault prevent restitution of my advance after our agreement to buy land fell through?,Hybrid,provisional_heuristic,,L4055.1,S-b8fb5a43,train,property,sales and conveyances
+Q-8296f0f69f,My spouse filed for divorce overseas even though we both have strong ties here. Could that decision affect me here?,Dense,provisional_heuristic,,L2366.1,S-93c88006,train,family,divorce and separation
+Q-8311b8394a,We found receipts the executor left out after the judge approved the accounts. Can they still be examined?,Dense,provisional_heuristic,,L1549.1,S-705c54cb,train,family/property,succession and probate
+Q-834ed9352b,Someone living on the land I'm buying says they bought it first. What should I check?,Dense,provisional_heuristic,,L3605.1,S-11a4ae69,train,property,land registration
+Q-83755a5efe,Would a plaint for separation a mensa et thoro need to set out the grounds as well as where we live?,Hybrid,provisional_heuristic,,L1454.1,S-8c5212db,train,family,divorce and separation
+Q-840ce333ed,What standard of proof applies to due execution of a disputed will?,BM25,provisional_heuristic,,L3259.1,S-924fb802,train,family/property,succession and probate
+Q-8414a317e1,How does a no-dues letter from the management corporation fit into the transfer of a condominium unit?,Hybrid,provisional_heuristic,,L0907.1,S-ea848d9f,train,property,land use and ownership
+Q-84340536dd,What can I show under section 29 if someone challenges my Second Class Title before ten years have passed?,Hybrid,provisional_heuristic,,L3618.1,S-f6194849,train,property,land registration
+Q-8477bc210c,Someone hid a transfer that put land beyond my reach as a creditor. Does time run before I discover it?,Dense,provisional_heuristic,,L3992.1,S-c5477475,train,property,prescription
+Q-84b886bf36,The other side says my papers give no reason to undo a gift. How can I show the claim should be heard?,Dense,provisional_heuristic,,L3505.1,S-70d9360f,train,property,gifts
+Q-85def68291,"I'm checking a notarial will for land. In what order do the testator, witnesses and notary need to act?",Hierarchical,provisional_heuristic,,L3691.1,S-bc1c0eb2,train,family/property,succession and probate
+Q-86079c6314,What does impensae utiles mean when a possessor discharges a mortgage?,BM25,provisional_heuristic,,L4000.1,S-8db3a0a1,train,property,mortgages
+Q-863d074bf2,"Which subsections of section 130 cover title deeds, documents held as security and circumstances in which production can be required?",Hierarchical,provisional_heuristic,,L1715.1,S-2f9cb7ef,train,property,mortgages
+Q-86ae02c21a,Could an interim injunction stop a co-owner building on common paddy land before our shares are determined?,Hybrid,provisional_heuristic,,L2841.1,S-6686ee4f,train,property,partition
+Q-86e2f40ece,"How should I work through the registry search, secondary evidence rules and proof of the chain of transfers when folios are lost?",Hierarchical,provisional_heuristic,,L3611.1,S-2ce4a52d,train,property,land registration
+Q-8703c0f914,Can an occupier plead jus tertii merely by alleging that a stranger acquired title by prescription?,Hybrid,provisional_heuristic,,L2255.1,S-88dc4c7c,train,property,prescription
+Q-875e58ec17,I want to split off a small plot to sell. What if it would be smaller than the council allows?,Dense,provisional_heuristic,,L3626.1,S-712c99c4,train,property,land use and ownership
+Q-877be0e4bf,What should my affidavit say about income and needs when I ask for a different maintenance amount?,Hybrid,provisional_heuristic,,L0435.1,S-8748fed6,train,family,maintenance
+Q-87ddb1932d,My in-laws say a house bought in my name belongs to everyone. How can I show whose money paid for it?,Dense,provisional_heuristic,,L3965.1,S-b6c3b05a,train,property,sales and conveyances
+Q-8887c79c38,Which provision establishes registered priority against a Fiscal's sale?,BM25,provisional_heuristic,,L3583.1,S-901644ea,train,property,mortgages
+Q-88897eb3c4,Where does section 2 of the Maintenance Act set out the duty to support a minor?,BM25,provisional_heuristic,,L4372.1,S-e14e476b,train,family,maintenance
+Q-889d5ac597,How do the Maintenance Act provisions on entitlement and filing fit together for a parent applying on behalf of minor children?,Hierarchical,provisional_heuristic,,L4372.1,S-e14e476b,train,family,maintenance
+Q-88a29f1f26,My deed went on the wrong register page. Does a buyer who recorded a later deed now have a better claim?,Dense,provisional_heuristic,,L3578.1,S-4e5593ee,train,property,land registration
+Q-88a4b074d2,"Where should a student look in the maintenance rules for eligibility, evidence of study and evidence of financial need?",Hierarchical,provisional_heuristic,,L4648.1,S-39708257,train,family,maintenance
+Q-892dea91f1,Could registration of a sale to a bona fide purchaser put the land beyond my later claim to revoke the gift?,Hybrid,provisional_heuristic,,L4416.1,S-5de7a825,train,property,gifts
+Q-8955240a27,What is a discharge of a registered mortgage bond?,BM25,provisional_heuristic,,L2105.1,S-66e997ae,train,property,mortgages
+Q-8968a8d95e,Does transferring land in satisfaction of mahar change how the deed is classified for stamp duty?,Hybrid,provisional_heuristic,,L4271.1,S-9627f3ff,train,family/property,gifts
+Q-8a20946927,I trusted my religious adviser to act for me. Would section 111 affect who must prove good faith in the gift?,Hybrid,provisional_heuristic,,L4436.1,S-be35a3e3,train,property,gifts
+Q-8a5c00c5bf,How should I connect my evidence to the grounds stated in the divorce plaint before filing?,Hybrid,provisional_heuristic,,L4778.1,S-6a709f10,train,family,divorce and separation
+Q-8a77cbd1bf,Does registration in the wrong folio still give my earlier deed priority against a later purchaser?,Hybrid,provisional_heuristic,,L3578.1,S-4e5593ee,train,property,land registration
+Q-8aeb3303b1,What is undue influence in an inter vivos donation?,BM25,provisional_heuristic,,L4272.1,S-8139b39b,train,property,gifts
+Q-8af918bdc1,I paid off my bank mortgage but the bank has not cancelled the mortgage bond. What should I do?,Dense,provisional_heuristic,,L2105.1,S-66e997ae,train,property,mortgages
+Q-8b13d96aec,I manage the affairs of a widow who cannot act for herself. Who can deal with her late husband's estate?,Dense,provisional_heuristic,,L3360.1,S-5e9fc003,train,family/property,succession and probate
+Q-8b544ef5cd,"What findings about payment, intention and value are needed under the trust rules and the cases on gross inadequacy of price?",Hierarchical,provisional_heuristic,,L2452.1,S-19fb698d,train,property,sales and conveyances
+Q-8b6cf8d048,"What do the land-sale authorities require for an order to complete the sale, and how do they measure loss if that order is unavailable?",Hierarchical,provisional_heuristic,,L4057.1,S-c49d02fa,train,property,sales and conveyances
+Q-8b95ea9b69,"If heirs disagree about the trustee, does the wakf deed settle who has power to appoint a successor?",Hybrid,provisional_heuristic,,L4579.1,S-b78ea871,train,family/property,succession and probate
+Q-8bec1b46f4,"Where in the protection-order procedure should I look for changing residential terms, arranging safe accommodation and enforcing the order?",Hierarchical,provisional_heuristic,,L4109.1,S-fb93c88f,train,family,domestic protection
+Q-8c0b51c7be,I've lost my job and cannot keep paying the amount the court set. What should I do before I miss a payment?,Dense,provisional_heuristic,,L4175.1,S-cada5ce0,train,family,maintenance
+Q-8c155e672f,What does section 408 of the Civil Procedure Code govern?,BM25,provisional_heuristic,,L2146.1,S-2f0c1fa3,train,family,divorce and separation
+Q-8c65bf5020,The seller says both that I hold the land for them and that my price was too low. How can I answer those claims separately?,Dense,provisional_heuristic,,L2452.1,S-19fb698d,train,property,sales and conveyances
+Q-8caa7f2720,We settled the property dispute years ago. Can my former spouse reopen it simply because the deal now seems bad?,Dense,provisional_heuristic,,L2223.1,S-e706eb7d,train,family/property,matrimonial property
+Q-8ccb71b189,Can a buyer object at judicial settlement if the executor's sale to that buyer is itself being challenged?,Hybrid,provisional_heuristic,,L1553.1,S-7bb31a5e,train,property,sales and conveyances
+Q-8ccd52346b,Does the section 52A remedy still apply if my ouster came more than ten years after partition?,Hybrid,provisional_heuristic,,L2903.1,S-97d622ac,train,property,partition
+Q-8d5b7568e0,How can the condominium by-laws and accounts help me contest a service charge that was never properly approved?,Hybrid,provisional_heuristic,,L1872.1,S-a4af8a72,train,property,land use and ownership
+Q-8d79c72496,Which subsection governs cross-references between continuation folios?,BM25,provisional_heuristic,,L3598.1,S-16e65617,train,property,land registration
+Q-8d8e037532,The sale fell through and we both made mistakes. Can I recover the money I paid up front?,Dense,provisional_heuristic,,L4055.1,S-b8fb5a43,train,property,sales and conveyances
+Q-8dd744dcbb,What is withdrawal with liberty to refile in partition proceedings?,BM25,provisional_heuristic,,L3750.1,S-ef5c1106,train,property,partition
+Q-8e19f0b9b7,Does a solicitor's section 12 declaration need to identify parties discovered after registering lis pendens?,Hybrid,provisional_heuristic,,L2790.1,S-71624df4,train,property,partition
+Q-8e26288339,Do the witnesses to a land gift have to sign while I'm there?,Dense,provisional_heuristic,,L3545.1,S-0ae720df,train,property,gifts
+Q-8e5af30ab6,What is the section 7 priority rule under the Registration of Documents Ordinance?,BM25,provisional_heuristic,,L3614.1,S-41c56571,train,property,partition
+Q-8e62107284,How do the conditions in the Kandyan gift deed and the statutory procedure for revocation apply to neglect of the land?,Hierarchical,provisional_heuristic,,L3535.1,S-4e1f6841,train,property,gifts
+Q-8e6bc894fc,What is a usufructuary mortgage?,BM25,provisional_heuristic,,L1928.1,S-9adc7c03,train,property,mortgages
+Q-8eb454ead0,Where in the intestacy provisions can I follow the order of relatives through to the surviving spouse's entitlement?,Hierarchical,provisional_heuristic,,L3648.1,S-19befbc4,train,family/property,succession and probate
+Q-8ebc41879a,Our land is governed by Thesawalamai personal law and my brothers say daughters cannot inherit. Is that always true?,Hybrid,provisional_heuristic,,L2118.1,S-f39e440a,train,family/property,succession and probate
+Q-8f5abb5165,Can a condominium unit on a state grant be registered before the parent parcel and apartment plan are identified?,Hybrid,provisional_heuristic,,L3619.1,S-ad4ea25f,train,property,land registration
+Q-8f77e092b7,I cannot afford the survey payment by the deadline in my land case. Can I ask for more time?,Dense,provisional_heuristic,,L2789.1,S-9f65a7f0,train,property,partition
+Q-8ffa832f64,"Where in the general-law divorce procedure can I check grounds, venue, pleadings and the evidence needed before filing?",Hierarchical,provisional_heuristic,,L4778.1,S-6a709f10,train,family,divorce and separation
+Q-900d16ba4e,We both want to end our marriage. Does it matter which marriage system we used?,Dense,provisional_heuristic,,L4754.1,S-38a80ff5,train,family,divorce and separation
+Q-901a728cc3,What is priority between instruments from a common grantor?,BM25,provisional_heuristic,,L3599.1,S-324196a3,train,property,land registration
+Q-90ee806215,"What rules establish the spouses' capacity to make a gift, the form of the deed and how the transfer is completed?",Hierarchical,provisional_heuristic,,L4257.1,S-f6826188,train,family/property,gifts
+Q-9110813fe0,What is alimony pendente lite?,BM25,provisional_heuristic,,L4541.1,S-53ccd384,train,family,maintenance
+Q-914340ac1c,What is a joint will between spouses?,BM25,provisional_heuristic,,L3662.1,S-f255e3a2,train,family/property,succession and probate
+Q-9144924717,Would an interim injunction prevent my spouse transferring the house before the matrimonial property issue is heard?,Hybrid,provisional_heuristic,,L4292.1,S-37e7a83a,train,family,divorce and separation
+Q-9173a9e266,"If specific performance is impracticable, what evidence of loss supports damages for the failed land sale?",Hybrid,provisional_heuristic,,L4057.1,S-c49d02fa,train,property,sales and conveyances
+Q-91d7e9fadc,What is revocation of a will by destruction?,BM25,provisional_heuristic,,L3356.1,S-5621cb2f,train,family/property,succession and probate
+Q-9210189112,How would I show that a transfer to a fiancé was a conditional marriage gift rather than an outright donation?,Hybrid,provisional_heuristic,,L4255.1,S-e977d61c,train,property,gifts
+Q-92219e12c9,What is a section 523 application for letters of administration?,BM25,provisional_heuristic,,L3360.1,S-5e9fc003,train,family/property,succession and probate
+Q-92760b72b4,How does a section 533 probate dispute move from stating the contested facts to hearing the evidence?,Hierarchical,provisional_heuristic,,L3290.1,S-0d8326b1,train,family/property,succession and probate
+Q-92c53ef7f6,How does a Fiscal's conveyance help a court-auction buyer obtain possession when the former owner refuses to leave?,Hybrid,provisional_heuristic,,L2139.1,S-5792d401,train,property,land use and ownership
+Q-92c8f5b9a4,"How do the sale agreement, rules on continuing obligations and prescription determine whether specific performance is still available?",Hierarchical,provisional_heuristic,,L2526.1,S-6f1e9b29,train,property,sales and conveyances
+Q-930e98dd66,A relative due to inherit is accused of killing the person who died. How does the estate deal with that accusation?,Dense,provisional_heuristic,,L3213.1,S-d4b0c6fe,train,family/property,succession and probate
+Q-9349109770,The agreement gives a poor description of the parcel. What should I match against the plan before asking the court for a conveyance?,Hierarchical,provisional_heuristic,,L4059.1,S-160974e4,train,property,sales and conveyances
+Q-9395c2f294,What is a deed of separation?,BM25,provisional_heuristic,,L2199.1,S-8c818291,train,family,maintenance
+Q-943bb007ce,What does section 14(d) of the Registration of Title Act address?,BM25,provisional_heuristic,,L3590.1,S-d5b853f3,train,property,land registration
+Q-94692bfe99,I disagree with the application to accept a will. How do I get a disputed fact heard by a judge?,Dense,provisional_heuristic,,L3290.1,S-0d8326b1,train,family/property,succession and probate
+Q-94e68fb889,"How do the registration provisions on folio placement, priority and correction operate when a rival deed has intervened?",Hierarchical,provisional_heuristic,,L3578.1,S-4e5593ee,train,property,land registration
+Q-952e94aa8d,What is an interim injunction under section 54 of the Judicature Act?,BM25,provisional_heuristic,,L2841.1,S-6686ee4f,train,property,partition
+Q-954d591cbe,Which Maintenance Act provisions deal with repeated monthly defaults?,BM25,provisional_heuristic,,L0391.1,S-e172f155,train,family,maintenance
+Q-95c998dc1e,The family occupies one plot but the old court order seems to describe another. What should we compare?,Dense,provisional_heuristic,,L2054.1,S-21bdab86,train,property,partition
+Q-9613c50816,What does section 12(1) of the Land Acquisition Ordinance address?,BM25,provisional_heuristic,,L3579.1,S-4ac13ee4,train,property,land use and ownership
+Q-9673fcb44f,What enforcement can a beneficiary seek under the Trusts Ordinance when the agreed date to transfer the land has passed?,Hybrid,provisional_heuristic,,L3933.1,S-25510b40,train,property,land use and ownership
+Q-96c5f9b683,How does an attachment of salary help enforce several missed maintenance instalments?,Hybrid,provisional_heuristic,,L0391.1,S-e172f155,train,family,maintenance
+Q-96e265f8ed,I gave my fiancée land and then I broke off the engagement. Does it matter that it was my decision?,Dense,provisional_heuristic,,L4254.1,S-c88904d2,train,property,gifts
+Q-96e3732a76,What is acquiescence in a boundary encroachment?,BM25,provisional_heuristic,,L2028.1,S-0edf77a4,train,property,land use and ownership
+Q-977c939880,I found out about the divorce after judgment. How do I trace service in the court file and challenge the decree?,Hierarchical,provisional_heuristic,,L3779.1,S-2db76d99,train,family,divorce and separation
+Q-97ccfa719c,"How do the Civil Procedure Code rules on filing accounts, judicial settlement and omitted receipts fit together after approval?",Hierarchical,provisional_heuristic,,L1549.1,S-705c54cb,train,family/property,succession and probate
+Q-97dcc0958e,Is it too late to sue on an old loan secured on a house?,Dense,provisional_heuristic,,L2558.1,S-258d93f9,train,property,mortgages
+Q-980fe7b6bd,Would dependence on my spouse when I signed affect a section 111 challenge to our maintenance agreement?,Hybrid,provisional_heuristic,,L4463.1,S-08db6a9e,train,family,maintenance
+Q-989b8dbc50,Which execution provisions in the wills and frauds legislation should be checked alongside the notary's duties before challenging a will?,Hierarchical,provisional_heuristic,,L3142.1,S-95c1ad39,train,family/property,succession and probate
+Q-989e77e5b3,Which Act addresses a fidei commissary's right of repurchase?,BM25,provisional_heuristic,,L3469.1,S-bff8da7b,train,property,sales and conveyances
+Q-9966dacf07,What is the collusion exception in section 7(2) of the Registration of Documents Ordinance?,BM25,provisional_heuristic,,L3621.1,S-a158907a,train,property,land registration
+Q-998e7a4c20,What does section 93 of the Trusts Ordinance address in a subsequent sale?,BM25,provisional_heuristic,,L2491.1,S-d37aa5fc,train,property,sales and conveyances
+Q-99b3cbd43e,Would section 15(2) affect a pending action if the house vested in the Commissioner after the executrix sued?,Hybrid,provisional_heuristic,,L3874.1,S-95d88a81,train,family/property,succession and probate
+Q-99bf2a910c,Which authority approves an urban subdivision plan?,BM25,provisional_heuristic,,L3626.1,S-712c99c4,train,property,land use and ownership
+Q-9a2a859a51,I want to leave land by will. Who needs to be present when I sign it?,Dense,provisional_heuristic,,L3691.1,S-bc1c0eb2,train,family/property,succession and probate
+Q-9a59416a13,What formality does section 2 of the Prevention of Frauds Ordinance require for a land agreement?,BM25,provisional_heuristic,,L1953.1,S-0b6c5072,train,property,sales and conveyances
+Q-9b0148da3d,Which Evidence Ordinance section concerns birth during marriage?,BM25,provisional_heuristic,,L1640.1,S-86965929,train,family,divorce and separation
+Q-9b42af5bb6,Which Civil Procedure Code provision calls for an executor's account?,BM25,provisional_heuristic,,L1544.1,S-3ad3bae1,train,family/property,succession and probate
+Q-9b937dc990,Someone promised me land to honour a moral obligation. Can I enforce the promise even though no money changed hands?,Dense,provisional_heuristic,,L4280.1,S-fe6d18d3,train,property,gifts
+Q-9bc3c2be78,Which parts of the account mandate and estate procedure determine who can withdraw the balance and what proof the bank needs?,Hierarchical,provisional_heuristic,,L4053.1,S-3f832cda,train,family/property,matrimonial property
+Q-9c1c5d9fb5,Which parts of the separation and dissolution rules distinguish time since the decree from time living apart without a decree?,Hierarchical,provisional_heuristic,,L1455.1,S-55926f1b,train,family,divorce and separation
+Q-9c38ba26b8,Mother left a will but nobody was named to carry it out. Who deals with her bills and gifts?,Dense,provisional_heuristic,,L0509.1,S-497e7f57,train,family/property,succession and probate
+Q-9cbd605286,Does section 112 allow evidence of non-access to be raised in a dispute about a child born during marriage?,Hybrid,provisional_heuristic,,L1640.1,S-86965929,train,family,divorce and separation
+Q-9d189208be,"Which clauses in a separation deed should cover payments and property, and which formalities matter if land is transferred?",Hierarchical,provisional_heuristic,,L2199.1,S-8c818291,train,family,maintenance
+Q-9e2b3fab2f,"How do the partition possession remedy, its time limit and an ordinary title action fit together after a late dispossession?",Hierarchical,provisional_heuristic,,L2903.1,S-97d622ac,train,property,partition
+Q-9ecbce44ff,Who is a relevant person under the Prevention of Domestic Violence Act?,BM25,provisional_heuristic,,L4103.1,S-bf1f614c,train,family,domestic protection
+Q-9f1acb742a,"Which acquisition notices, vesting provision and registry entries should I follow to trace the change of title?",Hierarchical,provisional_heuristic,,L3579.1,S-4ac13ee4,train,property,land use and ownership
+Q-9f879123ea,Does filing a section 14 maintenance appeal suspend the order I'm challenging?,Hybrid,provisional_heuristic,,L0354.1,S-805bb377,train,family,maintenance
+Q-9fbac2e739,The family found a signed will but doubts about the witnesses remain. How can we check whether it counts?,Dense,provisional_heuristic,,L3142.1,S-95c1ad39,train,family/property,succession and probate
+Q-a02cb8db56,How could receipts and deeds establish that an asset now held by my spouse came from my dowry?,Hybrid,provisional_heuristic,,L4052.1,S-03eab65a,train,family/property,matrimonial property
+Q-a11cb6f5c7,Our plot is already split into pieces too small to market. How can the owners obtain clear records of their interests?,Dense,provisional_heuristic,,L3590.1,S-d5b853f3,train,property,land registration
+Q-a1f35c7570,How should I read the revocation clause alongside the statutory exception and the Kandyan cases interpreting it?,Hierarchical,provisional_heuristic,,L3530.1,S-894911b5,train,property,gifts
+Q-a20918c52d,Where in the compromise provisions and related cases can I find how consent is recorded and the grounds for setting it aside?,Hierarchical,provisional_heuristic,,L2146.1,S-2f0c1fa3,train,family,divorce and separation
+Q-a2cae52773,"If forgery is alleged, what does the civil standard require from the people who witnessed execution of the will?",Hybrid,provisional_heuristic,,L3259.1,S-924fb802,train,family/property,succession and probate
+Q-a2cf3287d8,"What does the Registration of Documents Ordinance require me to trace from the seller's title search through registration, including the exception for collusion?",Hierarchical,provisional_heuristic,,L3637.1,S-30e74b02,train,property,land registration
+Q-a31d8030d9,The trust has ended but the person holding my land will not sign it over. What can I do?,Dense,provisional_heuristic,,L3933.1,S-25510b40,train,property,land use and ownership
+Q-a34eadce14,What is an amicable partition deed?,BM25,provisional_heuristic,,L4312.1,S-e5e3c44d,train,property,partition
+Q-a368312a8e,Does section 13 protect a second minor who inherits before the first minor reaches adulthood?,Hybrid,provisional_heuristic,,L2676.1,S-dd2712f7,train,property,prescription
+Q-a4ab1b40fe,I learned about an estate case before it was finished. Can I join it and explain why I am an heir?,Dense,provisional_heuristic,,L3369.1,S-b68f1307,train,family/property,succession and probate
+Q-a4acc132a1,What power is given by section 2 of the Definition of Boundaries Ordinance?,BM25,provisional_heuristic,,L4066.1,S-35e3b5e7,train,property,land use and ownership
+Q-a5216fc90d,Can section 116 stop a neighbour denying my title if they originally entered the property with my permission?,Hybrid,provisional_heuristic,,L2055.1,S-52b70d1d,train,property,land use and ownership
+Q-a53a4ec0fe,Could I collect my monthly support at a post office?,Dense,provisional_heuristic,,L0370.1,S-a00ad2b1,train,family,maintenance
+Q-a54a104ae6,Would section 130 protect a witness asked to produce title deeds to their own mortgaged property?,Hybrid,provisional_heuristic,,L1715.1,S-2f9cb7ef,train,property,mortgages
+Q-a55d45059e,"How do the sale deed, repurchase terms and evidence of permission determine when the former owner must give up occupation?",Hierarchical,provisional_heuristic,,L3092.1,S-edee74f2,train,property,sales and conveyances
+Q-a56ff4f637,I'm over eighteen and still at university. Could I qualify for help with living costs?,Dense,provisional_heuristic,,L4648.1,S-39708257,train,family,maintenance
+Q-a58de434a7,Can I ask for restoration of a maintenance application if I can document why I missed the hearing?,Hybrid,provisional_heuristic,,L4093.1,S-1f0cdc1a,train,family,maintenance
+Q-a604bc3c48,Which Civil Procedure Code provision addresses participation in a judicial settlement of an estate?,BM25,provisional_heuristic,,L1553.1,S-7bb31a5e,train,property,sales and conveyances
+Q-a6108d8509,Which documents trace an apartment sale from the registered plan and payment clearances to execution and registration of the unit deed?,Hierarchical,provisional_heuristic,,L0907.1,S-ea848d9f,train,property,land use and ownership
+Q-a663080da9,"Which parts of the settlement, employment records and enforcement rules determine whether a pension or gratuity is covered and collectible?",Hierarchical,provisional_heuristic,,L4089.1,S-32549557,train,family/property,matrimonial property
+Q-a667311151,Someone drove me off my allotted plot more than ten years after it was divided. Can I still recover it?,Dense,provisional_heuristic,,L2903.1,S-97d622ac,train,property,partition
+Q-a6d8ad1a09,Does paying nothing for continued occupation make the former owner a licensee during the repurchase period?,Hybrid,provisional_heuristic,,L3092.1,S-edee74f2,train,property,sales and conveyances
+Q-a71ed9441a,"How do the protection-order and maintenance procedures fit together, from urgent safety measures to proof of financial need?",Hierarchical,provisional_heuristic,,L4174.1,S-4291cec4,train,family,maintenance
+Q-a79816c3c5,"Which parts of the 2016 prescription legislation set out who qualifies, which land is covered and how the claim must be brought?",Hierarchical,provisional_heuristic,,L2700.1,S-ed5be855,train,family/property,succession and probate
+Q-a81b677eb9,"How do the mortgage terms and the prescription provisions distinguish payment in advance, interest falling due and the date of suit?",Hierarchical,provisional_heuristic,,L2567.1,S-6e15ce1b,train,property,mortgages
+Q-a8552fbdad,What is the burden of proof in a vindicatory action for a house?,BM25,provisional_heuristic,,L3861.1,S-eb45df79,train,property,land use and ownership
+Q-a85c9f1974,"Which parts of the acquisition and compensation procedure cover good-faith improvements, valuation evidence and objections to the award?",Hierarchical,provisional_heuristic,,L2209.1,S-a41f6401,train,property,land use and ownership
+Q-a890920f26,My parents gave me land as a dowry. Can they demand it back like an ordinary present?,Dense,provisional_heuristic,,L3536.1,S-4e8279e6,train,family/property,gifts
+Q-a8dc2a5723,Can regret years later undo a compromise recorded under section 408 if nobody alleges fraud?,Hybrid,provisional_heuristic,,L2223.1,S-e706eb7d,train,family/property,matrimonial property
+Q-a93b3a5a37,What is substituted service in a maintenance proceeding?,BM25,provisional_heuristic,,L4563.1,S-ae24264a,train,family,maintenance
+Q-a98a841ebb,Does the language of our Kandyan deed point to a donatio propter nuptias or an ordinary family gift?,Hybrid,provisional_heuristic,,L3523.1,S-51f20e64,train,property,gifts
+Q-a9bf602d26,How does the date the mortgage principal became due affect prescription on the bond?,Hybrid,provisional_heuristic,,L2558.1,S-258d93f9,train,property,mortgages
+Q-aaacfd971f,An official wants my deeds for a boundary inquiry. Can I ask to see their authority?,Dense,provisional_heuristic,,L4066.1,S-35e3b5e7,train,property,land use and ownership
+Q-aab4fab23a,Is it misjoinder to claim title and the unpaid price when both claims arise out of the same conveyance?,Hybrid,provisional_heuristic,,L2300.1,S-f39c1d97,train,property,sales and conveyances
+Q-aae8b25ad0,What memorandum is required by section 4(2) of the Partition Law?,BM25,provisional_heuristic,,L2801.1,S-5c88db24,train,property,partition
+Q-abc3ba1343,"Which recognition rules deal with the foreign court's authority, my opportunity to be heard and the decree's effect locally?",Hierarchical,provisional_heuristic,,L2366.1,S-93c88006,train,family,divorce and separation
+Q-aca74a489a,Which body levies condominium service charges under the Apartment Ownership Law?,BM25,provisional_heuristic,,L1872.1,S-a4af8a72,train,property,land use and ownership
+Q-acb88eb5a8,I signed a marriage agreement that leaves me almost nothing to live on. Can I challenge how it was obtained?,Dense,provisional_heuristic,,L4463.1,S-08db6a9e,train,family,maintenance
+Q-acb908c41c,Can I seek more time under the Partition Law before the preliminary survey deposit falls due?,Hybrid,provisional_heuristic,,L2789.1,S-9f65a7f0,train,property,partition
+Q-acf77f3741,"How do registration of a pending action, transfer during litigation and section 404 participation affect the new buyer?",Hierarchical,provisional_heuristic,,L2022.1,S-c398ebd3,train,property,sales and conveyances
+Q-ad4604d10a,"How do the provisions for demanding an account, examining it and requiring further disclosure work before final settlement?",Hierarchical,provisional_heuristic,,L1544.1,S-3ad3bae1,train,family/property,succession and probate
+Q-ad5522a19f,How do the estate representation rules and the elements of prescription apply to a claim against land left intestate?,Hierarchical,provisional_heuristic,,L3384.1,S-a0af9e33,train,property,prescription
+Q-ae1566c76c,"How do the settlement instrument, rules on court approval and later abolition legislation bear on a historical sale for taxes?",Hierarchical,provisional_heuristic,,L3440.1,S-e05aa3fa,train,family/property,succession and probate
+Q-ae6de62092,"I still want the plot, but the seller may be unable to transfer it. How would I ask for money instead?",Dense,provisional_heuristic,,L4057.1,S-c49d02fa,train,property,sales and conveyances
+Q-ae82cbdf07,Which parts of the domestic violence statute explain who qualifies in an unmarried relationship and how interim protection is obtained?,Hierarchical,provisional_heuristic,,L4043.1,S-886beba3,train,family,domestic protection
+Q-aea0458f42,What condition of a Kandyan gift was considered in Tikira v. Tikira?,BM25,provisional_heuristic,,L3535.1,S-4e1f6841,train,property,gifts
+Q-afd29316e2,"Which parts of a maintenance filing contain the signed request, statement of material facts and supporting records?",Hierarchical,provisional_heuristic,,L0435.1,S-8748fed6,train,family,maintenance
+Q-b01049c0db,How do the injunction procedure and the partition inquiry fit together when construction on undivided paddy land has begun?,Hierarchical,provisional_heuristic,,L2841.1,S-6686ee4f,train,property,partition
+Q-b072d6cb15,Can co-owners seek removal of the manager appointed under the Registration of Title Act if the accounts are missing?,Hybrid,provisional_heuristic,,L3640.1,S-f909d5b0,train,property,land registration
+Q-b08aafb72b,We never signed a separation agreement. How can I show what I put into the property during a long marriage?,Dense,provisional_heuristic,,L2200.1,S-897825a8,train,family/property,matrimonial property
+Q-b0950d2a3d,Which disability provision in the Prescription Ordinance concerns minority?,BM25,provisional_heuristic,,L2676.1,S-dd2712f7,train,property,prescription
+Q-b0cd08bdcc,"The estate's accounts put my purchase in question. Where do I find the provisions on notice, objecting and reviewing the decision?",Hierarchical,provisional_heuristic,,L1553.1,S-7bb31a5e,train,property,sales and conveyances
+Q-b0e8fc3b00,Where in section 112 can I identify the presumption about birth during marriage and the circumstances that can displace it?,Hierarchical,provisional_heuristic,,L1640.1,S-86965929,train,family,divorce and separation
+Q-b10f27740e,"How do the ownership and evidence rules deal with documentary title, the occupier's possession and any claim based on time?",Hierarchical,provisional_heuristic,,L3861.1,S-eb45df79,train,property,land use and ownership
+Q-b16286d931,"Where in the maintenance rules can I find who may apply for a child, how each parent's means are examined and how payment is ordered?",Hierarchical,provisional_heuristic,,L3754.1,S-9a324489,train,family,maintenance
+Q-b189d08e26,Where in the Partition Law and its cases can I distinguish a correctable procedural defect from one that undermines the decree?,Hierarchical,provisional_heuristic,,L2813.1,S-0728c626,train,property,partition
+Q-b18d9741c7,What application can estate creditors make under section 720(a)?,BM25,provisional_heuristic,,L1547.1,S-df035dc5,train,family/property,succession and probate
+Q-b1a64a8100,How should the disputed strip be described under section 41 if the building has crossed the boundary for years?,Hybrid,provisional_heuristic,,L2069.1,S-e95dea59,train,property,land use and ownership
+Q-b1b4e25a7a,How do the registration and prescription authorities distinguish proving a conveyance from using it to explain the start of possession?,Hierarchical,provisional_heuristic,,L3587.1,S-35c2b435,train,property,land registration
+Q-b216624037,What does purchaser pendente lite mean?,BM25,provisional_heuristic,,L2022.1,S-c398ebd3,train,property,sales and conveyances
+Q-b248eb9264,What is laesio enormis in a land sale?,BM25,provisional_heuristic,,L2452.1,S-19fb698d,train,property,sales and conveyances
+Q-b2e0e8e48d,Which parts of the compromise procedure and evidence rules address capacity when the settlement was signed and how to challenge it?,Hierarchical,provisional_heuristic,,L2222.1,S-c0369815,train,family/property,matrimonial property
+Q-b3086e86df,What did Fernando v. Caroline say about signing a deed in the executant's presence?,BM25,provisional_heuristic,,L3545.1,S-0ae720df,train,property,gifts
+Q-b3ebee3140,Can the court deal with a section 147 objection before hearing evidence on whether the gift deed is valid?,Hybrid,provisional_heuristic,,L3505.1,S-70d9360f,train,property,gifts
+Q-b4f4fbd9c2,How do the finality provision and damages provision of the Partition Law work together for someone left out of the case?,Hierarchical,provisional_heuristic,,L3724.1,S-6d260220,train,property,partition
+Q-b580fd9e49,Which intestacy provisions deal with half-brothers and half-sisters?,BM25,provisional_heuristic,,L3125.1,S-cbe0d778,train,family/property,succession and probate
+Q-b641009f97,"Which stages of the judicial separation procedure cover choosing the court, drafting the plaint and obtaining a decree?",Hierarchical,provisional_heuristic,,L1454.1,S-8c5212db,train,family,divorce and separation
+Q-b6c9a875c3,What is testamentary capacity at execution?,BM25,provisional_heuristic,,L3229.1,S-c32416c5,train,family/property,succession and probate
+Q-b6cd47b2ce,How does the wording of the will distinguish a demonstrative legacy from a gift of the account itself?,Hybrid,provisional_heuristic,,L0524.1,S-58953fbb,train,family/property,succession and probate
+Q-b6f5bff32c,Could a partition decree cover land shown on the survey but outside the corpus pleaded by the plaintiff?,Hybrid,provisional_heuristic,,L2785.1,S-40a53766,train,property,partition
+Q-b77422abf5,Which ordinance governs prescription of maintenance arrears?,BM25,provisional_heuristic,,L2705.1,S-5831264e,train,family,maintenance
+Q-b77de7806e,I sold my old house for a promised replacement. Can I make the seller let me move in?,Dense,provisional_heuristic,,L1932.1,S-930ea97e,train,family/property,matrimonial property
+Q-b7ba2cffc6,Could interim alimony cover my living costs before the court decides the divorce?,Hybrid,provisional_heuristic,,L4541.1,S-53ccd384,train,family,maintenance
+Q-b7dda09cae,How do the intestacy provisions move from searching successive degrees of kinship to disposing of an estate without an heir?,Hierarchical,provisional_heuristic,,L3185.1,S-e52ae5a9,train,family/property,succession and probate
+Q-b7f31fffc6,Which mortgage actions are covered by section 5 of the Prescription Ordinance?,BM25,provisional_heuristic,,L2558.1,S-258d93f9,train,property,mortgages
+Q-b84121ec41,How can I clear the mortgage entry from my land folio if the bank acknowledges repayment but has not signed a discharge?,Hybrid,provisional_heuristic,,L2105.1,S-66e997ae,train,property,mortgages
+Q-b8a30ec048,Which ordinance governs a prior buyer's claim by prescription?,BM25,provisional_heuristic,,L3605.1,S-11a4ae69,train,property,land registration
+Q-b8eb071351,Who may apply under section 2 of the Prevention of Domestic Violence Act?,BM25,provisional_heuristic,,L4039.1,S-774de431,train,family,domestic protection
+Q-b96024c792,What is the repurchase clause considered in Lebbe v. Kiribanda?,BM25,provisional_heuristic,,L2527.1,S-0cd74801,train,property,sales and conveyances
+Q-b99a63712b,How do sections 3 and 13 of the Prescription Ordinance interact when land passes successively between minors?,Hierarchical,provisional_heuristic,,L2676.1,S-dd2712f7,train,property,prescription
+Q-b9a2ce419c,Which Civil Procedure Code provision governs a recorded compromise?,BM25,provisional_heuristic,,L2223.1,S-e706eb7d,train,family/property,matrimonial property
+Q-ba1eac78fa,How would a concealed usufructuary mortgage affect my demand for vacant possession after paying the agreed price?,Hybrid,provisional_heuristic,,L1928.1,S-9adc7c03,train,property,mortgages
+Q-ba9a484adf,"Which parts of the Civil Procedure Code cover urgent restraint, the evidence supporting it and the later hearing on the property?",Hierarchical,provisional_heuristic,,L4292.1,S-37e7a83a,train,family,divorce and separation
+Q-bab31c6851,Does a bequest for church work meet the charitable-trust provisions if the will also restricts later transfers?,Hybrid,provisional_heuristic,,L3453.1,S-6eb3f7f7,train,property,gifts
+Q-bb302a7de6,What is first registration under the Registration of Title Act?,BM25,provisional_heuristic,,L3628.1,S-82ce4af4,train,property,land registration
+Q-bc2d2cb7cb,Does money handed to a child count as proper payment of their inheritance?,Dense,provisional_heuristic,,L3362.1,S-38d9a3fb,train,family/property,succession and probate
+Q-bd07f8dac0,Could secondary evidence under section 65 fill the gap left by a missing registry folio?,Hybrid,provisional_heuristic,,L3611.1,S-2ce4a52d,train,property,land registration
+Q-bd57d3f636,Nobody formally handled my grandfather's estate. Can someone still gain ownership by occupying one of his fields?,Dense,provisional_heuristic,,L3384.1,S-a0af9e33,train,property,prescription
+Q-bde2e21600,How do the initial nomination requirement and the substitution rules in section 81 operate when no memorandum was filed?,Hierarchical,provisional_heuristic,,L2801.1,S-5c88db24,train,property,partition
+Q-bdfe5800ba,Which registration statute covers title to individual condominium parcels?,BM25,provisional_heuristic,,L3619.1,S-ad4ea25f,train,property,land registration
+Q-be2010b806,What is the Prescription (Special Provisions) Act No. 5 of 2016?,BM25,provisional_heuristic,,L2700.1,S-ed5be855,train,family/property,succession and probate
+Q-bea5b748a4,Would tender after the deadline in a repurchase clause support specific performance against the buyer?,Hybrid,provisional_heuristic,,L2527.1,S-0cd74801,train,property,sales and conveyances
+Q-bee3cece42,Could section 93 give effect to an unregistered agreement against a later buyer who knew about it?,Hybrid,provisional_heuristic,,L1952.1,S-9f55d197,train,property,land use and ownership
+Q-bef6dd22da,Can a return of service be challenged if it says I received the divorce summons at a house I had already left?,Hybrid,provisional_heuristic,,L3779.1,S-2db76d99,train,family,divorce and separation
+Q-bf2672f6f1,My husband hurts me and threatens me at home. What can I take to court to ask for immediate protection?,Dense,provisional_heuristic,,L4035.1,S-8c3128f3,train,family,domestic protection
+Q-c0569c5b15,"At which stages of seizure, claim inquiry and sale does the court recognise a secured creditor who never held the property?",Hierarchical,provisional_heuristic,,L1233.1,S-98f17aa1,train,property,mortgages
+Q-c078f48498,What is a purchase-money resulting trust?,BM25,provisional_heuristic,,L3965.1,S-b6c3b05a,train,property,sales and conveyances
+Q-c094a3a314,"How do the statutory vesting date, evidence of the transfer and the procedural rules affect an executrix's pending case?",Hierarchical,provisional_heuristic,,L3874.1,S-95d88a81,train,family/property,succession and probate
+Q-c1021be837,"How do the registration rules link the two original folios, the consolidated folio and the priority of later entries?",Hierarchical,provisional_heuristic,,L3635.1,S-23767e27,train,property,land registration
+Q-c12d0bdfd6,How would section 14 affect an owner's claim if the disability arose only after prescription began?,Hybrid,provisional_heuristic,,L2698.1,S-ae427d6d,train,property,prescription
+Q-c1abf1b7c0,Can a buyer rely on section 7 after a double sale if the first purchaser alleges collusion?,Hybrid,provisional_heuristic,,L3637.1,S-30e74b02,train,property,land registration
+Q-c203ebe1b2,Does the Prevention of Domestic Violence Act cover abuse by an adult son who lives with his mother?,Hybrid,provisional_heuristic,,L4103.1,S-bf1f614c,train,family,domestic protection
+Q-c2d5e95978,We're moving apart and want to write down who pays the bills and who keeps the house. What makes it enforceable?,Dense,provisional_heuristic,,L2199.1,S-8c818291,train,family,maintenance
+Q-c322f98cf2,"How do the procedural rules on changes of interest, amendment and relief apply after the plaintiff acquires the remaining share?",Hierarchical,provisional_heuristic,,L2020.1,S-426c5057,train,property,sales and conveyances
+Q-c351f98933,I let my neighbour use the land as a favour. Can they now say I never owned it?,Dense,provisional_heuristic,,L2055.1,S-52b70d1d,train,property,land use and ownership
+Q-c3bbea5778,Can a missing continuation-folio reference cost me priority if the Registrar made the omission?,Hybrid,provisional_heuristic,,L3598.1,S-16e65617,train,property,land registration
+Q-c3d3b09847,"I'm trying to recover my plot, but the occupier says it belongs to someone else entirely. What must I prove about my own title?",Dense,provisional_heuristic,,L2271.1,S-fcc68e0e,train,property,land use and ownership
+Q-c3d486a969,The divorce settlement mentions retirement money. How do I find out what my former spouse actually received?,Dense,provisional_heuristic,,L4089.1,S-32549557,train,family/property,matrimonial property
+Q-c44baef591,"What do the gift and registration authorities say about the timing of revocation, the buyer's notice and joining the buyer to proceedings?",Hierarchical,provisional_heuristic,,L4416.1,S-5de7a825,train,property,gifts
+Q-c46db24a27,"If a notarial will leaves a plot to my sister, what does the notary have to witness at execution?",Hybrid,provisional_heuristic,,L3691.1,S-bc1c0eb2,train,family/property,succession and probate
+Q-c471a9c68f,What estate-ownership issue was decided in Gunaratnam v. Sellammah?,BM25,provisional_heuristic,,L3257.1,S-b22acffb,train,family/property,succession and probate
+Q-c49b2e360b,Does the effect of a judgment in rem depend on how notice was given in a partition action?,Hybrid,provisional_heuristic,,L2780.1,S-85531d5a,train,property,partition
+Q-c53d1197ef,What is identification of the corpus in a partition decree?,BM25,provisional_heuristic,,L2054.1,S-21bdab86,train,property,partition
+Q-c5c0d04bc0,How do substitution under section 81 and the court's power to revisit an order interact when an heir was denied a hearing?,Hierarchical,provisional_heuristic,,L2804.1,S-6d3da3cd,train,property,partition
+Q-c5f4c4b541,My spouse and I live in different places. Where do I start our divorce case?,Dense,provisional_heuristic,,L0136.1,S-b0b3dca1,train,family,divorce and separation
+Q-c62e961b9f,Would invoices for improvements support compensation under the Land Acquisition Act if I believed the property was mine?,Hybrid,provisional_heuristic,,L2209.1,S-a41f6401,train,property,land use and ownership
+Q-c63971bb21,My husband farmed land under a state permit and has died. Can I stay there?,Dense,provisional_heuristic,,L1938.1,S-2939ab61,train,family/property,matrimonial property
+Q-c73913fc82,"How do the deed formalities, limits on oral evidence and trust exceptions apply to a claimed unwritten promise about land?",Hierarchical,provisional_heuristic,,L2468.1,S-f091e9bc,train,property,land use and ownership
+Q-c7800babff,Can a grown child who cannot support herself ask her parents for help?,Dense,provisional_heuristic,,L4374.1,S-86f73cbc,train,family,maintenance
+Q-c7c4a30a31,"Which passages in the donation cases deal with dependence, independent advice and the burden of showing that a family gift was voluntary?",Hierarchical,provisional_heuristic,,L4272.1,S-8139b39b,train,property,gifts
+Q-c8d2eebf11,"I've repaid the bank. What takes the loan from a final payment receipt to a clean registry entry, and what if the bank won't sign?",Hierarchical,provisional_heuristic,,L2105.1,S-66e997ae,train,property,mortgages
+Q-c8fd8746cf,I reserved a chance to buy back my land. What happens if I miss the date in our deed?,Dense,provisional_heuristic,,L2527.1,S-0cd74801,train,property,sales and conveyances
+Q-c93a70bd92,Does section 35 require me to account for a lifetime gift before sharing my parent's intestate estate?,Hybrid,provisional_heuristic,,L3654.1,S-a9057ba4,train,family/property,succession and probate
+Q-c9c064df77,What is a non-possessory lien in execution proceedings?,BM25,provisional_heuristic,,L1233.1,S-98f17aa1,train,property,mortgages
+Q-cafcc4ed96,Who may apply for a child's maintenance under the Maintenance Act?,BM25,provisional_heuristic,,L3754.1,S-9a324489,train,family,maintenance
+Q-cbbd2426b0,"Which parts of section 48 deal with a minor left without representation, the application for relief and the available orders?",Hierarchical,provisional_heuristic,,L2897.1,S-7dad7c8a,train,property,partition
+Q-cc0ee86baa,Who qualifies as disabled adult offspring under section 2(4) of the Maintenance Act?,BM25,provisional_heuristic,,L0382.1,S-6c12e04a,train,family,maintenance
+Q-cc528cafb0,I paid the full price for a house and then found someone entitled to stay there for a loan. What can I claim from the seller?,Dense,provisional_heuristic,,L1928.1,S-9adc7c03,train,property,mortgages
+Q-cc665f57b4,Which parts of the domestic violence statute define covered family members and explain how a parent can obtain protective terms?,Hierarchical,provisional_heuristic,,L4103.1,S-bf1f614c,train,family,domestic protection
+Q-cc76102365,Would an express denial of my share change when prescription begins to run between the co-owners?,Hybrid,provisional_heuristic,,L2748.1,S-757ef85d,train,property,land use and ownership
+Q-cc8853c1be,Who appoints a manager of co-owned land under the Registration of Title Act?,BM25,provisional_heuristic,,L3640.1,S-f909d5b0,train,property,land registration
+Q-cd50fc0304,How do I connect the trust provision on who supplied the money with the evidence of intention and the relief a spouse can seek?,Hierarchical,provisional_heuristic,,L0169.1,S-f8a88484,train,family/property,matrimonial property
+Q-cd6eb306d9,"Which parts of the title-registration regime deal with appointment of a manager, oversight of the property and a request to replace them?",Hierarchical,provisional_heuristic,,L3640.1,S-f909d5b0,train,property,land registration
+Q-cdcda64af5,"How should the mahar clause, transfer formalities and stamp classification be read together when examining the deed?",Hierarchical,provisional_heuristic,,L4271.1,S-9627f3ff,train,family/property,gifts
+Q-ce47a39c59,Could evidence that I helped acquire the farmland support a trust claim alongside maintenance for living costs?,Hybrid,provisional_heuristic,,L3962.1,S-5b4aaa21,train,family,maintenance
+Q-ce5c9bb73b,The shared roof leaks into my flat. Who can make management fix it?,Dense,provisional_heuristic,,L1871.1,S-8b0ed472,train,property,land use and ownership
+Q-ce6e9dcd0e,"What parts of the mortgage bond and the prescription rules should I compare to identify the due date, later payments and filing deadline?",Hierarchical,provisional_heuristic,,L2558.1,S-258d93f9,train,property,mortgages
+Q-ce844ff6af,Could I obtain specific performance if I can prove the deposit and produce the notarial sale agreement?,Hybrid,provisional_heuristic,,L1953.1,S-0b6c5072,train,property,sales and conveyances
+Q-cee2d2aebb,What medical and financial evidence would support a section 2(4) claim for an adult child?,Hybrid,provisional_heuristic,,L0382.1,S-6c12e04a,train,family,maintenance
+Q-cf6b6c1640,"My Second Class Title is being challenged. Where in the Act can I trace its initial status, the objection and the decision about the entry?",Hierarchical,provisional_heuristic,,L3618.1,S-f6194849,train,property,land registration
+Q-d00a181b2f,Would section 10(1) affect a bequest where the will remained unregistered and an heir recorded a sale?,Hybrid,provisional_heuristic,,L3582.1,S-bc336e80,train,property,land registration
+Q-d04967132d,"How do the registration provisions on a common source of title, prior registration and fraud apply to rival buyers?",Hierarchical,provisional_heuristic,,L3599.1,S-324196a3,train,property,land registration
+Q-d0f65841f4,What is a gratuity in a matrimonial property claim?,BM25,provisional_heuristic,,L4089.1,S-32549557,train,family/property,matrimonial property
+Q-d1121c6055,Could a survey plan be registered if the proposed subdivision breaches the local minimum lot size?,Hybrid,provisional_heuristic,,L3626.1,S-712c99c4,train,property,land use and ownership
+Q-d175bc84a3,We've lived apart since the separation order. When can I ask for the marriage to end?,Dense,provisional_heuristic,,L1455.1,S-55926f1b,train,family,divorce and separation
+Q-d19eddeb61,"How do land-contract formalities, notice to the second buyer and the trust remedy work together in a claim to complete the first sale?",Hierarchical,provisional_heuristic,,L2491.1,S-d37aa5fc,train,property,sales and conveyances
+Q-d1b69a0b10,We signed a sale and a separate promise to sell back. How can I show it really was a sale when the buyer calls it a loan?,Dense,provisional_heuristic,,L1923.1,S-0518a46b,train,property,mortgages
+Q-d20e21b931,Could section 404 let a purchaser pendente lite be heard before the existing title dispute is decided?,Hybrid,provisional_heuristic,,L2022.1,S-c398ebd3,train,property,sales and conveyances
+Q-d2227cb87b,Would independent advice make a difference to an undue-influence claim over a gift to a close relative?,Hybrid,provisional_heuristic,,L4272.1,S-8139b39b,train,property,gifts
+Q-d2421ec790,I bought land from the person dealing with an estate. What if the owner already sold or pledged it before dying?,Dense,provisional_heuristic,,L3609.1,S-1816b7d7,train,property,mortgages
+Q-d2e167c222,Could section 49 give me damages for a share extinguished in a partition suit I never heard about?,Hybrid,provisional_heuristic,,L3724.1,S-6d260220,train,property,partition
+Q-d2f4a753b6,Can I claim money for a share lost in a land division I never heard about?,Dense,provisional_heuristic,,L3724.1,S-6d260220,train,property,partition
+Q-d2fe4884dc,"If personal law points one way but the land is held under a state permit, which succession rule governs it?",Hybrid,provisional_heuristic,,L3627.1,S-640d9734,train,family/property,succession and probate
+Q-d326161223,Could medical evidence from the time of signing support a challenge to a section 408 property settlement?,Hybrid,provisional_heuristic,,L2222.1,S-c0369815,train,family/property,matrimonial property
+Q-d3356372b7,"After recording that our land is in a court case, what must the lawyer still check before the case moves on?",Dense,provisional_heuristic,,L2790.1,S-71624df4,train,property,partition
+Q-d3f416f1d0,Does section 48 finality protect a partition decree if a mandatory procedural step was omitted?,Hybrid,provisional_heuristic,,L2813.1,S-0728c626,train,property,partition
+Q-d46a50ec0e,I waited before objecting to the corner of a building on my land. Could I still receive compensation?,Dense,provisional_heuristic,,L2028.1,S-0edf77a4,train,property,land use and ownership
+Q-d4b7eb2d80,I bought land from an estate. Now the family questions the sale at an accounts hearing. Can I speak there?,Dense,provisional_heuristic,,L1553.1,S-7bb31a5e,train,property,sales and conveyances
+Q-d4efc7cf4c,"How do execution of the agreement, proof of payment and the available remedies affect a buyer trying to enforce the sale?",Hierarchical,provisional_heuristic,,L1953.1,S-0b6c5072,train,property,sales and conveyances
+Q-d4ff31b208,Where in the Thesawalamai succession rules do I check the category of property before working out the shares of daughters and sons?,Hierarchical,provisional_heuristic,,L2118.1,S-f39e440a,train,family/property,succession and probate
+Q-d598600dcc,How did Fernando v. Dochchi treat prescription against estate property?,BM25,provisional_heuristic,,L3384.1,S-a0af9e33,train,property,prescription
+Q-d5bd5a8c1d,Which payment and estate-accounting rules determine whether a minor could give a valid receipt and how to recover an unpaid legacy?,Hierarchical,provisional_heuristic,,L3362.1,S-38d9a3fb,train,family/property,succession and probate
+Q-d63e62b229,What records establish arrears under a Sri Lankan maintenance order?,BM25,provisional_heuristic,,L4371.1,S-05edebc8,train,family,maintenance
+Q-d6b6e48233,Can payment records establish a beneficial interest in matrimonial land if there was never a separation deed?,Hybrid,provisional_heuristic,,L2200.1,S-897825a8,train,family/property,matrimonial property
+Q-d6be2073a1,Which attestation defect would put a family will at risk under the Prevention of Frauds Ordinance?,Hybrid,provisional_heuristic,,L3142.1,S-95c1ad39,train,family/property,succession and probate
+Q-d6c235a30b,Can a former cohabiting partner come within the Protection Order provisions even though there was no marriage?,Hybrid,provisional_heuristic,,L4043.1,S-886beba3,train,family,domestic protection
+Q-d724d2d188,Does a relationship with a married testator make a beneficiary unworthy to inherit under Roman-Dutch law?,Hybrid,provisional_heuristic,,L3214.1,S-6ece7b64,train,family/property,succession and probate
+Q-d77088e8f8,Which Evidence Ordinance provision concerns a matrimonial finding of adultery?,BM25,provisional_heuristic,,L1596.1,S-589738c6,train,family,divorce and separation
+Q-d78c78ba5b,Can a widow bring a claim for gross ingratitude if the donor died before starting it?,Hybrid,provisional_heuristic,,L4419.1,S-cc186f03,train,property,gifts
+Q-d7a534b1ad,Does section 2(1) allow partition to proceed if I can prove my title but cannot prove any other co-owner's title?,Hybrid,provisional_heuristic,,L2878.1,S-cab75523,train,property,partition
+Q-d7ee92620b,Two plots were combined on one register page. Where should I record the next deed so it can still be traced?,Dense,provisional_heuristic,,L3635.1,S-23767e27,train,property,land registration
+Q-d81d335e43,What is intervention under section 551 of the Civil Procedure Code?,BM25,provisional_heuristic,,L3369.1,S-b68f1307,train,family/property,succession and probate
+Q-d8e2f726f4,The judge accepted the family shares without checking our deeds. How can I raise that before the division becomes final?,Dense,provisional_heuristic,,L3747.1,S-7f6b6f54,train,property,partition
+Q-d924691751,How can title deeds support an objection to including my land in the probate inventory?,Hybrid,provisional_heuristic,,L3257.1,S-b22acffb,train,family/property,succession and probate
+Q-d9293c4f73,What does mutual consent divorce mean under Kandyan law?,BM25,provisional_heuristic,,L4754.1,S-38a80ff5,train,family,divorce and separation
+Q-d97b36bc4e,"Where in the service rules should I look for proof of attempted delivery, another means of notice and the next hearing?",Hierarchical,provisional_heuristic,,L4563.1,S-ae24264a,train,family,maintenance
+Q-daaddf2f2c,What land description does section 41 of the Civil Procedure Code require?,BM25,provisional_heuristic,,L2069.1,S-e95dea59,train,property,land use and ownership
+Q-daf14b5322,What does recognition of a foreign divorce decree mean?,BM25,provisional_heuristic,,L2366.1,S-93c88006,train,family,divorce and separation
+Q-db96ff60d6,Who must be joined as mortgagee in a partition action?,BM25,provisional_heuristic,,L2811.1,S-f5277203,train,property,partition
+Q-dba770a555,Could my unregistered deed show the start of possession even if it gives me no registration priority?,Hybrid,provisional_heuristic,,L3587.1,S-35c2b435,train,property,land registration
+Q-dc064a4ea3,One child inherited land from another child. Does the time a stranger has occupied it run the same way against each of them?,Dense,provisional_heuristic,,L2676.1,S-dd2712f7,train,property,prescription
+Q-dc60e52a98,Which Trusts Ordinance provision concerns a resulting trust in a land transfer?,BM25,provisional_heuristic,,L2453.1,S-3d6a3966,train,property,sales and conveyances
+Q-dc67ed4a84,Will transfer slips answer an allegation of neglect under the Maintenance Act if the payments went directly to my spouse?,Hybrid,provisional_heuristic,,L3674.1,S-d8ea3a10,train,family,maintenance
+Q-dc9e47f5b4,What is advance payment of interest for mortgage prescription?,BM25,provisional_heuristic,,L2567.1,S-6e15ce1b,train,property,mortgages
+Q-dcc01f0e1b,"How do the ownership and prescription authorities distinguish the claimant's title, a stranger's alleged possession and the occupier's defence?",Hierarchical,provisional_heuristic,,L2255.1,S-88dc4c7c,train,property,prescription
+Q-dda9436342,Which ordinance addresses a spouse's claim to dowry property?,BM25,provisional_heuristic,,L4052.1,S-03eab65a,train,family/property,matrimonial property
+Q-ddfa6e12fa,How do the Kandyan gift provisions and decisions distinguish dowry from other gifts and explain when revocation is possible?,Hierarchical,provisional_heuristic,,L3536.1,S-4e8279e6,train,family/property,gifts
+Q-de1ddf3fa1,Where in the maintenance procedure should we look for varying a combined award and collecting each person's share?,Hierarchical,provisional_heuristic,,L0487.1,S-efc13ff5,train,family,maintenance
+Q-de36dd61f4,"How do the clauses about each spouse's share, reciprocal benefits and the survivor's choices interact in a joint will?",Hierarchical,provisional_heuristic,,L3662.1,S-f255e3a2,train,family/property,succession and probate
+Q-de6f828c96,My husband signed land over to me as part of what he promised at our wedding. Is it treated as a gift?,Dense,provisional_heuristic,,L4271.1,S-9627f3ff,train,family/property,gifts
+Q-deb1e17d92,"If I am staying at a shelter, does section 2 allow me to apply in that district for a protection order?",Hybrid,provisional_heuristic,,L4041.1,S-f6783d3a,train,family,domestic protection
+Q-ded76961ce,Can section 41B of the Evidence Ordinance help prove adultery in a later civil dispute?,Hybrid,provisional_heuristic,,L1596.1,S-589738c6,train,family,divorce and separation
+Q-def16685d8,Does an executor get a valid discharge by paying a minor legatee directly while she is still under age?,Hybrid,provisional_heuristic,,L3362.1,S-38d9a3fb,train,family/property,succession and probate
+Q-df26885be5,Can a police officer ask for protection on my behalf?,Dense,provisional_heuristic,,L4039.1,S-774de431,train,family,domestic protection
+Q-df59e3f516,How do sections 720 to 722 of the Civil Procedure Code take creditors from an application to a decision about payment?,Hierarchical,provisional_heuristic,,L1547.1,S-df035dc5,train,family/property,succession and probate
+Q-e005523856,What is a resulting trust under section 83?,BM25,provisional_heuristic,,L0169.1,S-f8a88484,train,family/property,matrimonial property
+Q-e0446c750f,Can I get my land title settled once instead of paying for repeated checks?,Dense,provisional_heuristic,,L3628.1,S-82ce4af4,train,property,land registration
+Q-e0a9442f4f,What are mutual wills?,BM25,provisional_heuristic,,L4665.1,S-a676857f,train,family/property,succession and probate
+Q-e0baf6cb04,Which statute governs referrals to a Mediation Board?,BM25,provisional_heuristic,,L2724.1,S-e0a9d26a,train,property,prescription
+Q-e0f30835e3,"What does the State Lands Ordinance require before a preferential grant, and where do the review provisions address a challenge?",Hierarchical,provisional_heuristic,,L3552.1,S-badd00d4,train,property,land use and ownership
+Q-e1277a2dd9,Can specific performance be ordered if a survey identifies the parcel despite an imprecise description in the agreement?,Hybrid,provisional_heuristic,,L4059.1,S-160974e4,train,property,sales and conveyances
+Q-e2429d109b,Does university enrolment by itself establish dependence for a maintenance claim after eighteen?,Hybrid,provisional_heuristic,,L4648.1,S-39708257,train,family,maintenance
+Q-e244377b25,Would municipal rate receipts satisfy section 3 without evidence that the claimant actually occupied the premises?,Hybrid,provisional_heuristic,,L3067.1,S-5c93fd92,train,property,prescription
+Q-e2940ab521,"How do the formal deed, limits on oral evidence and resulting-trust provisions apply where the promise to retransfer is missing?",Hierarchical,provisional_heuristic,,L2453.1,S-3d6a3966,train,property,sales and conveyances
+Q-e30ab59efc,"Which parts of the maintenance procedure allow the respondent to contest neglect, submit records and challenge the amount claimed?",Hierarchical,provisional_heuristic,,L3674.1,S-d8ea3a10,train,family,maintenance
+Q-e3cf60f1f3,My aunt left me her land but the other heirs recorded a sale before I knew about the will. Can I protect my gift?,Dense,provisional_heuristic,,L3582.1,S-bc336e80,train,property,land registration
+Q-e452ab4569,What is service of summons in a divorce action?,BM25,provisional_heuristic,,L3779.1,S-2db76d99,train,family,divorce and separation
+Q-e4856237cf,"Which clauses in a will distinguish a specific asset, a general sum and a named source of payment, and what happens if that source fails?",Hierarchical,provisional_heuristic,,L0524.1,S-58953fbb,train,family/property,succession and probate
+Q-e50f1aa895,Could an heir use the 2016 special prescription legislation if displacement prevented the family bringing its claim?,Hybrid,provisional_heuristic,,L2700.1,S-ed5be855,train,family/property,succession and probate
+Q-e572dae5c5,Which parts of the domestic violence statute cover an officer applying for someone else and the court considering interim protection?,Hierarchical,provisional_heuristic,,L4039.1,S-774de431,train,family,domestic protection
+Q-e582b9f112,How does the Partition Law take a claim based on occupation from public notice through appearance and the binding decree?,Hierarchical,provisional_heuristic,,L2806.1,S-9292e9ba,train,property,partition
+Q-e5a84aabbb,"How do the time clause in the sale deed, tender of payment and the time for bringing proceedings affect a repurchase claim?",Hierarchical,provisional_heuristic,,L2527.1,S-0cd74801,train,property,sales and conveyances
+Q-e5de7784f1,"Which terms and evidence would a court examine to assign fault, decide forfeiture and work out how much of the advance is repayable?",Hierarchical,provisional_heuristic,,L4055.1,S-b8fb5a43,train,property,sales and conveyances
+Q-e6ce777d8e,Can the Trusts Ordinance support my neighbour's oral-promise claim despite the absolute title in my deed?,Hybrid,provisional_heuristic,,L2468.1,S-f091e9bc,train,property,land use and ownership
+Q-e6e9b83fd1,Where in the Evidence Ordinance are the relevance of the earlier matrimonial finding and the limits on its use addressed?,Hierarchical,provisional_heuristic,,L1596.1,S-589738c6,train,family,divorce and separation
+Q-e795b5cab4,Someone has produced an agreement nobody registered and says it gives them an interest in my land. What should I check first?,Dense,provisional_heuristic,,L1952.1,S-9f55d197,train,property,land use and ownership
+Q-e7add19bbf,"When two plots enter one folio, what cross-reference is needed to preserve registration priority for my deed?",Hybrid,provisional_heuristic,,L3635.1,S-23767e27,train,property,land registration
+Q-e833d1ec09,"Which Partition Law provisions connect the investigation of title, entry of the interlocutory decree and an appeal?",Hierarchical,provisional_heuristic,,L3747.1,S-7f6b6f54,train,property,partition
+Q-e85c6faabf,What does specific performance require about identification of the land?,BM25,provisional_heuristic,,L4059.1,S-160974e4,train,property,sales and conveyances
+Q-e8f11feca7,I already have a court order but I'm still frightened to go home. Can the arrangements be changed?,Dense,provisional_heuristic,,L4109.1,S-fb93c88f,train,family,domestic protection
+Q-e93d96ae92,My deed was signed around the wedding but it doesn't say much about why. Does the date make it a wedding gift?,Dense,provisional_heuristic,,L3523.1,S-51f20e64,train,property,gifts
+Q-e998507140,"If our separation deed allocates land as well as monthly payments, what has to be signed before a notary?",Hybrid,provisional_heuristic,,L2199.1,S-8c818291,train,family,maintenance
+Q-e9b9a31677,What does section 10(1) of the Registration of Documents Ordinance say about wills?,BM25,provisional_heuristic,,L3582.1,S-bc336e80,train,property,land registration
+Q-e9e01b18c4,"The trust term has ended. Which clause triggers the handover, and how do I get the transfer ordered and recorded?",Hierarchical,provisional_heuristic,,L3933.1,S-25510b40,train,property,land use and ownership
+Q-ea2f8dc912,"Where in the variation procedure do I show the previous order, my loss of earnings and what I can now afford?",Hierarchical,provisional_heuristic,,L4175.1,S-cada5ce0,train,family,maintenance
+Q-ea6c2e1514,Can I stop my spouse selling our home while the divorce is pending?,Dense,provisional_heuristic,,L4292.1,S-37e7a83a,train,family,divorce and separation
+Q-ea7c041225,What is laesio enormis in distinction to a secured loan?,BM25,provisional_heuristic,,L2479.1,S-52f637be,train,property,sales and conveyances
+Q-eabdc1bbcf,I agreed to divide the house while I was seriously unwell. Can my condition at the time matter now?,Dense,provisional_heuristic,,L2222.1,S-c0369815,train,family/property,matrimonial property
+Q-eb582e7590,"Under section 7, does the first registered buyer need to show both deeds came from the same grantor?",Hybrid,provisional_heuristic,,L3599.1,S-324196a3,train,property,land registration
+Q-ebf2ddd20a,"Where do the donation authorities address the reason for the gift, whether it was completed and the grounds for restitution?",Hierarchical,provisional_heuristic,,L4269.1,S-e93cc766,train,property,gifts
+Q-ec324a9f10,Which section 74 exemption applies to the documents I need to file or register in a partition action?,Hybrid,provisional_heuristic,,L2783.1,S-72b75afb,train,property,partition
+Q-ec43ca9bb6,Which Act provides for maintenance of a dependent adult with a disability?,BM25,provisional_heuristic,,L4374.1,S-86f73cbc,train,family,maintenance
+Q-ec8d765cec,Does a promise to retransfer prove a mortgage if the other evidence points to an outright sale?,Hybrid,provisional_heuristic,,L1923.1,S-0518a46b,train,property,mortgages
+Q-ecdf8f7737,The State says it is taking my land. Which records will establish what I owned and when it passed out of my hands?,Dense,provisional_heuristic,,L3579.1,S-4ac13ee4,train,property,land use and ownership
+Q-ed04aa2ff2,What is a fiduciary heir under a fidei commissum?,BM25,provisional_heuristic,,L3440.1,S-e05aa3fa,train,family/property,succession and probate
+Q-ed9ce36808,What is an interim injunction against alienation of matrimonial property?,BM25,provisional_heuristic,,L4292.1,S-37e7a83a,train,family,divorce and separation
+Q-edb2e5a50c,How do the registration statute and its cases distinguish notice of an earlier transaction from actual collusion in obtaining the later deed?,Hierarchical,provisional_heuristic,,L3621.1,S-a158907a,train,property,land registration
+Q-ede2bbc8e1,What does the Maintenance Act say about adult offspring?,BM25,provisional_heuristic,,L4648.1,S-39708257,train,family,maintenance
+Q-ee2da66676,"Which parts of the maintenance rules cover eligibility for a disabled adult, evidence of need and the application itself?",Hierarchical,provisional_heuristic,,L0382.1,S-6c12e04a,train,family,maintenance
+Q-ee668c84bb,Does the Apartment Ownership Law make the management corporation responsible if the leak comes from a common element?,Hybrid,provisional_heuristic,,L1871.1,S-8b0ed472,train,property,land use and ownership
+Q-ee6eb35609,Can evidence of a promised payment change the classification of an instrument headed deed of gift?,Hybrid,provisional_heuristic,,L4265.1,S-981dc586,train,property,gifts
+Q-ee9ae26ba8,What are mesne profits after a partition award?,BM25,provisional_heuristic,,L3746.1,S-6acc7d4a,train,property,partition
+Q-ef30e72a38,Which ordinance sets out the duties of a trustee of immovable property?,BM25,provisional_heuristic,,L3933.1,S-25510b40,train,property,land use and ownership
+Q-ef53397218,What protection did Horatala v. Sanchi discuss for a bona fide purchaser?,BM25,provisional_heuristic,,L4416.1,S-5de7a825,train,property,gifts
+Q-ef8243137e,Which Act provides a protection order for domestic violence?,BM25,provisional_heuristic,,L4174.1,S-4291cec4,train,family,maintenance
+Q-f015cf3e1a,Can records of threats support an interim protection order as well as evidence of physical harm?,Hybrid,provisional_heuristic,,L4035.1,S-8c3128f3,train,family,domestic protection
+Q-f01f24b604,My gift deed says “everything.” Where do the donation cases deal separately with what I owned then and what I bought later?,Hierarchical,provisional_heuristic,,L4267.1,S-aa586d53,train,property,gifts
+Q-f04063eb09,I'm a witness in someone else's case. Do I have to hand over the deeds to my own house?,Dense,provisional_heuristic,,L1715.1,S-2f9cb7ef,train,property,mortgages
+Q-f0464791db,"Which parts of the maintenance application cover medical evidence, expenses and proof of the parents' means?",Hierarchical,provisional_heuristic,,L4374.1,S-86f73cbc,train,family,maintenance
+Q-f068a6f5f5,"Which documents trace the original dowry to the asset I now claim, and where do the property rules deal with recovering it?",Hierarchical,provisional_heuristic,,L4052.1,S-03eab65a,train,family/property,matrimonial property
+Q-f0c3d722a3,Can heirs rely on the section 81 substitution rules when an appellate partition order was made after their parent died?,Hybrid,provisional_heuristic,,L2804.1,S-6d3da3cd,train,property,partition
+Q-f0eceeac21,The registrar failed to link two pages in the land records and a buyer missed my deed. Who bears the consequences?,Dense,provisional_heuristic,,L3598.1,S-16e65617,train,property,land registration
+Q-f105cd7110,What is a section 83 resulting trust in a dispute about farmland?,BM25,provisional_heuristic,,L3962.1,S-5b4aaa21,train,family,maintenance
+Q-f1196e617c,I've missed more than two months of payments from my former partner. Can the court collect the money from wages?,Dense,provisional_heuristic,,L0391.1,S-e172f155,train,family,maintenance
+Q-f145ee3696,I discovered a fraudulent transfer only recently. Which parts of the Paulian action cases explain when time starts and how to prove discovery?,Hierarchical,provisional_heuristic,,L3992.1,S-c5477475,train,property,prescription
+Q-f14d60ef95,A road might be widened across a plot I'm buying. How can I find out how much land could be affected?,Dense,provisional_heuristic,,L0914.1,S-2cebf4c5,train,property,land use and ownership
+Q-f173fb113a,What form does section 2 of the Prevention of Frauds Ordinance require for a land agreement?,BM25,provisional_heuristic,,L1952.1,S-9f55d197,train,property,land use and ownership
+Q-f28087c449,My husband farms our land and keeps the whole harvest. Can I claim some of the crop as well as money to live on?,Dense,provisional_heuristic,,L3962.1,S-5b4aaa21,train,family,maintenance
+Q-f2de607b44,"Under the Matrimonial Rights and Inheritance Ordinance, what happens if the intestate leaves a spouse and no qualifying kin?",Hybrid,provisional_heuristic,,L3648.1,S-19befbc4,train,family/property,succession and probate
+Q-f339d822ef,What is a codicil?,BM25,provisional_heuristic,,L4647.1,S-09eb202e,train,family/property,succession and probate
+Q-f3f59aa06e,When does prescription begin for a Paulian action if the transfer was concealed from creditors?,Hybrid,provisional_heuristic,,L3992.1,S-c5477475,train,property,prescription
+Q-f3fb8b85a0,Which ordinance governs registration priority between deeds?,BM25,provisional_heuristic,,L2609.1,S-b1fb7e68,train,property,prescription
+Q-f419c76c8c,Could unpaid compensation for improvements answer a demand for mesne profits after allotment?,Hybrid,provisional_heuristic,,L3746.1,S-6acc7d4a,train,property,partition
+Q-f4293064a1,Which court has matrimonial jurisdiction under section 597 of the Civil Procedure Code?,BM25,provisional_heuristic,,L0136.1,S-b0b3dca1,train,family,divorce and separation
+Q-f480f174b4,"How do sections 8 and 9 of the Partition Law deal with fixing the deposit, extending time and failure to pay?",Hierarchical,provisional_heuristic,,L2789.1,S-9f65a7f0,train,property,partition
+Q-f5769fb00c,Which ordinance governs testamentary freedom in Sri Lanka?,BM25,provisional_heuristic,,L3214.1,S-6ece7b64,train,family/property,succession and probate
+Q-f591b263ab,"In a partition suit, would exclusive use of one strip prove ouster without evidence that my co-owners knew I denied their title?",Hybrid,provisional_heuristic,,L2911.1,S-2fce6202,train,property,prescription
+Q-f691746036,"How should the mediation record, dates of possession and prescription provisions be read together in an action for land?",Hierarchical,provisional_heuristic,,L2724.1,S-e0a9d26a,train,property,prescription
+Q-f6a6d5e1f0,What finality does section 48(1) give a partition decree?,BM25,provisional_heuristic,,L2813.1,S-0728c626,train,property,partition
+Q-f6c3b55787,We were allowed to drop the old case about dividing the land. What do we need to start again?,Dense,provisional_heuristic,,L3750.1,S-ef5c1106,train,property,partition
+Q-f7586dddac,My family could not pursue its land claim while we were displaced. Could that lost time be taken into account?,Dense,provisional_heuristic,,L2700.1,S-ed5be855,train,family/property,succession and probate
+Q-f86a575c79,"My partner died without a will. If no other relatives qualify, what happens to the estate?",Dense,provisional_heuristic,,L3648.1,S-19befbc4,train,family/property,succession and probate
+Q-f882b48b56,How does the title-registration process move from investigation of an old deed chain to a register that later buyers can use?,Hierarchical,provisional_heuristic,,L3628.1,S-82ce4af4,train,property,land registration
+Q-f8bac408e1,"My child has started full-time work. Can I stop paying, or do I need to go back to court?",Dense,provisional_heuristic,,L4540.1,S-67d969d4,train,family,maintenance
+Q-f8e519a412,My aunt's gift names an account with too little money. Do I lose the balance?,Dense,provisional_heuristic,,L0524.1,S-58953fbb,train,family/property,succession and probate
+Q-f8fa9edea3,What is Second Class Title under the Registration of Title Act?,BM25,provisional_heuristic,,L3618.1,S-f6194849,train,property,land registration
+Q-f934bd6ef5,My parents live separately and each tells me to ask the other for money. Who can help me get support?,Dense,provisional_heuristic,,L3754.1,S-9a324489,train,family,maintenance
+Q-f95f62a3b3,The person appointed to run our shared land won't account for what they're doing. How can we challenge them?,Dense,provisional_heuristic,,L3640.1,S-f909d5b0,train,property,land registration
+Q-f9e713b18e,Could a sale for unpaid taxes defeat a fidei commissum if the fiduciary never obtained court approval?,Hybrid,provisional_heuristic,,L3440.1,S-e05aa3fa,train,family/property,succession and probate
+Q-fa605ce19f,My family's land was sold over unpaid irrigation charges. We found a later receipt. Can it help us get the title back?,Dense,provisional_heuristic,,L3847.1,S-bfd0ea79,train,family/property,succession and probate
+Q-faed6bf0e3,Who should represent an unadministered intestate estate when an occupier asserts prescriptive title against it?,Hybrid,provisional_heuristic,,L3384.1,S-a0af9e33,train,property,prescription
+Q-fb798a7c10,One of us already received land from our parents. Does that affect how we divide what is left?,Dense,provisional_heuristic,,L3654.1,S-a9057ba4,train,family/property,succession and probate
+Q-fc1618152e,"How do the prescription cases distinguish rate records, physical control and occupation adverse to the owner?",Hierarchical,provisional_heuristic,,L3067.1,S-5c93fd92,train,property,prescription
+Q-fc2f1081f3,What does administration with the will annexed mean?,BM25,provisional_heuristic,,L0509.1,S-497e7f57,train,family/property,succession and probate
+Q-fc7e24eabd,"How do registration of lis pendens, the title search and the lawyer's declaration fit together under the Partition Law?",Hierarchical,provisional_heuristic,,L2790.1,S-71624df4,train,property,partition
+Q-fcc2c09a5a,Can I give my wife a piece of land outright while we are married?,Dense,provisional_heuristic,,L4257.1,S-f6826188,train,family/property,gifts
+Q-fcfebb1195,I own a house but never moved in. Can I recover it from someone living there without permission?,Dense,provisional_heuristic,,L3861.1,S-eb45df79,train,property,land use and ownership
+Q-fd166b6189,What is a declaration of title based on deed and prescription?,BM25,provisional_heuristic,,L2278.1,S-dc7f59ee,train,property,prescription
+Q-fd333af2aa,Which provision governs venue under the Prevention of Domestic Violence Act?,BM25,provisional_heuristic,,L4041.1,S-f6783d3a,train,family,domestic protection
+Q-fd40db867d,"How do the rules on a married woman's capacity, the form of the agreement and the time for challenge apply to this land sale?",Hierarchical,provisional_heuristic,,L2161.1,S-7789162c,train,family/property,matrimonial property
+Q-fe1866331e,"How do the decree schedule, survey plan and deeds fit together when identifying the particular land delivered under a partition?",Hierarchical,provisional_heuristic,,L2054.1,S-21bdab86,train,property,partition
+Q-fe1df88a36,What are common elements under the Apartment Ownership Law?,BM25,provisional_heuristic,,L1871.1,S-8b0ed472,train,property,land use and ownership
+Q-feb133f92b,How does section 408 apply if I contest the divorce settlement because I did not understand it when I signed?,Hybrid,provisional_heuristic,,L2146.1,S-2f0c1fa3,train,family,divorce and separation
+Q-fec70b6daf,Could a resulting trust explain the loan even if the written transfer contains no promise to reconvey?,Hybrid,provisional_heuristic,,L2453.1,S-3d6a3966,train,property,sales and conveyances
+Q-ff13dc3891,"I want to appeal a maintenance order. Where do I file, what papers go in, and what happens to payments meanwhile?",Hierarchical,provisional_heuristic,,L0354.1,S-805bb377,train,family,maintenance
+Q-ff6e35d643,My spouse died and the bank won't release our shared savings. What paperwork should I bring?,Dense,provisional_heuristic,,L4053.1,S-3f832cda,train,family/property,matrimonial property

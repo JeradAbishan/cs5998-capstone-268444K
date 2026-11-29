@@ -1,0 +1,19 @@
+name: newfolder
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: legal
+      POSTGRES_PASSWORD: legal_local
+      POSTGRES_DB: legal
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - legal_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U legal -d legal"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  legal_data:
