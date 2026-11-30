@@ -31,7 +31,7 @@ function Inspector({ result, pending, openDocs, viewSource, close }) {
     <div className="bars">{strategies.map(([name, color]) => { const p = result?.probabilities?.[name]; return <div key={name}><div className="bar-label"><span><i style={{ background: color }} />{name}</span><b>{p == null ? '—' : Math.round(100 * p) + '%'}</b></div><div className="track"><div style={{ width: (100 * (p || 0)) + '%', background: color }} /></div></div> })}</div>
     <div className="rule" /><h3>Retrieval performance</h3>
     <div className="performance"><div><Clock3 /><small>Retrieval time</small><b>{result ? result.retrieval_ms + ' ms' : '—'}</b></div><div><Layers3 /><small>Passages</small><b>{result?.retrieved_count ?? '—'}</b></div></div>
-    {result && <p className={'evidence ' + (result.abstained ? 'warn' : '')}><ShieldCheck size={14} />{result.abstained ? 'Insufficient evidence' : 'Evidence available'}</p>}
+    {result && <p className={'evidence ' + (result.abstained ? 'warn' : '')}><ShieldCheck size={14} />{result.abstained ? 'Insufficient evidence' : result.fallback ? 'Cited extracts (generator unavailable)' : 'Evidence available'}</p>}
     <div className="rule" /><h3>Retrieved sources</h3>
     {result?.sources?.length ? result.sources.map(s => <button className="source-btn" key={s.id} onClick={() => viewSource(s)}><FileText size={16} /><span>{s.title}<small>{s.section} · [{s.id}]</small></span></button>) :
       <div className="source-empty"><BookOpen size={22} /><p>Cited passages will appear here.</p></div>}

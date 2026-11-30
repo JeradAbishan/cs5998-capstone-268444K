@@ -47,5 +47,6 @@ class Answer(Prediction):
     retrieved_count: int
     attempted: list[Route]
     abstained: bool
+    fallback: bool = False
     answer: str
     sources: list[Source]

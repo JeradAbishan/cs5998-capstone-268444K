@@ -13,6 +13,18 @@ class QuestionTests(unittest.TestCase):
             chain.return_value.invoke.return_value = draft
             self.assertIsNone(gemini.generate("question", [passage]))
 
+    def test_llm_failure_returns_cited_extracts(self):
+        store = Mock()
+        store.search.return_value = [dict(id=7, title="Act", section="Page 1", body="Relevant text")]
+        with patch("app.services.questions.rerank", side_effect=lambda q, rows: [dict(r, score=0.9) for r in rows]), \
+             patch("app.services.questions.generate", side_effect=RuntimeError("503 UNAVAILABLE")), \
+             patch("app.services.questions.encoder.embed", return_value=[[0.0]]):
+            result = ask("Which rules apply?", store, 0.5)
+        self.assertTrue(result["fallback"])
+        self.assertFalse(result["abstained"])
+        self.assertIn("[7]", result["answer"])
+        self.assertEqual([s["id"] for s in result["sources"]], [7])
+
     def test_retry_then_abstain(self):
         store = Mock()
         store.search.return_value = []

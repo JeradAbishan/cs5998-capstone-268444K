@@ -1,3 +1,4 @@
+import logging
 from functools import cache
 from time import perf_counter
 
@@ -5,6 +6,16 @@ from app.rag.embeddings import encoder
 from app.rag.generation.gemini import generate
 from app.rag.retrieval.reranker import rerank
 from app.rag.retrieval.router import probabilities
+
+log = logging.getLogger(__name__)
+
+
+def extractive_answer(passages):
+    """Fallback when the LLM is unavailable: return the evidence itself, with citations."""
+    excerpts = [f"{p['title']}, {p['section']}: {' '.join(p['body'].split()[:60])}… [{p['id']}]"
+                for p in passages]
+    return ("Answer generation is unavailable right now, so the most relevant passages are "
+            "shown instead.\n\n" + "\n\n".join(excerpts))
 
 
 def ask(question, store, threshold):
@@ -31,7 +42,13 @@ def ask(question, store, threshold):
         elapsed += perf_counter() - started
         metrics = dict(probabilities=weights, retrieval_ms=round(elapsed * 1000), retrieved_count=len(seen))
         if sufficient:
-            result = generate(question, sufficient)
+            try:
+                result = generate(question, sufficient)
+            except Exception:
+                # LLM outage, timeout, quota or missing key: degrade to cited extracts.
+                log.exception("Answer generation failed; returning extractive fallback")
+                return dict(route=first, attempted=attempted, abstained=False, fallback=True,
+                            answer=extractive_answer(sufficient), sources=sufficient, **metrics)
             if result:
                 answer, sources = result
                 return dict(route=first, attempted=attempted, abstained=False, answer=answer, sources=sources, **metrics)
