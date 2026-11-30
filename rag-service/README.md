@@ -9,7 +9,7 @@ FastAPI loads the fitted scikit-learn pipeline from `model/legal_retrieval_route
 | Hybrid | Reciprocal rank fusion combines the BM25 and dense rankings. |
 | Hierarchical | pgvector selects three parent sections by centroid similarity and ranks passages within those sections. |
 
-The local MiniLM cross-encoder reranks candidates. The service sends up to five qualifying passages and the question to Gemini through LangChain. Each generated statement must reference IDs from those passages. If the evidence score is low, Gemini reports insufficient evidence, or citation IDs fail validation, the service tries one alternative strategy. A final abstention includes the best available passages. A provider or database failure returns HTTP 503.
+The local MiniLM cross-encoder reranks candidates. The service sends up to five qualifying passages and the question to Gemini through LangChain. Each generated statement must reference IDs from those passages. If the evidence score is low, Gemini reports insufficient evidence, or citation IDs fail validation, the service tries one alternative strategy. A final abstention includes the best available passages. If Gemini fails (outage, rate limit, timeout or missing key) after sufficient evidence was found, the response returns those passages with citations and `fallback: true`. A database failure returns HTTP 503.
 
 ## Project layout
 
