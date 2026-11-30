@@ -1,0 +1,20 @@
+{
+  "split": "test",
+  "queries": 100,
+  "best_fixed": "Hybrid",
+  "ndcg_delta_router_vs_best": -0.061,
+  "ndcg_delta_ci95": [
+    -0.113,
+    -0.017
+  ],
+  "median_latency_reduction": 0.265,
+  "all_strategies_miss": 0.34,
+  "oracle_winner_counts": {
+    "Hierarchical": 76,
+    "Dense": 14,
+    "Hybrid": 2,
+    "BM25": 8
+  },
+  "provisional_label_matches_oracle": 0.27,
+  "target": "median latency -15% with nDCG@10 loss <= 0.02 vs best fixed baseline"
+}

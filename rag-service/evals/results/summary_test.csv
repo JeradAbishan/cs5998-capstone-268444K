@@ -1,0 +1,8 @@
+system,recall,mrr,ndcg,median_ms,p95_ms
+BM25,0.54,0.43,0.456,1897,2467
+Dense,0.61,0.47,0.504,1292,1567
+Hybrid,0.65,0.487,0.526,2020,2525
+Hierarchical,0.43,0.374,0.388,666,937
+Router (learned),0.57,0.431,0.465,1484,2309
+Provisional label,0.58,0.441,0.475,1477,2425
+Oracle (best per query),0.66,0.52,0.554,735,1894
