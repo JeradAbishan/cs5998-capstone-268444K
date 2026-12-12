@@ -1,0 +1,20 @@
+{
+  "split": "train",
+  "queries": 800,
+  "best_fixed_on_validation": "Hybrid",
+  "router_v1_ndcg_delta": -0.041,
+  "router_v1_ndcg_delta_ci95_scenario_bootstrap": [
+    -0.058,
+    -0.024
+  ],
+  "router_v1_median_latency_reduction": 0.282,
+  "all_strategies_miss": 0.201,
+  "oracle_winner_counts": {
+    "Hierarchical": 512,
+    "Dense": 147,
+    "BM25": 104,
+    "Hybrid": 37
+  },
+  "rubric_label_matches_oracle": 0.264,
+  "target": "median latency -15% with nDCG@10 loss <= 0.02 vs the best fixed baseline chosen on validation"
+}
