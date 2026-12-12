@@ -1,161 +1,152 @@
 {
   "split": "validation",
-  "router": "logged router v1",
-  "sufficiency_auc": 0.7555,
+  "router": "router v2",
+  "out_of_scope_tuning_questions": 0,
+  "sufficiency_auc": 0.739,
   "youden_threshold": 0.8704,
   "youden_point": {
     "threshold": 0.8704,
-    "tpr": 0.6774,
-    "fpr": 0.2105,
-    "j": 0.4669
+    "tpr": 0.6567,
+    "fpr": 0.2424,
+    "j": 0.4143
   },
-  "positives": 62,
-  "negatives": 38,
+  "positives": 67,
+  "negatives": 33,
+  "at_threshold": {
+    "answerable": {
+      "threshold": 0.8704,
+      "escalate": true,
+      "questions": 100,
+      "answer_rate": 0.55,
+      "escalation_rate": 0.48,
+      "supported_answer_rate": 0.45,
+      "unsupported_among_answered": 0.182,
+      "ndcg": 0.6413,
+      "median_ms": 2172.0,
+      "p95_ms": 4109.5
+    },
+    "out_of_scope": null
+  },
   "threshold_sweep": [
     {
       "threshold": 0.0,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 1,
       "escalation_rate": 0,
-      "supported_answer_rate": 0.62,
-      "unsupported_among_answered": 0.38,
-      "ndcg": 0.5721,
-      "median_ms": 1328.2,
-      "p95_ms": 2163.7
+      "supported_answer_rate": 0.67,
+      "unsupported_among_answered": 0.33,
+      "ndcg": 0.618,
+      "median_ms": 1255.5,
+      "p95_ms": 2092.1
     },
     {
       "threshold": 0.1,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 0.88,
-      "escalation_rate": 0.16,
-      "supported_answer_rate": 0.57,
-      "unsupported_among_answered": 0.352,
-      "ndcg": 0.5859,
-      "median_ms": 1565.3,
-      "p95_ms": 3231.1
+      "escalation_rate": 0.14,
+      "supported_answer_rate": 0.6,
+      "unsupported_among_answered": 0.318,
+      "ndcg": 0.6119,
+      "median_ms": 1334.2,
+      "p95_ms": 3379.9
     },
     {
       "threshold": 0.2,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 0.82,
-      "escalation_rate": 0.22,
-      "supported_answer_rate": 0.56,
-      "unsupported_among_answered": 0.317,
-      "ndcg": 0.6009,
-      "median_ms": 1628.5,
-      "p95_ms": 3379.9
+      "escalation_rate": 0.2,
+      "supported_answer_rate": 0.58,
+      "unsupported_among_answered": 0.293,
+      "ndcg": 0.6169,
+      "median_ms": 1379.2,
+      "p95_ms": 3496.7
     },
     {
       "threshold": 0.3,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 0.8,
-      "escalation_rate": 0.24,
-      "supported_answer_rate": 0.56,
-      "unsupported_among_answered": 0.3,
-      "ndcg": 0.6009,
-      "median_ms": 1637.0,
-      "p95_ms": 3379.9
+      "escalation_rate": 0.21,
+      "supported_answer_rate": 0.58,
+      "unsupported_among_answered": 0.275,
+      "ndcg": 0.6163,
+      "median_ms": 1379.2,
+      "p95_ms": 3536.0
     },
     {
       "threshold": 0.4,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 0.76,
-      "escalation_rate": 0.28,
-      "supported_answer_rate": 0.54,
-      "unsupported_among_answered": 0.289,
-      "ndcg": 0.5998,
-      "median_ms": 1715.6,
-      "p95_ms": 3461.1
+      "escalation_rate": 0.25,
+      "supported_answer_rate": 0.56,
+      "unsupported_among_answered": 0.263,
+      "ndcg": 0.6163,
+      "median_ms": 1416.0,
+      "p95_ms": 3697.0
     },
     {
       "threshold": 0.5,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 0.73,
-      "escalation_rate": 0.31,
-      "supported_answer_rate": 0.51,
-      "unsupported_among_answered": 0.301,
-      "ndcg": 0.5998,
-      "median_ms": 1770.6,
-      "p95_ms": 3697.0
+      "escalation_rate": 0.29,
+      "supported_answer_rate": 0.53,
+      "unsupported_among_answered": 0.274,
+      "ndcg": 0.615,
+      "median_ms": 1452.0,
+      "p95_ms": 3739.7
     },
     {
       "threshold": 0.6,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 0.72,
-      "escalation_rate": 0.32,
-      "supported_answer_rate": 0.51,
-      "unsupported_among_answered": 0.292,
-      "ndcg": 0.5998,
-      "median_ms": 1770.6,
-      "p95_ms": 3697.0
+      "escalation_rate": 0.3,
+      "supported_answer_rate": 0.54,
+      "unsupported_among_answered": 0.25,
+      "ndcg": 0.625,
+      "median_ms": 1489.8,
+      "p95_ms": 3739.7
     },
     {
       "threshold": 0.7,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 0.65,
-      "escalation_rate": 0.41,
-      "supported_answer_rate": 0.49,
-      "unsupported_among_answered": 0.246,
-      "ndcg": 0.6148,
-      "median_ms": 1953.5,
-      "p95_ms": 3944.2
+      "escalation_rate": 0.39,
+      "supported_answer_rate": 0.51,
+      "unsupported_among_answered": 0.215,
+      "ndcg": 0.6313,
+      "median_ms": 1854.4,
+      "p95_ms": 3739.7
     },
     {
       "threshold": 0.8,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 0.61,
-      "escalation_rate": 0.45,
+      "escalation_rate": 0.42,
       "supported_answer_rate": 0.47,
       "unsupported_among_answered": 0.23,
-      "ndcg": 0.6348,
-      "median_ms": 2091.0,
-      "p95_ms": 3944.2
+      "ndcg": 0.6313,
+      "median_ms": 1941.5,
+      "p95_ms": 4109.5
     },
     {
       "threshold": 0.9,
       "escalate": true,
+      "questions": 100,
       "answer_rate": 0.52,
-      "escalation_rate": 0.53,
-      "supported_answer_rate": 0.41,
-      "unsupported_among_answered": 0.212,
-      "ndcg": 0.6348,
-      "median_ms": 2359.0,
-      "p95_ms": 3944.2
-    },
-    {
-      "threshold": 0.8704,
-      "escalate": true,
-      "answer_rate": 0.55,
-      "escalation_rate": 0.5,
-      "supported_answer_rate": 0.44,
-      "unsupported_among_answered": 0.2,
-      "ndcg": 0.6348,
-      "median_ms": 2258.6,
-      "p95_ms": 3944.2
-    }
-  ],
-  "escalation_ablation": [
-    {
-      "threshold": 0.8704,
-      "escalate": true,
-      "answer_rate": 0.55,
-      "escalation_rate": 0.5,
-      "supported_answer_rate": 0.44,
-      "unsupported_among_answered": 0.2,
-      "ndcg": 0.6348,
-      "median_ms": 2258.6,
-      "p95_ms": 3944.2
-    },
-    {
-      "threshold": 0.8704,
-      "escalate": false,
-      "answer_rate": 0.5,
-      "escalation_rate": 0,
-      "supported_answer_rate": 0.41,
-      "unsupported_among_answered": 0.18,
-      "ndcg": 0.5721,
-      "median_ms": 1328.2,
-      "p95_ms": 2163.7
+      "escalation_rate": 0.51,
+      "supported_answer_rate": 0.42,
+      "unsupported_among_answered": 0.192,
+      "ndcg": 0.6413,
+      "median_ms": 2504.7,
+      "p95_ms": 4109.5
     }
   ],
   "roc": [
@@ -168,548 +159,542 @@
     {
       "threshold": 0.0001,
       "tpr": 1.0,
-      "fpr": 0.9737,
-      "j": 0.0263
+      "fpr": 0.9697,
+      "j": 0.0303
     },
     {
       "threshold": 0.0002,
       "tpr": 1.0,
-      "fpr": 0.9474,
-      "j": 0.0526
-    },
-    {
-      "threshold": 0.0011,
-      "tpr": 1.0,
-      "fpr": 0.9474,
-      "j": 0.0526
+      "fpr": 0.9394,
+      "j": 0.0606
     },
     {
       "threshold": 0.0016,
       "tpr": 1.0,
-      "fpr": 0.8947,
-      "j": 0.1053
+      "fpr": 0.9091,
+      "j": 0.0909
     },
     {
       "threshold": 0.0082,
-      "tpr": 0.9839,
-      "fpr": 0.8947,
-      "j": 0.0891
+      "tpr": 0.9851,
+      "fpr": 0.9091,
+      "j": 0.076
     },
     {
       "threshold": 0.0088,
-      "tpr": 0.9839,
-      "fpr": 0.8684,
-      "j": 0.1154
+      "tpr": 0.9851,
+      "fpr": 0.8788,
+      "j": 0.1063
     },
     {
       "threshold": 0.01,
-      "tpr": 0.9839,
-      "fpr": 0.8684,
-      "j": 0.1154
+      "tpr": 0.9851,
+      "fpr": 0.8788,
+      "j": 0.1063
     },
     {
       "threshold": 0.0112,
-      "tpr": 0.9839,
-      "fpr": 0.8421,
-      "j": 0.1418
+      "tpr": 0.9851,
+      "fpr": 0.8485,
+      "j": 0.1366
     },
     {
       "threshold": 0.0216,
-      "tpr": 0.9839,
-      "fpr": 0.7895,
-      "j": 0.1944
+      "tpr": 0.9851,
+      "fpr": 0.7879,
+      "j": 0.1972
+    },
+    {
+      "threshold": 0.0253,
+      "tpr": 0.9851,
+      "fpr": 0.7576,
+      "j": 0.2275
     },
     {
       "threshold": 0.0324,
-      "tpr": 0.9839,
-      "fpr": 0.7632,
-      "j": 0.2207
+      "tpr": 0.9851,
+      "fpr": 0.7273,
+      "j": 0.2578
     },
     {
       "threshold": 0.0379,
-      "tpr": 0.9677,
-      "fpr": 0.7632,
-      "j": 0.2046
+      "tpr": 0.9701,
+      "fpr": 0.7273,
+      "j": 0.2429
     },
     {
       "threshold": 0.0387,
-      "tpr": 0.9677,
-      "fpr": 0.7632,
-      "j": 0.2046
+      "tpr": 0.9701,
+      "fpr": 0.7273,
+      "j": 0.2429
     },
     {
       "threshold": 0.0464,
-      "tpr": 0.9355,
-      "fpr": 0.7632,
-      "j": 0.1723
-    },
-    {
-      "threshold": 0.0473,
-      "tpr": 0.9355,
-      "fpr": 0.7368,
-      "j": 0.1986
+      "tpr": 0.9403,
+      "fpr": 0.7273,
+      "j": 0.213
     },
     {
       "threshold": 0.0695,
-      "tpr": 0.9355,
-      "fpr": 0.7368,
-      "j": 0.1986
+      "tpr": 0.9403,
+      "fpr": 0.7273,
+      "j": 0.213
     },
     {
-      "threshold": 0.0761,
-      "tpr": 0.9355,
-      "fpr": 0.6842,
-      "j": 0.2513
-    },
-    {
-      "threshold": 0.1033,
-      "tpr": 0.9355,
-      "fpr": 0.6579,
-      "j": 0.2776
+      "threshold": 0.1188,
+      "tpr": 0.9403,
+      "fpr": 0.697,
+      "j": 0.2433
     },
     {
       "threshold": 0.1266,
-      "tpr": 0.9355,
-      "fpr": 0.6579,
-      "j": 0.2776
+      "tpr": 0.9403,
+      "fpr": 0.6667,
+      "j": 0.2736
     },
     {
       "threshold": 0.1512,
-      "tpr": 0.9194,
-      "fpr": 0.6579,
-      "j": 0.2615
+      "tpr": 0.9254,
+      "fpr": 0.6667,
+      "j": 0.2587
     },
     {
       "threshold": 0.1599,
-      "tpr": 0.9032,
-      "fpr": 0.6579,
-      "j": 0.2453
+      "tpr": 0.9104,
+      "fpr": 0.6667,
+      "j": 0.2438
     },
     {
       "threshold": 0.1804,
-      "tpr": 0.8871,
-      "fpr": 0.6316,
-      "j": 0.2555
+      "tpr": 0.8955,
+      "fpr": 0.6364,
+      "j": 0.2592
     },
     {
       "threshold": 0.1952,
-      "tpr": 0.8871,
-      "fpr": 0.6316,
-      "j": 0.2555
+      "tpr": 0.8955,
+      "fpr": 0.6364,
+      "j": 0.2592
     },
     {
       "threshold": 0.275,
-      "tpr": 0.8871,
-      "fpr": 0.6053,
-      "j": 0.2818
-    },
-    {
-      "threshold": 0.2998,
-      "tpr": 0.8871,
-      "fpr": 0.5526,
-      "j": 0.3345
+      "tpr": 0.8955,
+      "fpr": 0.6061,
+      "j": 0.2895
     },
     {
       "threshold": 0.3027,
-      "tpr": 0.871,
-      "fpr": 0.5526,
-      "j": 0.3183
+      "tpr": 0.8806,
+      "fpr": 0.5758,
+      "j": 0.3048
     },
     {
       "threshold": 0.3241,
-      "tpr": 0.871,
-      "fpr": 0.5263,
-      "j": 0.3447
+      "tpr": 0.8806,
+      "fpr": 0.5455,
+      "j": 0.3351
     },
     {
       "threshold": 0.3599,
-      "tpr": 0.871,
-      "fpr": 0.5263,
-      "j": 0.3447
+      "tpr": 0.8806,
+      "fpr": 0.5455,
+      "j": 0.3351
     },
     {
       "threshold": 0.3758,
-      "tpr": 0.871,
-      "fpr": 0.5,
-      "j": 0.371
+      "tpr": 0.8806,
+      "fpr": 0.5152,
+      "j": 0.3654
     },
     {
       "threshold": 0.4339,
-      "tpr": 0.8387,
-      "fpr": 0.5,
-      "j": 0.3387
+      "tpr": 0.8507,
+      "fpr": 0.5152,
+      "j": 0.3356
     },
     {
       "threshold": 0.4605,
-      "tpr": 0.8226,
-      "fpr": 0.5,
-      "j": 0.3226
+      "tpr": 0.8358,
+      "fpr": 0.5152,
+      "j": 0.3207
     },
     {
       "threshold": 0.4809,
-      "tpr": 0.8065,
-      "fpr": 0.5,
-      "j": 0.3065
+      "tpr": 0.8209,
+      "fpr": 0.5152,
+      "j": 0.3057
     },
     {
-      "threshold": 0.5863,
-      "tpr": 0.8065,
-      "fpr": 0.5,
-      "j": 0.3065
+      "threshold": 0.4943,
+      "tpr": 0.806,
+      "fpr": 0.5152,
+      "j": 0.2908
+    },
+    {
+      "threshold": 0.5488,
+      "tpr": 0.806,
+      "fpr": 0.4848,
+      "j": 0.3211
     },
     {
       "threshold": 0.6252,
-      "tpr": 0.7742,
-      "fpr": 0.5,
-      "j": 0.2742
+      "tpr": 0.791,
+      "fpr": 0.4848,
+      "j": 0.3062
     },
     {
-      "threshold": 0.6534,
-      "tpr": 0.7742,
-      "fpr": 0.5,
-      "j": 0.2742
+      "threshold": 0.6627,
+      "tpr": 0.791,
+      "fpr": 0.4848,
+      "j": 0.3062
     },
     {
       "threshold": 0.6628,
-      "tpr": 0.7742,
-      "fpr": 0.4737,
-      "j": 0.3005
+      "tpr": 0.791,
+      "fpr": 0.4545,
+      "j": 0.3365
     },
     {
       "threshold": 0.6652,
-      "tpr": 0.7581,
-      "fpr": 0.4737,
-      "j": 0.2844
+      "tpr": 0.7761,
+      "fpr": 0.4545,
+      "j": 0.3216
     },
     {
       "threshold": 0.6691,
-      "tpr": 0.7581,
-      "fpr": 0.4474,
-      "j": 0.3107
+      "tpr": 0.7761,
+      "fpr": 0.4242,
+      "j": 0.3519
     },
     {
-      "threshold": 0.6729,
-      "tpr": 0.7581,
-      "fpr": 0.4211,
-      "j": 0.337
+      "threshold": 0.6838,
+      "tpr": 0.7612,
+      "fpr": 0.3939,
+      "j": 0.3673
     },
     {
       "threshold": 0.6888,
-      "tpr": 0.7581,
-      "fpr": 0.3947,
-      "j": 0.3633
+      "tpr": 0.7612,
+      "fpr": 0.3939,
+      "j": 0.3673
     },
     {
       "threshold": 0.6898,
-      "tpr": 0.7419,
-      "fpr": 0.3684,
-      "j": 0.3735
+      "tpr": 0.7463,
+      "fpr": 0.3636,
+      "j": 0.3826
     },
     {
       "threshold": 0.6925,
-      "tpr": 0.7258,
-      "fpr": 0.3684,
-      "j": 0.3574
+      "tpr": 0.7313,
+      "fpr": 0.3636,
+      "j": 0.3677
     },
     {
       "threshold": 0.7246,
-      "tpr": 0.7097,
-      "fpr": 0.3684,
-      "j": 0.3413
+      "tpr": 0.7164,
+      "fpr": 0.3636,
+      "j": 0.3528
     },
     {
-      "threshold": 0.7501,
-      "tpr": 0.7097,
-      "fpr": 0.3684,
-      "j": 0.3413
+      "threshold": 0.7322,
+      "tpr": 0.7164,
+      "fpr": 0.3636,
+      "j": 0.3528
     },
     {
       "threshold": 0.767,
-      "tpr": 0.7097,
-      "fpr": 0.3158,
-      "j": 0.3939
-    },
-    {
-      "threshold": 0.79,
-      "tpr": 0.7097,
-      "fpr": 0.3158,
-      "j": 0.3939
+      "tpr": 0.7015,
+      "fpr": 0.3333,
+      "j": 0.3682
     },
     {
       "threshold": 0.8044,
-      "tpr": 0.7097,
-      "fpr": 0.2895,
-      "j": 0.4202
+      "tpr": 0.7015,
+      "fpr": 0.3333,
+      "j": 0.3682
+    },
+    {
+      "threshold": 0.8086,
+      "tpr": 0.6716,
+      "fpr": 0.3333,
+      "j": 0.3383
+    },
+    {
+      "threshold": 0.815,
+      "tpr": 0.6716,
+      "fpr": 0.3333,
+      "j": 0.3383
     },
     {
       "threshold": 0.8354,
-      "tpr": 0.6935,
-      "fpr": 0.2895,
-      "j": 0.4041
+      "tpr": 0.6716,
+      "fpr": 0.303,
+      "j": 0.3686
     },
     {
       "threshold": 0.8392,
-      "tpr": 0.6774,
-      "fpr": 0.2632,
-      "j": 0.4143
+      "tpr": 0.6567,
+      "fpr": 0.2727,
+      "j": 0.384
     },
     {
       "threshold": 0.853,
-      "tpr": 0.6774,
-      "fpr": 0.2632,
-      "j": 0.4143
-    },
-    {
-      "threshold": 0.8688,
-      "tpr": 0.6774,
-      "fpr": 0.2368,
-      "j": 0.4406
+      "tpr": 0.6567,
+      "fpr": 0.2727,
+      "j": 0.384
     },
     {
       "threshold": 0.8704,
-      "tpr": 0.6774,
-      "fpr": 0.2105,
-      "j": 0.4669
+      "tpr": 0.6567,
+      "fpr": 0.2424,
+      "j": 0.4143
     },
     {
       "threshold": 0.8736,
-      "tpr": 0.6452,
-      "fpr": 0.2105,
-      "j": 0.4346
+      "tpr": 0.6269,
+      "fpr": 0.2424,
+      "j": 0.3844
     },
     {
       "threshold": 0.8812,
-      "tpr": 0.6452,
-      "fpr": 0.2105,
-      "j": 0.4346
+      "tpr": 0.6269,
+      "fpr": 0.2424,
+      "j": 0.3844
+    },
+    {
+      "threshold": 0.9056,
+      "tpr": 0.6119,
+      "fpr": 0.2121,
+      "j": 0.3998
     },
     {
       "threshold": 0.9165,
-      "tpr": 0.629,
-      "fpr": 0.1842,
-      "j": 0.4448
+      "tpr": 0.597,
+      "fpr": 0.2121,
+      "j": 0.3849
     },
     {
       "threshold": 0.9459,
-      "tpr": 0.629,
-      "fpr": 0.1842,
-      "j": 0.4448
+      "tpr": 0.597,
+      "fpr": 0.2121,
+      "j": 0.3849
     },
     {
       "threshold": 0.9523,
-      "tpr": 0.6129,
-      "fpr": 0.1579,
-      "j": 0.455
-    },
-    {
-      "threshold": 0.9548,
-      "tpr": 0.6129,
-      "fpr": 0.1579,
-      "j": 0.455
+      "tpr": 0.5821,
+      "fpr": 0.1818,
+      "j": 0.4003
     },
     {
       "threshold": 0.9552,
-      "tpr": 0.5968,
-      "fpr": 0.1316,
-      "j": 0.4652
+      "tpr": 0.5672,
+      "fpr": 0.1818,
+      "j": 0.3853
     },
     {
       "threshold": 0.9559,
-      "tpr": 0.5968,
-      "fpr": 0.1316,
-      "j": 0.4652
+      "tpr": 0.5672,
+      "fpr": 0.1818,
+      "j": 0.3853
     },
     {
       "threshold": 0.9632,
-      "tpr": 0.5645,
-      "fpr": 0.1316,
-      "j": 0.4329
+      "tpr": 0.5373,
+      "fpr": 0.1818,
+      "j": 0.3555
     },
     {
       "threshold": 0.9667,
-      "tpr": 0.5645,
-      "fpr": 0.1316,
-      "j": 0.4329
+      "tpr": 0.5373,
+      "fpr": 0.1818,
+      "j": 0.3555
     },
     {
       "threshold": 0.9767,
-      "tpr": 0.5323,
-      "fpr": 0.1316,
-      "j": 0.4007
+      "tpr": 0.5075,
+      "fpr": 0.1818,
+      "j": 0.3256
     },
     {
       "threshold": 0.9777,
-      "tpr": 0.5161,
-      "fpr": 0.1316,
-      "j": 0.3846
+      "tpr": 0.4925,
+      "fpr": 0.1818,
+      "j": 0.3107
     },
     {
       "threshold": 0.9779,
-      "tpr": 0.5161,
-      "fpr": 0.1316,
-      "j": 0.3846
+      "tpr": 0.4925,
+      "fpr": 0.1818,
+      "j": 0.3107
     },
     {
       "threshold": 0.9796,
-      "tpr": 0.4839,
-      "fpr": 0.1316,
-      "j": 0.3523
+      "tpr": 0.4627,
+      "fpr": 0.1818,
+      "j": 0.2809
     },
     {
-      "threshold": 0.9798,
-      "tpr": 0.4677,
-      "fpr": 0.1316,
-      "j": 0.3362
+      "threshold": 0.9803,
+      "tpr": 0.4478,
+      "fpr": 0.1515,
+      "j": 0.2962
     },
     {
       "threshold": 0.9819,
-      "tpr": 0.4516,
-      "fpr": 0.1316,
-      "j": 0.32
+      "tpr": 0.4478,
+      "fpr": 0.1515,
+      "j": 0.2962
     },
     {
       "threshold": 0.9837,
-      "tpr": 0.4355,
-      "fpr": 0.1053,
-      "j": 0.3302
+      "tpr": 0.4328,
+      "fpr": 0.1212,
+      "j": 0.3116
     },
     {
       "threshold": 0.9869,
-      "tpr": 0.4194,
-      "fpr": 0.1053,
-      "j": 0.3141
+      "tpr": 0.4179,
+      "fpr": 0.1212,
+      "j": 0.2967
     },
     {
       "threshold": 0.987,
-      "tpr": 0.4032,
-      "fpr": 0.1053,
-      "j": 0.298
-    },
-    {
-      "threshold": 0.9874,
-      "tpr": 0.3871,
-      "fpr": 0.1053,
+      "tpr": 0.403,
+      "fpr": 0.1212,
       "j": 0.2818
     },
     {
       "threshold": 0.9876,
-      "tpr": 0.3871,
-      "fpr": 0.1053,
+      "tpr": 0.403,
+      "fpr": 0.1212,
       "j": 0.2818
     },
     {
       "threshold": 0.9887,
-      "tpr": 0.371,
-      "fpr": 0.1053,
-      "j": 0.2657
+      "tpr": 0.3881,
+      "fpr": 0.1212,
+      "j": 0.2668
     },
     {
       "threshold": 0.9892,
-      "tpr": 0.3548,
-      "fpr": 0.1053,
-      "j": 0.2496
+      "tpr": 0.3731,
+      "fpr": 0.1212,
+      "j": 0.2519
+    },
+    {
+      "threshold": 0.9894,
+      "tpr": 0.3582,
+      "fpr": 0.1212,
+      "j": 0.237
     },
     {
       "threshold": 0.99,
-      "tpr": 0.3387,
-      "fpr": 0.1053,
-      "j": 0.2334
+      "tpr": 0.3433,
+      "fpr": 0.1212,
+      "j": 0.2221
+    },
+    {
+      "threshold": 0.9901,
+      "tpr": 0.3134,
+      "fpr": 0.1212,
+      "j": 0.1922
     },
     {
       "threshold": 0.9916,
-      "tpr": 0.3065,
-      "fpr": 0.1053,
-      "j": 0.2012
+      "tpr": 0.2985,
+      "fpr": 0.1212,
+      "j": 0.1773
     },
     {
       "threshold": 0.9933,
-      "tpr": 0.2903,
-      "fpr": 0.1053,
-      "j": 0.1851
+      "tpr": 0.2836,
+      "fpr": 0.1212,
+      "j": 0.1624
     },
     {
       "threshold": 0.9939,
-      "tpr": 0.2742,
-      "fpr": 0.1053,
-      "j": 0.1689
+      "tpr": 0.2687,
+      "fpr": 0.1212,
+      "j": 0.1474
     },
     {
       "threshold": 0.9944,
-      "tpr": 0.2581,
-      "fpr": 0.1053,
-      "j": 0.1528
+      "tpr": 0.2537,
+      "fpr": 0.1212,
+      "j": 0.1325
     },
     {
       "threshold": 0.9947,
-      "tpr": 0.2581,
-      "fpr": 0.1053,
-      "j": 0.1528
+      "tpr": 0.2537,
+      "fpr": 0.1212,
+      "j": 0.1325
     },
     {
       "threshold": 0.9959,
-      "tpr": 0.2258,
-      "fpr": 0.1053,
-      "j": 0.1205
+      "tpr": 0.2239,
+      "fpr": 0.1212,
+      "j": 0.1027
     },
     {
       "threshold": 0.9962,
-      "tpr": 0.1935,
-      "fpr": 0.1053,
-      "j": 0.0883
+      "tpr": 0.194,
+      "fpr": 0.1212,
+      "j": 0.0728
     },
     {
       "threshold": 0.9966,
-      "tpr": 0.1935,
-      "fpr": 0.1053,
-      "j": 0.0883
+      "tpr": 0.194,
+      "fpr": 0.1212,
+      "j": 0.0728
     },
     {
       "threshold": 0.9971,
-      "tpr": 0.1774,
-      "fpr": 0.0789,
-      "j": 0.0985
+      "tpr": 0.1791,
+      "fpr": 0.0909,
+      "j": 0.0882
     },
     {
       "threshold": 0.9973,
-      "tpr": 0.1613,
-      "fpr": 0.0789,
-      "j": 0.0823
+      "tpr": 0.1642,
+      "fpr": 0.0909,
+      "j": 0.0733
     },
     {
       "threshold": 0.9974,
-      "tpr": 0.1452,
-      "fpr": 0.0789,
-      "j": 0.0662
+      "tpr": 0.1493,
+      "fpr": 0.0909,
+      "j": 0.0583
     },
     {
-      "threshold": 0.9982,
-      "tpr": 0.1452,
-      "fpr": 0.0789,
-      "j": 0.0662
+      "threshold": 0.9981,
+      "tpr": 0.1493,
+      "fpr": 0.0909,
+      "j": 0.0583
     },
     {
       "threshold": 0.9988,
-      "tpr": 0.129,
-      "fpr": 0.0526,
-      "j": 0.0764
+      "tpr": 0.1194,
+      "fpr": 0.0606,
+      "j": 0.0588
     },
     {
       "threshold": 0.9989,
-      "tpr": 0.1129,
-      "fpr": 0.0526,
-      "j": 0.0603
+      "tpr": 0.1045,
+      "fpr": 0.0606,
+      "j": 0.0439
     },
     {
       "threshold": 0.9993,
-      "tpr": 0.0806,
-      "fpr": 0.0526,
-      "j": 0.028
+      "tpr": 0.0746,
+      "fpr": 0.0606,
+      "j": 0.014
     },
     {
       "threshold": 0.9998,
-      "tpr": 0.0806,
-      "fpr": 0.0526,
-      "j": 0.028
+      "tpr": 0.0746,
+      "fpr": 0.0606,
+      "j": 0.014
     },
     {
       "threshold": 1.0,
