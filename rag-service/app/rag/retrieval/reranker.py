@@ -2,13 +2,15 @@ from functools import cache
 from threading import Lock
 
 MODEL_LOCK = Lock()
+MODEL_NAME = "cross-encoder/ms-marco-MiniLM-L6-v2"
+MODEL_REVISION = "233902d25c440f23af6f7d6e94d2946bac0bee0a"  # pinned Hugging Face commit
 
 
 @cache
 def reranker():
     from sentence_transformers import CrossEncoder
     from torch.nn import Sigmoid
-    return CrossEncoder("cross-encoder/ms-marco-MiniLM-L6-v2", activation_fn=Sigmoid())
+    return CrossEncoder(MODEL_NAME, revision=MODEL_REVISION, activation_fn=Sigmoid())
 
 
 def rerank(question, rows):
