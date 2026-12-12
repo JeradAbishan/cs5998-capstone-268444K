@@ -36,7 +36,10 @@ from app.core.config import SERVICE_ROOT
 
 ROUTES = ["BM25", "Dense", "Hybrid", "Hierarchical"]
 DATA = SERVICE_ROOT.parent / "data"
-RESULTS = SERVICE_ROOT / "evals" / "results"
+# BENCH_VARIANT=section indexes one passage per section instead of 100-word windows (chunking
+# ablation); its database and results are kept separate from the main benchmark.
+VARIANT = os.getenv("BENCH_VARIANT", "")
+RESULTS = SERVICE_ROOT / "evals" / "results" / (f"variant_{VARIANT}" if VARIANT else "")
 SEED = 42
 K = 10            # evaluation depth: Recall@10, MRR@10, nDCG@10
 CANDIDATES = 16   # candidate budget per strategy before reranking (as in the app)
@@ -97,6 +100,11 @@ def index():
     from app.schemas.models import Document
     db = store()
     initialize(db.dsn)
+    if VARIANT == "section":
+        from app.rag.vectorstore import postgres
+        postgres.passages = lambda text: iter([" ".join(text.split())])  # whole section as one passage
+    elif VARIANT:
+        sys.exit(f"Unknown BENCH_VARIANT: {VARIANT}")
     started = time.time()
     for n, (source_id, r) in enumerate(records(), 1):
         doc = Document(title=r["instruction"][:300] or "Untitled",

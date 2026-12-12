@@ -1,0 +1,308 @@
+{
+  "validation": {
+    "reranker": {
+      "BM25": {
+        "with_reranker": {
+          "ndcg": 0.5995,
+          "recall": 0.69,
+          "median_ms": 1783.9,
+          "p95_ms": 2537.0
+        },
+        "without_reranker": {
+          "ndcg": 0.4817,
+          "recall": null,
+          "median_ms": 822.2,
+          "p95_ms": 1482.6
+        }
+      },
+      "Dense": {
+        "with_reranker": {
+          "ndcg": 0.5697,
+          "recall": 0.65,
+          "median_ms": 1212.0,
+          "p95_ms": 1860.4
+        },
+        "without_reranker": {
+          "ndcg": 0.4626,
+          "recall": null,
+          "median_ms": 288.8,
+          "p95_ms": 455.5
+        }
+      },
+      "Hybrid": {
+        "with_reranker": {
+          "ndcg": 0.6254,
+          "recall": 0.72,
+          "median_ms": 1938.7,
+          "p95_ms": 2914.1
+        },
+        "without_reranker": {
+          "ndcg": 0.5521,
+          "recall": null,
+          "median_ms": 995.8,
+          "p95_ms": 1909.3
+        }
+      },
+      "Hierarchical": {
+        "with_reranker": {
+          "ndcg": 0.4189,
+          "recall": 0.44,
+          "median_ms": 568.7,
+          "p95_ms": 895.8
+        },
+        "without_reranker": {
+          "ndcg": 0.3872,
+          "recall": null,
+          "median_ms": 161.9,
+          "p95_ms": 293.0
+        }
+      },
+      "Router v2": {
+        "with_reranker": {
+          "ndcg": 0.618,
+          "recall": 0.71,
+          "median_ms": 1255.4,
+          "p95_ms": 2092.1
+        },
+        "without_reranker": {
+          "ndcg": 0.4985,
+          "recall": null,
+          "median_ms": 294.0,
+          "p95_ms": 963.4
+        }
+      }
+    },
+    "chunking": {
+      "BM25": {
+        "windows_100w": {
+          "ndcg": 0.5995,
+          "recall": 0.69,
+          "median_ms": 1783.9,
+          "p95_ms": 2537.0
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.5994,
+          "recall": 0.69,
+          "median_ms": 2040.7,
+          "p95_ms": 2537.9
+        }
+      },
+      "Dense": {
+        "windows_100w": {
+          "ndcg": 0.5697,
+          "recall": 0.65,
+          "median_ms": 1212.0,
+          "p95_ms": 1860.4
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.6061,
+          "recall": 0.71,
+          "median_ms": 1629.2,
+          "p95_ms": 2377.2
+        }
+      },
+      "Hybrid": {
+        "windows_100w": {
+          "ndcg": 0.6254,
+          "recall": 0.72,
+          "median_ms": 1938.7,
+          "p95_ms": 2914.1
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.6274,
+          "recall": 0.75,
+          "median_ms": 2157.1,
+          "p95_ms": 2798.1
+        }
+      },
+      "Hierarchical": {
+        "windows_100w": {
+          "ndcg": 0.4189,
+          "recall": 0.44,
+          "median_ms": 568.7,
+          "p95_ms": 895.8
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.4489,
+          "recall": 0.47,
+          "median_ms": 445.9,
+          "p95_ms": 598.2
+        }
+      },
+      "Router v2": {
+        "windows_100w": {
+          "ndcg": 0.618,
+          "recall": 0.71,
+          "median_ms": 1255.4,
+          "p95_ms": 2092.1
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.6287,
+          "recall": 0.74,
+          "median_ms": 1727.5,
+          "p95_ms": 2410.0
+        }
+      }
+    },
+    "routing_overhead": {
+      "routing_ms_median": 35.9,
+      "router_v2_median_ms": 1292.2,
+      "router_v2_p95_ms": 2126.4,
+      "hybrid_median_ms": 1938.7,
+      "latency_reduction_vs_hybrid": 0.3334
+    }
+  },
+  "test": {
+    "reranker": {
+      "BM25": {
+        "with_reranker": {
+          "ndcg": 0.6307,
+          "recall": 0.74,
+          "median_ms": 1663.8,
+          "p95_ms": 2474.4
+        },
+        "without_reranker": {
+          "ndcg": 0.5846,
+          "recall": null,
+          "median_ms": 835.6,
+          "p95_ms": 1278.3
+        }
+      },
+      "Dense": {
+        "with_reranker": {
+          "ndcg": 0.665,
+          "recall": 0.81,
+          "median_ms": 1118.2,
+          "p95_ms": 1486.9
+        },
+        "without_reranker": {
+          "ndcg": 0.5835,
+          "recall": null,
+          "median_ms": 260.6,
+          "p95_ms": 344.9
+        }
+      },
+      "Hybrid": {
+        "with_reranker": {
+          "ndcg": 0.7074,
+          "recall": 0.87,
+          "median_ms": 1801.0,
+          "p95_ms": 2421.3
+        },
+        "without_reranker": {
+          "ndcg": 0.663,
+          "recall": null,
+          "median_ms": 934.1,
+          "p95_ms": 1393.3
+        }
+      },
+      "Hierarchical": {
+        "with_reranker": {
+          "ndcg": 0.5145,
+          "recall": 0.57,
+          "median_ms": 590.1,
+          "p95_ms": 928.6
+        },
+        "without_reranker": {
+          "ndcg": 0.4995,
+          "recall": null,
+          "median_ms": 147.9,
+          "p95_ms": 237.0
+        }
+      },
+      "Router v2": {
+        "with_reranker": {
+          "ndcg": 0.6732,
+          "recall": 0.83,
+          "median_ms": 1140.3,
+          "p95_ms": 1798.6
+        },
+        "without_reranker": {
+          "ndcg": 0.6116,
+          "recall": null,
+          "median_ms": 277.2,
+          "p95_ms": 904.2
+        }
+      }
+    },
+    "chunking": {
+      "BM25": {
+        "windows_100w": {
+          "ndcg": 0.6307,
+          "recall": 0.74,
+          "median_ms": 1663.8,
+          "p95_ms": 2474.4
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.6652,
+          "recall": 0.78,
+          "median_ms": 2170.8,
+          "p95_ms": 2788.4
+        }
+      },
+      "Dense": {
+        "windows_100w": {
+          "ndcg": 0.665,
+          "recall": 0.81,
+          "median_ms": 1118.2,
+          "p95_ms": 1486.9
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.6827,
+          "recall": 0.82,
+          "median_ms": 1737.4,
+          "p95_ms": 2509.5
+        }
+      },
+      "Hybrid": {
+        "windows_100w": {
+          "ndcg": 0.7074,
+          "recall": 0.87,
+          "median_ms": 1801.0,
+          "p95_ms": 2421.3
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.7061,
+          "recall": 0.87,
+          "median_ms": 2209.9,
+          "p95_ms": 2842.5
+        }
+      },
+      "Hierarchical": {
+        "windows_100w": {
+          "ndcg": 0.5145,
+          "recall": 0.57,
+          "median_ms": 590.1,
+          "p95_ms": 928.6
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.5402,
+          "recall": 0.59,
+          "median_ms": 461.3,
+          "p95_ms": 651.7
+        }
+      },
+      "Router v2": {
+        "windows_100w": {
+          "ndcg": 0.6732,
+          "recall": 0.83,
+          "median_ms": 1140.3,
+          "p95_ms": 1798.6
+        },
+        "one_passage_per_section": {
+          "ndcg": 0.6996,
+          "recall": 0.86,
+          "median_ms": 1761.8,
+          "p95_ms": 2573.3
+        }
+      }
+    },
+    "routing_overhead": {
+      "routing_ms_median": 32.5,
+      "router_v2_median_ms": 1176.5,
+      "router_v2_p95_ms": 1829.5,
+      "hybrid_median_ms": 1801.0,
+      "latency_reduction_vs_hybrid": 0.3468
+    }
+  }
+}
