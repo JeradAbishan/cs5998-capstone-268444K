@@ -42,7 +42,8 @@ class Source(BaseModel):
 
 
 class Answer(Prediction):
-    probabilities: dict[Route, float]
+    strategy_scores: dict[Route, float]
+    score_kind: Literal["probability", "expected_ndcg"]
     retrieval_ms: int
     retrieved_count: int
     attempted: list[Route]

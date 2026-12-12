@@ -4,9 +4,13 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 SERVICE_ROOT = Path(__file__).resolve().parents[2]
-MODEL_PATH = SERVICE_ROOT / "model" / "legal_retrieval_router.joblib"
-
 load_dotenv(SERVICE_ROOT / ".env")
+
+MODEL_DIR = SERVICE_ROOT / "model"
+ROUTER_V1_PATH = MODEL_DIR / "legal_retrieval_router.joblib"      # Milestone 2: rubric labels
+ROUTER_V2_PATH = MODEL_DIR / "legal_retrieval_router_v2.joblib"   # Milestone 3: measured, cost-sensitive
+# ROUTER_PATH may point at either file (relative paths resolve against the service root).
+MODEL_PATH = SERVICE_ROOT / os.getenv("ROUTER_PATH", str(ROUTER_V2_PATH))
 
 
 def database_url():

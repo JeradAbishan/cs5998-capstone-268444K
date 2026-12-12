@@ -27,8 +27,9 @@ function Inspector({ result, pending, openDocs, viewSource, close }) {
     <div className="inspect-heading"><span className="square blue"><Network size={20} /></span><h2>Retrieval intelligence</h2>{close && <button className="iconbtn ml-auto" aria-label="Close insights" onClick={close}><X size={18} /></button>}</div>
     <p className="subtext">How your question is matched to evidence.</p>
     <div className="strategy"><span className="overline">Selected strategy</span><strong><Layers3 size={18} />{result?.route || (pending ? 'Retrieving…' : 'Awaiting question')}</strong></div>
-    <h3>Router probabilities</h3>
-    <div className="bars">{strategies.map(([name, color]) => { const p = result?.probabilities?.[name]; return <div key={name}><div className="bar-label"><span><i style={{ background: color }} />{name}</span><b>{p == null ? '—' : Math.round(100 * p) + '%'}</b></div><div className="track"><div style={{ width: (100 * (p || 0)) + '%', background: color }} /></div></div> })}</div>
+    <h3>{result?.score_kind === 'probability' ? 'Router probabilities' : 'Expected relevance (nDCG@10)'}</h3>
+    <div className="bars">{strategies.map(([name, color]) => { const p = result?.strategy_scores?.[name]; return <div key={name}><div className="bar-label"><span><i style={{ background: color }} />{name}</span><b>{p == null ? '—' : result.score_kind === 'probability' ? Math.round(100 * p) + '%' : p.toFixed(2)}</b></div><div className="track"><div style={{ width: (100 * (p || 0)) + '%', background: color }} /></div></div> })}</div>
+    {result?.score_kind === 'expected_ndcg' && <p className="subtext">Router v2 weighs expected relevance against each strategy's typical speed.</p>}
     <div className="rule" /><h3>Retrieval performance</h3>
     <div className="performance"><div><Clock3 /><small>Retrieval time</small><b>{result ? result.retrieval_ms + ' ms' : '—'}</b></div><div><Layers3 /><small>Passages</small><b>{result?.retrieved_count ?? '—'}</b></div></div>
     {result && <p className={'evidence ' + (result.abstained ? 'warn' : '')}><ShieldCheck size={14} />{result.abstained ? 'Insufficient evidence' : result.fallback ? 'Cited extracts (generator unavailable)' : 'Evidence available'}</p>}

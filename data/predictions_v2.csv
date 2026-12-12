@@ -1,0 +1,1001 @@
+query_id,split,question,prediction
+Q-005d9588ca,train,Which parts of the Kandyan and Muslim divorce procedures would a couple compare to see how agreement is recorded and given effect?,Dense
+Q-00a1b0fe1e,train,"Under section 2, what evidence of the children's expenses matters if their father no longer lives with us?",Dense
+Q-010a22ba3e,train,What is a possessory action following dispossession?,BM25
+Q-01199dc489,train,Our land case was dismissed because we didn't show that more than one of us owns it. What can we do now?,Dense
+Q-013763aabe,train,Which case on a married woman's land agreement is Grigoris v. Tillekeratne?,Dense
+Q-016bf011bd,train,What categories of inherited property does Thesawalamai distinguish?,Hybrid
+Q-027f541932,train,How did Sellathurai v. Anneledchumy treat a promise to retransfer dowry land?,Dense
+Q-03756330f1,train,"How do the title-registration provisions handle claims, identification of shares and limits on further subdivision of a fragmented parcel?",Dense
+Q-03ac3132ba,train,What does section 48A of the Land Development Ordinance address?,BM25
+Q-03d247d598,train,Their father moved out and I pay all the children's bills. How can I get him to contribute?,Dense
+Q-03dfca7dcf,train,What is hotchpot under section 35 of the Matrimonial Rights and Inheritance Ordinance?,BM25
+Q-0553c24bdc,train,Does the Prescription Ordinance affect older instalments even though my maintenance order is still in force?,Dense
+Q-0591d9ade3,train,What is separation a mensa et thoro?,Dense
+Q-05ace239fa,train,What is the difference between damages and specific performance for a land sale?,Dense
+Q-05d1556711,train,Does registration cure missing notarial formalities on an inter vivos donation of land?,Dense
+Q-0654f2031a,train,Which provisions should I consult to challenge the consent to a marital agreement and then apply for maintenance?,Dense
+Q-0696d17f5f,train,Which Partition Law section governs substitution on death?,BM25
+Q-06dcb9eda5,train,My share of the family land secures a loan. What happens to the lender's claim when the land is divided?,Dense
+Q-06ee0d396d,train,Where in the wills authorities can I find the rule on freedom of disposition and the limits relevant to an adulterous relationship?,Dense
+Q-070a840302,train,What is a plaint in a matrimonial action?,BM25
+Q-074d658c06,train,What steps in the maintenance procedure cover proof of a child's new income and a decision on ending payments?,Dense
+Q-0784090dda,train,Which condominium plan identifies the unit being transferred?,Dense
+Q-07a04722d9,train,I think the magistrate got my payments wrong. Where can I challenge the decision and must I keep paying meanwhile?,Dense
+Q-084838788e,train,What part does the Quazi play when a husband gives notice of talaq?,Dense
+Q-0849dd9b77,train,"How do minimum lot size, planning approval and registration of the resulting parcels fit together before a subdivision sale?",Dense
+Q-0850a27c92,train,What is the partition court's duty to investigate title?,BM25
+Q-08c1bf6379,train,I stayed on the plot while waiting to be paid for improvements. Can I be charged for that period?,Dense
+Q-08f7772edf,train,What kind of promise was enforceable in Jayawickreme v. Amarasuriya?,Dense
+Q-0927bffb4e,train,"Which procedures deal with financial support and occupation of the family home, and what evidence does each require?",BM25
+Q-092cb0c393,train,How do the joint account terms affect a surviving spouse's claim if the estate also claims the balance?,Dense
+Q-0978c406af,train,Can we make wills that work together after one of us dies?,Hybrid
+Q-09978641e2,train,Which section of the Prevention of Frauds Ordinance concerns notarial wills?,BM25
+Q-09af77c7b6,train,What payment direction does section 7 of the Maintenance Act cover?,BM25
+Q-09db8d0126,train,I put property in my spouse's name but never meant to give it away. Can I get it back?,Dense
+Q-0a00bc8731,train,My brothers say the family land must go to sons. Does it matter how our parents acquired it?,Dense
+Q-0a21395ba9,train,Our flats stand on land granted by the State. How do we get a separate title for each apartment?,Dense
+Q-0bb8839440,train,What do we do after my husband says he has pronounced the divorce?,Dense
+Q-0bcaaaf39e,train,Can I change one gift without replacing my whole will?,Dense
+Q-0be3a5c308,train,How do I answer a section 83 trust claim when the seller also alleges the price amounted to laesio enormis?,Dense
+Q-0c6cde83dc,train,What does section 2(1) of the Partition Law require about common ownership?,BM25
+Q-0cb3558da1,train,I learned I was divorced only after the court made the order. How can I show that nobody notified me?,Dense
+Q-0d2df73328,train,"An estate beneficiary is accused of killing the deceased. Which rules establish exclusion, and which say where the excluded share goes?",Dense
+Q-0d5f5a50e2,train,Where do the testamentary procedure rules distinguish settling the estate from deciding a contested claim to ownership of one asset?,Dense
+Q-0d6406cfe7,train,Family land was sold by the person who held it before me. Is there a way for the next family beneficiary to buy it back?,Dense
+Q-0d6fe4576a,train,Can I succeed in rei vindicatio without having lived in the house if the occupier cannot show a better title?,Dense
+Q-0ddb2c5385,train,"Which legal sources would I consult separately for an interest in the harvest, proof of contributions and a maintenance order?",Dense
+Q-0ec9b1f249,train,"Follow a lender's security through a partition. When is it disclosed, when can the lender appear and where is it reflected in the decree?",Dense
+Q-0edff883d0,train,What is delivery of possession under section 52 of the Partition Law?,BM25
+Q-0f8012eef5,train,Which registration provision addresses priority on a double sale?,Dense
+Q-0f8ee62319,train,Could failure to investigate title justify appealing an interlocutory partition decree?,Dense
+Q-0fe24df77e,train,The surveyor measured a different piece of land from the one in our claim. Can the judge still divide it?,Dense
+Q-100fabac99,train,Someone says the signature on the will is fake. Must we prove who signed it as strictly as in a criminal case?,Dense
+Q-101b7b3cf0,train,A road reservation appears on my survey. Which local and road authority records would confirm the line before I pay for the plot?,Dense
+Q-104057b0dc,train,What could I seek under the Maintenance Act if my spouse has stopped paying and is also excluding me from our home?,Dense
+Q-1152a41b49,train,Does section 597 affect where I file for divorce if I also need financial support?,Hybrid
+Q-116b5525a8,train,How do the evidence rule on active confidence and the deed remedies apply from proving the adviser's influence to correcting the title?,Dense
+Q-11899acdd4,train,Several of us are still owed money more than a year after probate. Can we ask the court to act together?,Dense
+Q-11d3ae9cb4,train,What is a continuation folio under the Registration of Documents Ordinance?,Hybrid
+Q-11fea1c0b9,train,Would registering my parcel under the Registration of Title Act reduce the need to reconstruct the deed chain for each mortgage?,Dense
+Q-122fe2093d,train,The court decided the land appeal after my parent died and nobody told us. Can we ask to be heard?,Dense
+Q-126aa5e889,train,A child's share was decided while nobody represented the child. Can the order be reviewed?,Dense
+Q-128ac8a2b7,train,My spouse disputes who fathered a child born while we were married. What evidence would a court consider?,Dense
+Q-129864e132,train,"We never married, but my partner is violent. Can I still ask a judge for protection?",Dense
+Q-12c7f89070,train,The paper calls itself a gift but also makes me do something in return. How do we tell what kind of deal it is?,Dense
+Q-12eab24b7a,train,What rule on restitution of a completed donation appears in Ammah v. Setupulle?,Hybrid
+Q-12ffbbad8c,train,How should a non-possessory mortgage be treated when another creditor seizes the secured property?,Dense
+Q-13363289dc,train,How can a certified survey plan help distinguish the corpus in the decree from the plot being occupied?,Hybrid
+Q-136f4ca1e2,train,My cousin has quietly used one end of our common field for years. Does that alone make it hers?,Dense
+Q-13f6fe0b67,train,The owner became incapacitated after time began running. Does the clock stop?,Dense
+Q-1465039799,train,Should I seek possession under section 52 or rely on the Civil Procedure Code if someone resists delivery of my allotment?,Dense
+Q-15159a1f2d,train,What is a preliminary issue under section 147 of the Civil Procedure Code?,BM25
+Q-156af6bb70,train,"How should the transfer clauses, any consideration and the evidence rules on written terms be examined to classify this document?",Dense
+Q-17116d48d8,train,"Where in the deed formalities should I check who must sign together, what the notary certifies and the effect of a defective signing?",Dense
+Q-172017d439,train,Does section 2 allow a deed of gift to stand when the witnesses signed outside the donor's presence?,Hybrid
+Q-1757205e71,train,Which personal laws govern succession to land in Sri Lanka?,Hierarchical
+Q-17d2d26f61,train,Which case concerns payment to a minor legatee in Ratnayake v. Caspersz?,Dense
+Q-1801f84388,train,Can the extended family prove a resulting trust if both the deed and payment records point to me as buyer?,Dense
+Q-18462c129b,train,Could dependence on a relative have affected my mother's decision to give away her house?,Dense
+Q-18a24bc128,train,How can an adult applicant establish disability and dependence in a Maintenance Act claim?,Dense
+Q-18b348958d,train,How would a street-line certificate help me interpret a reservation marked on the survey plan?,Dense
+Q-18bb965207,train,What is a sale with a pact to retransfer?,Dense
+Q-18c9e3afea,train,What preliminary survey deposit does the Partition Law require?,BM25
+Q-18eadcd827,train,My late husband wanted to take back a gift but never filed a case. Can I bring it after his death?,Dense
+Q-1982b4b3e3,train,"How do public notice, investigation of title and section 48 finality explain the reach of a partition judgment?",BM25
+Q-1a696c518b,train,Does an express renunciation in a Kandyan gift deed meet the section 5(1)(d) requirement?,Dense
+Q-1aad2ed4c2,train,What does section 404 of the Civil Procedure Code cover on transfer of an interest?,BM25
+Q-1aad88d0af,train,What does section 92 of the Evidence Ordinance say about written terms?,BM25
+Q-1acda1d153,train,What happens if the codicil changes one gift but does not expressly revoke the rest of my will?,Dense
+Q-1aff362965,train,"How do the mortgage and possession authorities treat discharge of the secured debt, reimbursement and a claim to retain the land?",Dense
+Q-1b08b9689f,train,"Which parts of the probate procedure address producing the will, evidence of destruction and objections before probate is granted?",Dense
+Q-1b0ddfac4b,train,Which Kandyan provision concerns revocability of a dowry gift?,Dense
+Q-1b4d9c78f3,train,My husband stopped sending the amount a judge ordered after he went overseas. What records should I keep?,Dense
+Q-1b675de5be,train,How do the registration rules allocate responsibility for linking folios and determine a purchaser's priority when the link is missing?,Dense
+Q-1bb18276c7,train,What is compensation for improvements under the Land Acquisition Act?,BM25
+Q-1d1b3ae8ae,train,What should we look for in the wakf instrument and appointment rules to identify the trustee and resolve rival claims?,Dense
+Q-1d6440951d,train,I have the court sale papers. How do I get from confirmation to actual possession if the old owner refuses to go?,Dense
+Q-1db24ab060,train,How do the intestacy provisions on lifetime benefits and the children's shares work together when the estate is divided?,Dense
+Q-1db6745a0f,train,"If a mortgaged share becomes a separate lot, how should the mortgagee's interest appear in the partition proceedings?",Dense
+Q-1dbc83ce55,train,"Does leave to refile preserve my old partition plaint, or must I begin a new action and register it?",Dense
+Q-1e87e5d16c,train,How should I connect the survey and deed schedules with the dates of occupation before choosing a boundary remedy?,Dense
+Q-1f4272494b,train,I have receipts for years of council rates. Are those enough to show I was the person occupying the house?,Hybrid
+Q-1fb30b3ce0,train,Can a beneficiary bring omitted receipts before the court after judicial settlement of the executor's account?,Dense
+Q-1fb4ad5f1f,train,Could a deed donating all my property include land I acquired only after the donation?,Dense
+Q-2043a54191,train,What did Jayasuriya v. Samaranayake say about revocation for ingratitude after the donor dies?,Dense
+Q-20484a36aa,train,"Which parts of the Maintenance Act deal with establishing default, attaching salary and directing future payments?",Dense
+Q-2129cef71f,train,How can I check that the seller has not already sold the same field to someone else?,Dense
+Q-212fb80e73,train,Our family never recorded the deed but has occupied the land for years. Is the old paper useful at all?,Dense
+Q-2167701347,train,Can section 712 help me get an interim account if the executor may be concealing receipts?,Dense
+Q-22387a63d5,train,Can I amend my section 404 application to reflect a share bought after the action against the trespasser began?,BM25
+Q-227ee58b0e,train,What is a donatio propter nuptias?,Dense
+Q-22c1dc2bb8,train,A parcel listed in my father's estate belongs to me. How do I get ownership decided?,Dense
+Q-2347d82b35,train,Does section 7 protect my earlier registered mortgage against a purchaser at a later Fiscal's sale?,Dense
+Q-23935202ab,train,Could section 7 give a prospective fidei commissary a right to buy back land already sold by the fiduciary?,Dense
+Q-23c6e9bc87,train,We've agreed on the boundary lines. How do we get from the surveyor's plan to a registered lot for each former co-owner?,Dense
+Q-24bddf92e7,train,Does section 34 apply once a search beyond the tenth degree produces no heir?,BM25
+Q-24d20308a2,train,How do the registration provisions for wills and later deeds affect the beneficiary's claim against a purchaser from the heirs?,Dense
+Q-24da00b255,train,Which ordinance sets the proper-folio requirement for deeds?,BM25
+Q-257afe0a96,train,Can I pursue a Protection Order and maintenance together if leaving an abusive home cuts off my income?,Dense
+Q-2594c74805,train,"Where in the Muslim divorce procedure can I trace notice to the Quazi, efforts at reconciliation and the eventual register entry?",Dense
+Q-260208b544,train,The borrower paid some interest before it fell due. Which date matters for working out when a claim expires?,Dense
+Q-261d2d39de,train,Which ordinance concerns gifts of land between spouses under section 2?,BM25
+Q-266d8f0c7d,train,What is the prescriptive period for a Paulian action?,Hybrid
+Q-2729045817,train,What details should a section 7 order give if I want maintenance deposited at my bank?,Dense
+Q-27449da9e7,train,What is specific performance of an existing agreement to sell land?,Dense
+Q-275be7b2de,train,"If the promised donation was land, does a moral duty dispense with the notarial formalities?",Dense
+Q-28001e7aae,train,What does the section 12(1) declaration in a partition action contain?,BM25
+Q-28049dc0e1,train,The person who sold me the house now says I was only holding it for them. How can I show it was a real purchase?,Dense
+Q-28280ecd25,train,How does unworthiness to inherit affect distribution while the allegation against a beneficiary is being examined?,Hybrid
+Q-28758a02a4,train,Could a police officer make the section 2 application if the person facing violence cannot approach the court safely?,Dense
+Q-28bf85bdf7,train,What did Appuhamy v. Mudalihamy say about a gift made in contemplation of marriage?,Dense
+Q-28e597543f,train,What facts must my section 533 objection identify if I dispute how the will was signed?,Dense
+Q-2954493ef6,train,I spent my own money improving land before the State took it back. How can I show what my work was worth?,Dense
+Q-2996093ae3,train,I bought my co-owner's share after starting a case against an occupier. Can I now claim the whole property?,Dense
+Q-2aa1b7f2fe,train,How would a missing section 4(2) nomination affect substitution if the partition defendant dies?,Dense
+Q-2b2277b80b,train,What register records talaq before the Quazi?,Dense
+Q-2b8cd708d2,train,Does knowing about an earlier deed by itself establish collusion under section 7(2)?,Dense
+Q-2c0a0292f5,train,Would a possessory action help me recover the field promptly while ultimate title remains disputed?,Dense
+Q-2c1535da9a,train,How is a maintenance application dismissed for default restored?,Dense
+Q-2c2ac2b325,train,What is a rei vindicatio action?,BM25
+Q-2caca84f9b,train,Can a former partner claim restitution just because a completed donation was made during cohabitation?,Dense
+Q-2d5b462fb3,train,Can several creditors use section 720 together if a year has passed and the estate has paid none of them?,Dense
+Q-2d7814bf4d,train,"How do the prescription and partition provisions deal with exclusion, evidence of shared title and a final allocation of shares?",Dense
+Q-2d9f34ea01,train,Could substituted service help my maintenance claim proceed if my partner deliberately avoids the summons?,Dense
+Q-2dd0b0e1ae,train,What is a street-line certificate?,Dense
+Q-2dd0c40ff0,train,Which ordinance sets formal requirements for a promise to transfer land?,BM25
+Q-2de8014190,train,Where do the evidence and possession rules distinguish entry by permission from a later denial of the owner's title?,Dense
+Q-2def76a187,train,What should a prescriptive claimant check if the Grama Niladhari's partition notice never identified their interest?,Dense
+Q-2f0893c9be,train,I want to live apart under a court order without ending the marriage. Where do I begin?,Dense
+Q-2f1d64564b,train,"How does section 7 of the abolition legislation identify an eligible claimant, the sale concerned and the procedure for repurchase?",BM25
+Q-2f44f24d12,train,What is a Fiscal's conveyance after a judicial sale?,BM25
+Q-2fa7a2b41f,train,How does Kanagasunderam v. Sinniah apply when a widow needs someone to seek administration for her?,Dense
+Q-2fc3a1b763,train,I signed the divorce settlement without understanding it. What would persuade a judge to look at it again?,Dense
+Q-2fc8345b8f,train,"How should the deed, payment trail and trust provisions be read together when the registered owner's extended family claims the land?",Dense
+Q-30565a9ec4,train,"How do the probate and evidence rules deal with capacity at signing, medical records and the people who saw the will executed?",BM25
+Q-3071d31a53,train,How do the testamentary procedure rules distinguish intervention in an open estate case from challenging an order after closure?,BM25
+Q-307c6bdbd3,train,"Which provisions connect proof of common ownership, the title inquiry and an appeal after dismissal of a partition action?",Dense
+Q-30b6efb409,train,What does section 3 of the Prescription Ordinance require of possession?,BM25
+Q-3104a7b120,train,We all agree where to draw the lines on our shared land. How can each of us get a separate lot without a court case?,Dense
+Q-3198c7c7a3,train,How do the will-execution rules and the civil evidence rules fit together when attesting witnesses answer a forgery allegation?,BM25
+Q-31c4f1e7d6,train,My family gave me property when I married. How do I prove it was meant for me?,Dense
+Q-31ed34c1e7,train,What is the remedy under section 52A of the Partition Law?,BM25
+Q-329f53ca69,train,Why might a decision dividing land affect someone who never appeared in court?,Dense
+Q-32adc587c8,train,What does section 14 of the Prescription Ordinance say about later disability?,BM25
+Q-33767722a8,train,"How should a title plaint set out the deed history, the separate facts of adverse occupation and the declaration requested?",Dense
+Q-33886adc65,train,Which provision of the Maintenance Act governs the maintenance application?,BM25
+Q-338e8ac4ea,train,Does delay in bringing a specific-performance claim mean the earlier contract has ceased to exist?,Dense
+Q-33929950fe,train,Would a termination letter justify varying the maintenance order before I fall into arrears?,Dense
+Q-33dfbe0735,train,"I bought land the seller had promised to give back. Which terms of the settlement matter, and where does notice to a buyer come in?",Dense
+Q-33fadca540,train,What is ouster between co-owners for prescription?,Dense
+Q-34c77b9cd0,train,Can a donor rely on donatio propter nuptias if it was the donor who refused to marry?,Dense
+Q-34fa0e73c0,train,What vesting provision is in section 15(2) of the Ceiling on Housing Property Law?,BM25
+Q-3508345f91,train,What is required for a Kandyan deed of gift to be irrevocable under section 5(1)(d) of the Kandyan Law Declaration and Amendment Ordinance in Sri Lanka?,BM25
+Q-35539535b2,train,I recorded my security before another creditor sold the land through court. Is my interest protected?,Dense
+Q-3576398d26,train,What is restitution of an advance after a failed land sale?,Hierarchical
+Q-35a43223df,train,What benefit records would support enforcing a property settlement that specifically includes my former spouse's gratuity?,Hybrid
+Q-3604409aa9,train,What is a variation of a maintenance order?,BM25
+Q-373b64c4f9,train,What happens to the estate if nobody can find even a distant relative?,Dense
+Q-37807c05d8,train,I've occupied a plot for years but a later buyer recorded a deed first. Does registration wipe out my claim?,Dense
+Q-3818e92932,train,I bought first but the same seller's second buyer recorded first. Which other facts could change who gets the plot?,Dense
+Q-38339abac2,train,"I lent money against land, but the papers never say it must be returned. What other evidence can explain our agreement?",Dense
+Q-3861f0eae7,train,I've taken shelter in another district. Must I return home to ask a court to protect me?,Dense
+Q-387adc3bba,train,Which State Lands Ordinance provision concerns a preferential grant?,Hybrid
+Q-393aea6578,train,Which provision deals with an intestate estate when no heir can be traced?,Hybrid
+Q-398f252e3e,train,"How do the original State grant, condominium plan and title-registration provisions fit together before unit titles are issued?",Dense
+Q-39cda39b80,train,Which documents establish the deceased's personal law and the status of the land before the applicable succession provision is chosen?,Dense
+Q-3a372f1798,train,"Land was meant to pass on through the family, but the first holder sold it to pay tax. Could they do that alone?",Dense
+Q-3a9920e469,train,Do I need two lawsuits over the same land deal if I want a ruling on ownership and payment of the remaining price?,Dense
+Q-3aba052f41,train,Which Evidence Ordinance provision limits oral evidence against a written land sale?,BM25
+Q-3b0fe813f6,train,I missed the hearing and my case was closed. How can I explain my absence and get another date?,Dense
+Q-3b98ff4437,train,What is a composite maintenance order?,Dense
+Q-3c0b99f66b,train,"Which jurisdiction rules distinguish a divorce plaint from a separate maintenance application, and how is the proper district chosen?",Dense
+Q-3c17191640,train,What would a Sri Lankan court consider about domicile and notice before recognising my spouse's foreign divorce?,Dense
+Q-3c893ab98a,train,Our order gives one amount for several people. How can we work out what each person is owed?,Dense
+Q-3e0a4a27c0,train,Which ordinance sets out attestation requirements for wills?,BM25
+Q-3f0335bf6e,train,"How do the title records, evidence of delay and rules on remedies bear on compensation versus removal of a minor encroachment?",Dense
+Q-3f041072d3,train,My spouse has locked me out and cut off all money. What can I do about shelter and expenses?,Dense
+Q-3f4b3acd5f,train,How do the partition provisions on improvements and delivery of possession affect a later demand for occupation profits?,Dense
+Q-3f611cd151,train,How should our organisation trace the trust from the wording of the will through identification of the trustee to enforcement?,Dense
+Q-3fd41a2aa5,train,"We signed one document together. After I die, can my spouse change what happens to the rest of the property?",Dense
+Q-40371e6f4e,train,Do I pay the usual stamp charges on every paper in a case to divide family land?,Dense
+Q-403e0204ea,train,"How should a couple read the reciprocal gifts, execution requirements and later probate steps together when preparing mutual wills?",Dense
+Q-40709bd5dc,train,A new survey shows the neighbour's old wall crosses the boundary by a little. Is it too late to raise it?,Dense
+Q-40768fdf13,train,"Which parts of the estate procedure cover appointment of a substitute, taking inventory, paying debts and distributing the gifts?",Dense
+Q-411a6c8f73,train,"How do the prescription and partition rules distinguish shared occupation, exclusion of the others and recognition of a divided share?",Dense
+Q-41b05e749e,train,"How do the deed's wording, the evidence rule on written terms and the mortgage cases bear on a transfer said to secure a loan?",Dense
+Q-41f073c755,train,What is unworthiness to inherit under Roman-Dutch law?,Hybrid
+Q-4257f8eecd,train,"How should I compare the deceased's earlier deed, the administrator's authority and the registration sequence before deciding who has title?",Dense
+Q-42fe544bb8,train,I paid a deposit and the seller has changed their mind. What can I do with the agreement and my receipt?,Dense
+Q-434fdd8f84,train,Could a buyer rely on registration priority if another person's prescriptive title had already accrued?,Dense
+Q-4386942556,train,How would section 8 of the Matrimonial Rights and Inheritance Ordinance bear on an informal sale signed by the wife alone?,BM25
+Q-43af060219,train,Does section 48A protect a surviving spouse on permit land if another person was nominated?,Dense
+Q-43eee15c03,train,I bought land and then learned it had been promised back to the family. Does that affect my purchase?,Dense
+Q-443c4450d6,train,What is the corpus in a partition plaint?,Dense
+Q-4450ecdc26,train,Who runs a family charity when the heirs can't agree?,Dense
+Q-4483e1b274,train,How should reciprocal gifts in a mutual will be worded to avoid a dispute between the two families?,Dense
+Q-44d723f4ff,train,I honestly thought the land was mine and paid off its loan. Can the true owner take it back without reimbursing me?,Dense
+Q-45ea264aad,train,Which Irrigation Ordinance provision concerns revesting after an arrears sale?,Hybrid
+Q-46b052790d,train,"Where in the maintenance payment procedure are the account details, due date and proof of missed deposits dealt with?",Dense
+Q-46b6559be1,train,I recorded my purchase and now another buyer says the seller and I worked together to cheat them. What evidence matters?,Dense
+Q-4766bfd710,train,I signed my land over after pressure from my religious adviser. What could show that the decision wasn't freely mine?,Hybrid
+Q-47f61d2f79,train,Can receipts for irrigation arrears establish revesting under section 88 after an earlier sale of the land?,Dense
+Q-48aa606629,train,"How do the wording of the will, the charitable-purpose provisions and the abolition legislation bear on a church's claim?",Dense
+Q-48b05f49e6,train,Which Trusts Ordinance provision concerns a charitable purpose?,BM25
+Q-4981282322,train,"If interest was prepaid, which date on the mortgage account matters to a plea of prescription?",Dense
+Q-4993c200c7,train,What is a joint will between spouses and what limitations does it impose on the survivor in Sri Lankan law?,Dense
+Q-49bd1a59a6,train,"In Menike v. Rohini, what features of the deed and the circumstances of marriage did the court use to classify the gift?",Dense
+Q-4a483942bd,train,I have two addresses after leaving home. Which jurisdiction clauses let me file where I'm staying or where the violence took place?,Dense
+Q-4a73afe43b,train,Can I plead deed title and section 3 prescription together without treating possession under the deed as automatically adverse?,BM25
+Q-4b13e9941e,train,"If the original will is missing, what evidence in probate distinguishes deliberate revocation from accidental loss?",Dense
+Q-4b28efcc9a,train,"My maintenance case was dismissed in my absence. Where in the procedure do I explain why, seek restoration and get a new hearing?",Dense
+Q-4b5392d4f3,train,What does section 111 of the Evidence Ordinance say about active confidence?,BM25
+Q-4ba76913e5,train,"How do the marriage-gift decisions deal with the purpose of the transfer, refusal to marry and the remedy for the donor?",Dense
+Q-4bd2ee8636,train,Does the Prevention of Domestic Violence Act cover a cohabiting partner?,Dense
+Q-4bf0845b62,train,What is mahar in a Muslim marriage settlement?,Dense
+Q-4c048c8a6e,train,How do sections 13 and 14 distinguish a disability already present when the claim accrued from one arising later?,BM25
+Q-4ca72a2bf6,train,The seller promised me the land and then sold it to someone who knew of our deal. Can I still get the land?,Dense
+Q-4cb2075afc,train,The only relatives left are half siblings on one side of the family. How is their share worked out?,Dense
+Q-4cf3f49702,train,My co-owner is starting a house on our shared paddy field. Can I have building paused while we sort out our shares?,Dense
+Q-4cfa5dace4,train,How do registration priority and the statutory period of adverse possession apply when the deed and occupation have different starting dates?,Dense
+Q-4d9081fc5a,train,Can I still collect family support that went unpaid years ago?,Dense
+Q-4de0935557,train,"Where in the sale-and-retransfer decisions do courts examine the instruments, the parties' conduct and contrary oral evidence?",Dense
+Q-4df749531e,train,"When a widow needs a representative, how do the testamentary rules take the manager from petitioning to notifying the family?",Dense
+Q-4e788b9369,train,Would the section 92 rule affect the seller's claim that I accepted the conveyance only as a trustee?,BM25
+Q-4e8d7efa2b,train,I signed over everything I own and everything I might buy later. Does the same promise cover both?,Dense
+Q-4ee4d74dde,train,I gave my fiancé land because we planned to marry. They called it off. Can I ask for the land back?,Dense
+Q-4f0686d67c,train,What evidentiary use of an unregistered deed is discussed in Silva v. Davith?,Dense
+Q-4f42e53b96,train,What is dissolution following a decree of judicial separation?,Dense
+Q-4f6c25b4f8,train,Someone pushed me off a field I had occupied peacefully. Can I ask to be put back even though my title papers are incomplete?,Dense
+Q-5017f3683e,train,"Could you trace a lifetime land gift from the notarial deed through acceptance, stamp requirements and registration?",Dense
+Q-5042dee84e,train,What appeal is provided by section 14 of the Maintenance Act?,BM25
+Q-50b1329574,train,Does resuming life together affect an application to convert judicial separation into divorce?,Dense
+Q-50b14692d1,train,What remedy does section 49 of the Partition Law provide?,BM25
+Q-50b47043f1,train,How do the Partition Law's delivery provisions and the Civil Procedure Code's execution provisions determine the procedure after allotment?,Dense
+Q-5169047369,train,A judge already decided that my spouse had an affair. Can I use that finding in a different case?,Dense
+Q-51b8977a8f,train,Two families brought different deeds to the hearing about dividing our land. Does recording a deed settle who owns it?,Dense
+Q-51d4f2d85c,train,"What do the compromise provisions require for a valid settlement, and what do the limitation rules say about a much later challenge?",Dense
+Q-52c2a0ff52,train,What is a donation inter vivos?,Dense
+Q-52d0e3958e,train,What priority issue arose in Punchirala v. Appuhamy?,BM25
+Q-532a736912,train,"Under the Irrigation Ordinance, how do sale for arrears, later payment and proof of revesting affect an heir's claim?",Dense
+Q-53751b1010,train,What stamp duty provision is in section 74 of the Partition Law?,BM25
+Q-5406d7a050,train,I agreed informally to sell land and my husband never agreed. What facts determine whether the sale can be enforced?,Dense
+Q-54d7e471f5,train,What relief can a minor seek under section 48 if the court divided the land without a guardian ad litem?,Dense
+Q-56553c7fe1,train,The land register has missing pages. What else can prove my title?,Dense
+Q-5661552995,train,"How should I trace the earlier deed, possession history and registration entries to assess a prior buyer's competing claim?",Dense
+Q-566c5da701,train,"We have rival deeds in a partition suit. What should the judge check in the registry first, and what still has to be established at the title inquiry?",Dense
+Q-56be9a68b4,train,My father left money to someone he had an affair with. Is that alone enough to challenge the gift?,Dense
+Q-56e54d8ba3,train,"How should the registry entries, money decree and Fiscal's conveyance be traced to determine which interest has priority?",Dense
+Q-57003b306a,train,My bills have changed. Which papers should I bring to a maintenance hearing?,Dense
+Q-57021a8a04,train,The person I gave land to has already sold it. Could I still get the land back?,Dense
+Q-57b24c7239,train,Will a dated Mediation Board complaint help rebut a claim of uninterrupted possession under section 3?,Dense
+Q-57c0639a70,train,Can a composite order be varied so a salary attachment specifies an amount for each beneficiary?,Dense
+Q-57ce65c367,train,"Which rules govern signing a codicil, reading it with the earlier will and producing both documents in probate?",Dense
+Q-58760c3d81,train,"Our sale agreement describes the plot badly, but there is only one piece it could mean. Can the sale still go ahead?",Dense
+Q-58a18d20aa,train,Could section 551 allow me to establish my interest while testamentary proceedings are still open?,Dense
+Q-58cfde064c,train,I gave property to someone I was living with. Does the end of the relationship let me demand it back?,Dense
+Q-5951d17c6d,train,How would section 14(d) deal with co-owners of a fragmented parcel who cannot obtain separate marketable plots?,Dense
+Q-59eab8c745,train,Can the residence terms of a protection order be changed if returning to the shared home still feels unsafe?,Dense
+Q-59ee79f47d,train,How do I apply for letters with the will annexed if the executor named in it cannot act?,Dense
+Q-5a5a78cbd5,train,Would our community organisation need to identify both the trust property and its purpose under section 6?,Dense
+Q-5ae26f38ac,train,What is a jus tertii defence?,Dense
+Q-5b4ec2adab,train,"How do the sale terms, earlier mortgage and registry search affect the routes to vacant possession, rescission or repayment?",Dense
+Q-5b79354570,train,I bought a house but let the seller stay while deciding whether to buy it back. What is their right to remain?,Dense
+Q-5b86474fb4,train,How would the half-blood succession rules divide an estate when all the surviving siblings are on one side?,Dense
+Q-5c296082b9,train,Would section 83 help establish my interest if the deed is in my spouse's name but I paid the purchase price?,Dense
+Q-5c3a0f0683,train,Which partition papers qualify for special stamp treatment and which fee or registration requirements still apply later?,Dense
+Q-5c58a0a393,train,I have used this field for years but my name isn't on the deeds. How was I supposed to hear about the case to divide it?,Dense
+Q-5c8eaf1f81,train,"How do the withdrawal order, fresh partition plaint and registration of the new action affect a second filing?",Dense
+Q-5cd3daf3a1,train,"How do the Land Development Ordinance provisions on a surviving spouse, nomination and succession apply after a permit holder dies?",Dense
+Q-5d3d479342,train,My parent says the land given to me can be taken back. What words in the deed would show the gift was final?,Dense
+Q-5dd268a94b,train,What does section 6 of the Trusts Ordinance require for a trust?,BM25
+Q-5de10b1698,train,Is a notarial partition deed enough to give each co-owner a separate lot if everyone accepts the survey plan?,Dense
+Q-5de4b607ba,train,Does evidence that the money was a secured advance undermine a claim of laesio enormis based on the stated sale price?,Dense
+Q-5e4d82ef3b,train,A will left land to our church to carry on its work. Is that a lasting trust or merely a restriction on who owns the land?,Dense
+Q-5e5e74c1db,train,My adult son is abusing me at home. Can I ask a court to keep him away?,Dense
+Q-5ec4b33af5,train,Can a bona fide possessor claim reimbursement from the owner for paying off the property's mortgage?,Dense
+Q-5f4ba3d004,train,Which statute governs a Muslim charitable wakf?,Dense
+Q-60346ef9ad,train,How does registration priority interact with proof of possession when two people claim the same share in partition?,Dense
+Q-603be5a423,train,"What parts of the enforcement procedure cover proving the missed payments, identifying income and pursuing an order while the payer is abroad?",Dense
+Q-60548c3b01,train,I'm selling an apartment. How do I make sure the paperwork describes my flat and deals with the building fees?,Dense
+Q-606f68317a,train,Which Act governs a separated spouse's maintenance application?,BM25
+Q-60f5082f3d,train,A serious step was missed in the case dividing our land. Can a final order still be challenged?,Dense
+Q-6117a74bac,train,"How do the vindicatory cases address the plaintiff's chain of title, the defendant's possession and an alleged third-party owner?",Dense
+Q-613ac3c26e,train,How could a notarial agreement help me obtain vacant possession of the replacement house I was promised?,Dense
+Q-6163614ffb,train,Does confusion months before signing prove my father couldn't make a will?,Dense
+Q-61a70e8f46,train,The person occupying my plot says someone else acquired it years ago. How does that affect my claim against the occupier?,Dense
+Q-61fb7149f5,train,What is meant by a judgment in rem in the context of Sri Lankan partition law?,Dense
+Q-628daa49fc,train,"How do the joinder rules deal with common transaction facts, the relief claimed and an objection that two claims should be tried separately?",Dense
+Q-62a764373d,train,What is judicial settlement of an executor's account under the Civil Procedure Code?,BM25
+Q-62cf6ffa6e,train,Which Evidence Ordinance provision addresses good faith in a relationship of active confidence?,Dense
+Q-635a0dfe54,train,Which Civil Procedure Code provision addresses disputed facts in probate proceedings?,Dense
+Q-6530ff81ab,train,"What should the court compare in the transfer deed, proof of payment and trust evidence before deciding whether the buyer holds full title?",Dense
+Q-654579603e,train,Only half-siblings on one side survived. How do I trace their shares through sections 28 and 29?,Dense
+Q-65a69b0c34,train,I am administering an estate and the State says a house now belongs to it. What happens to the lawsuit already filed?,Dense
+Q-65f9be3fa4,train,My divorce is going to take months. Can I get money for living expenses while I wait?,Dense
+Q-6613207d3a,train,One person has fenced the family plot and now denies any of us own a share. How can we stop that claim becoming established?,Dense
+Q-66a8cc2519,train,What is a vendor's licence to occupy after sale?,BM25
+Q-66f9f794ca,train,We never put a replacement person's name in the papers. What happens if one of us dies during the land case?,Dense
+Q-670e4c4a60,train,I have an old deed and have lived on the land for years. Can I rely on both in the same case?,Dense
+Q-67267896c7,train,"How do the marriage-gift authorities distinguish a conditional transfer, the person at fault and the donor's right to restitution?",Dense
+Q-67ee27202a,train,"How do the possessory-action authorities distinguish prior possession, recent ouster and a separate inquiry into title?",Dense
+Q-69381f67eb,train,What is misjoinder of causes of action?,BM25
+Q-6974fca75c,train,What estoppel is provided by section 116 of the Evidence Ordinance?,BM25
+Q-6986614c0b,train,The family is relying on a will we think my father deliberately destroyed. What evidence should we look for?,Dense
+Q-6a9812d452,train,"The paper says I sold the land, but the money was a loan. What could show what we really agreed?",Dense
+Q-6adcff6f6b,train,"Which sections of the domestic violence statute cover the initial application, temporary terms and the hearing on a final order?",Dense
+Q-6b312d3859,train,How do the cases on moral obligation and the formal requirements for land transactions apply to a promised donation?,Dense
+Q-6b4cbbe6b3,train,What is a guardian ad litem in a partition suit?,Dense
+Q-6b53756e42,train,Which Evidence Ordinance provision limits contradiction of a written conveyance?,Hybrid
+Q-6b87af8955,train,"How do the condominium plan, by-laws and management duties establish who must repair the leak and how an owner can enforce that duty?",Dense
+Q-6b89a35b39,train,I have our deeds and years of payment records. How would I use each to establish a share before asking the court to divide the property?,Dense
+Q-6bde3a37fe,train,I was given a provisional class of land title and someone challenged it within ten years. How do I defend it?,Dense
+Q-6bf2d6d9fb,train,What affidavit accompanies an application for maintenance?,Dense
+Q-6cec513b29,train,"If a Kandyan gift deed requires the land to be maintained, what evidence of neglect matters to revocation?",Dense
+Q-6cfebdbdc9,train,"When the parents blame each other, can a Maintenance Act inquiry examine both incomes for the child's expenses?",Dense
+Q-6ddf9f9103,train,Our grown son cannot earn enough because of his disability. Can he still get help from his parents?,Dense
+Q-6e1b508daf,train,I complained to the village mediation body years ago. Could the complaint help show the other side's occupation was disputed?,Dense
+Q-6e2c1f49fd,train,How can a landowner check the vesting date under the acquisition ordinance against the entries in the land register?,Dense
+Q-6e72a78a44,train,How do the rules on recovering maintenance and time limits apply when the arrears cover several different years?,Hybrid
+Q-6e9ec9f414,train,Does the Definition of Boundaries Ordinance authorise the Government Agent to demand original deeds for this particular inquiry?,Dense
+Q-6f39bdd8df,train,What scrutiny applies under the State Lands Ordinance if one applicant is offered unusually favourable grant terms?,Dense
+Q-6fe6605432,train,What protection does section 130(1) of the Evidence Ordinance give a witness?,BM25
+Q-70225d9002,train,How is an existing child maintenance order discharged?,Dense
+Q-706ad6ec47,train,Our apartment fees have gone up sharply. What figures can I ask to see before I challenge the increase?,Dense
+Q-7083213c16,train,What did Banda v. Sinnia say about fault when an intended marriage fails?,Dense
+Q-70f5fb5060,train,I bought land subject to a promise in a dowry deed. Does notice of that promise affect whether I must retransfer it?,Dense
+Q-70f86e4f99,train,"A will set aside property for our community organisation, but nobody is carrying out the instructions. Who can act?",Dense
+Q-70f9f532c4,train,"The court seized a debtor's property, but I already have security over it. How can I protect my place in line?",Dense
+Q-712dfafd42,train,We think the executor is keeping money out of the estate. Do we have to wait for the final accounts?,Dense
+Q-715b43d535,train,Does an executor's sale pass title if a registered transfer by the deceased already covers the same land?,Dense
+Q-7196837030,train,"Does a child's first full-time salary justify discharge of the maintenance order, or must I show financial independence?",Dense
+Q-7220569f4d,train,Do transfers between spouses still need a notarial deed when the gift is land?,Dense
+Q-7228c2236a,train,"Which parts of the deed, financial evidence and trust rules establish a loan before the court considers a challenge to the sale price?",Dense
+Q-723d0c0dc2,train,Does the Kandyan exception for dowry gifts prevent my parent from revoking this particular deed?,Dense
+Q-72c0b067ab,train,Which ordinance addresses matrimonial property interests?,BM25
+Q-737f942997,train,"Which parts of the matrimonial procedure deal with an interim application, financial disclosure and the duration of temporary support?",Dense
+Q-738a2e329f,train,Which stages of a partition case allow the survey plan to be checked against the plaint and a discrepancy corrected before decree?,Dense
+Q-73a3c9703f,train,"My neighbour says I promised to hold my land for them, though the deed says something different. Can they rely on that conversation?",Dense
+Q-742b581a03,train,What is a gratuitous disposition of land?,Hybrid
+Q-746b62e364,train,Which ordinance sets the order of intestate succession for a surviving spouse under general law?,BM25
+Q-74aa145735,train,Which Evidence Ordinance provision concerns secondary evidence of documents?,BM25
+Q-74e81e4926,train,The other side calls the money a bargain price. I say it was a loan against the land. How can either account be proved?,Dense
+Q-754877bc46,train,What is the section 408 rule on consent to a compromise?,BM25
+Q-75c6cb2ebe,train,"I've been sending money home, but my spouse says I never helped. How can I show what I paid?",Dense
+Q-75fdd805f5,train,What is a survivorship clause in a joint bank account?,Dense
+Q-763c44d9f4,train,"Which parts of the boundaries procedure cover the demand for deeds, production of records and an owner's response to the determination?",Dense
+Q-76c40f9981,train,"How do the formalities, rules on registration and possible trust remedies affect an unregistered agreement claimed against an owner?",Dense
+Q-76d178fc19,train,Could witnesses who saw the signing establish testamentary capacity even if the testator was sometimes confused?,Dense
+Q-76e868a605,train,Who gives public notice under section 15 of the Partition Law?,BM25
+Q-7712750871,train,I'm preparing to file for divorce. Which papers and witnesses should I organise first?,Dense
+Q-77b5013f21,train,"I want my sister to own my plot now, while I am alive. What do we have to sign?",Dense
+Q-77f4041a40,train,My partner has gone into hiding so the court papers can't reach them. How can my case move forward?,Dense
+Q-785d0c6ff7,train,"If both parties consent, does the way they obtain a divorce change under Kandyan or Muslim law?",Dense
+Q-78a894f884,train,What is a demonstrative legacy?,Dense
+Q-78c4f54a30,train,How did Mathes v. Punchihamy distinguish present property from future property?,Hybrid
+Q-78e6e37ca0,train,"We bought land at auction through court, but the previous owner is threatening us and refusing to leave. What can we do?",Dense
+Q-792a7be301,train,What residence restrictions can a protection order contain?,Hybrid
+Q-7945dc2e1f,train,I have the final order giving me the lot. Which court process gets me onto the land?,Dense
+Q-7a203a68b4,train,Which Act provides an interim protection order for domestic violence?,BM25
+Q-7b29a12269,train,"How do the transfer formalities, evidence of the bargain and remedies for failure to give possession fit together?",Dense
+Q-7ba8aa564b,train,I gave someone land on the understanding that they would care for it. They've let it fall into ruin. Can I take it back?,Dense
+Q-7bf03cb918,train,Could delay in objecting to an encroachment affect whether I get compensation or removal of the building?,Dense
+Q-7c9ee2b969,train,Does waiting to sue mean my agreement to buy the land has expired?,Dense
+Q-7cf227b5f8,train,Could section 93 apply if the second buyer knew of my earlier enforceable agreement to buy the same land?,BM25
+Q-7d245084a1,train,Where do the gift authorities distinguish a donor's unfiled claim from a pending action and discuss other grounds open to a widow?,Dense
+Q-7d2805ae14,train,"How do the by-laws, accounts and management resolutions fit together when an owner disputes the basis of a service charge?",Dense
+Q-7d3ecbedd2,train,What is adverse possession by one co-owner against another?,Dense
+Q-7d917b4d6f,train,Would prompt registration protect a new buyer against a prior buyer who has already acquired prescriptive title?,Dense
+Q-7dfa8af7b4,train,The defendant objects to my gift claim before trial. Where do the pleading rules say what facts I need and when the court decides the objection?,Dense
+Q-7e497bc371,train,I bought land during an ownership dispute. Can I join the case?,Dense
+Q-7f1f4fa227,train,Whose title must be proved in rei vindicatio if the occupier claims another person owns the land?,Dense
+Q-7fb2993542,train,I need to leave an unsafe home but I depend on my spouse's income. How can I get protection and money for essentials?,Dense
+Q-808901efb6,train,An official plans to give public land to someone on special terms. What checks should there be on that decision?,Dense
+Q-80d45201e7,train,Can section 92 evidence help show that an apparent sale was meant as security if the deed uses absolute terms?,BM25
+Q-81254e5793,train,How can bank records help me enforce a Sri Lankan maintenance order against a payer now working abroad?,Dense
+Q-817e469993,train,Different relatives say different inheritance rules apply to the same plot. How do we decide where to start?,Hybrid
+Q-821c4a8807,train,Would mutual fault prevent restitution of my advance after our agreement to buy land fell through?,Dense
+Q-8296f0f69f,train,My spouse filed for divorce overseas even though we both have strong ties here. Could that decision affect me here?,Dense
+Q-8311b8394a,train,We found receipts the executor left out after the judge approved the accounts. Can they still be examined?,Dense
+Q-834ed9352b,train,Someone living on the land I'm buying says they bought it first. What should I check?,Dense
+Q-83755a5efe,train,Would a plaint for separation a mensa et thoro need to set out the grounds as well as where we live?,Dense
+Q-840ce333ed,train,What standard of proof applies to due execution of a disputed will?,Dense
+Q-8414a317e1,train,How does a no-dues letter from the management corporation fit into the transfer of a condominium unit?,Dense
+Q-84340536dd,train,What can I show under section 29 if someone challenges my Second Class Title before ten years have passed?,BM25
+Q-8477bc210c,train,Someone hid a transfer that put land beyond my reach as a creditor. Does time run before I discover it?,Dense
+Q-84b886bf36,train,The other side says my papers give no reason to undo a gift. How can I show the claim should be heard?,Dense
+Q-85def68291,train,"I'm checking a notarial will for land. In what order do the testator, witnesses and notary need to act?",Dense
+Q-86079c6314,train,What does impensae utiles mean when a possessor discharges a mortgage?,Dense
+Q-863d074bf2,train,"Which subsections of section 130 cover title deeds, documents held as security and circumstances in which production can be required?",BM25
+Q-86ae02c21a,train,Could an interim injunction stop a co-owner building on common paddy land before our shares are determined?,Dense
+Q-86e2f40ece,train,"How should I work through the registry search, secondary evidence rules and proof of the chain of transfers when folios are lost?",BM25
+Q-8703c0f914,train,Can an occupier plead jus tertii merely by alleging that a stranger acquired title by prescription?,Dense
+Q-875e58ec17,train,I want to split off a small plot to sell. What if it would be smaller than the council allows?,Dense
+Q-877be0e4bf,train,What should my affidavit say about income and needs when I ask for a different maintenance amount?,Dense
+Q-87ddb1932d,train,My in-laws say a house bought in my name belongs to everyone. How can I show whose money paid for it?,Dense
+Q-8887c79c38,train,Which provision establishes registered priority against a Fiscal's sale?,Hybrid
+Q-88897eb3c4,train,Where does section 2 of the Maintenance Act set out the duty to support a minor?,BM25
+Q-889d5ac597,train,How do the Maintenance Act provisions on entitlement and filing fit together for a parent applying on behalf of minor children?,Dense
+Q-88a29f1f26,train,My deed went on the wrong register page. Does a buyer who recorded a later deed now have a better claim?,Dense
+Q-88a4b074d2,train,"Where should a student look in the maintenance rules for eligibility, evidence of study and evidence of financial need?",Dense
+Q-892dea91f1,train,Could registration of a sale to a bona fide purchaser put the land beyond my later claim to revoke the gift?,Dense
+Q-8955240a27,train,What is a discharge of a registered mortgage bond?,Dense
+Q-8968a8d95e,train,Does transferring land in satisfaction of mahar change how the deed is classified for stamp duty?,Dense
+Q-8a20946927,train,I trusted my religious adviser to act for me. Would section 111 affect who must prove good faith in the gift?,Dense
+Q-8a5c00c5bf,train,How should I connect my evidence to the grounds stated in the divorce plaint before filing?,Hybrid
+Q-8a77cbd1bf,train,Does registration in the wrong folio still give my earlier deed priority against a later purchaser?,Dense
+Q-8aeb3303b1,train,What is undue influence in an inter vivos donation?,Dense
+Q-8af918bdc1,train,I paid off my bank mortgage but the bank has not cancelled the mortgage bond. What should I do?,Dense
+Q-8b13d96aec,train,I manage the affairs of a widow who cannot act for herself. Who can deal with her late husband's estate?,Dense
+Q-8b544ef5cd,train,"What findings about payment, intention and value are needed under the trust rules and the cases on gross inadequacy of price?",Dense
+Q-8b6cf8d048,train,"What do the land-sale authorities require for an order to complete the sale, and how do they measure loss if that order is unavailable?",Dense
+Q-8b95ea9b69,train,"If heirs disagree about the trustee, does the wakf deed settle who has power to appoint a successor?",Dense
+Q-8bec1b46f4,train,"Where in the protection-order procedure should I look for changing residential terms, arranging safe accommodation and enforcing the order?",Dense
+Q-8c0b51c7be,train,I've lost my job and cannot keep paying the amount the court set. What should I do before I miss a payment?,Dense
+Q-8c155e672f,train,What does section 408 of the Civil Procedure Code govern?,BM25
+Q-8c65bf5020,train,The seller says both that I hold the land for them and that my price was too low. How can I answer those claims separately?,Dense
+Q-8caa7f2720,train,We settled the property dispute years ago. Can my former spouse reopen it simply because the deal now seems bad?,Dense
+Q-8ccb71b189,train,Can a buyer object at judicial settlement if the executor's sale to that buyer is itself being challenged?,Dense
+Q-8ccd52346b,train,Does the section 52A remedy still apply if my ouster came more than ten years after partition?,Dense
+Q-8d5b7568e0,train,How can the condominium by-laws and accounts help me contest a service charge that was never properly approved?,Dense
+Q-8d79c72496,train,Which subsection governs cross-references between continuation folios?,Dense
+Q-8d8e037532,train,The sale fell through and we both made mistakes. Can I recover the money I paid up front?,Dense
+Q-8dd744dcbb,train,What is withdrawal with liberty to refile in partition proceedings?,Dense
+Q-8e19f0b9b7,train,Does a solicitor's section 12 declaration need to identify parties discovered after registering lis pendens?,Dense
+Q-8e26288339,train,Do the witnesses to a land gift have to sign while I'm there?,Dense
+Q-8e5af30ab6,train,What is the section 7 priority rule under the Registration of Documents Ordinance?,BM25
+Q-8e62107284,train,How do the conditions in the Kandyan gift deed and the statutory procedure for revocation apply to neglect of the land?,Dense
+Q-8e6bc894fc,train,What is a usufructuary mortgage?,Dense
+Q-8eb454ead0,train,Where in the intestacy provisions can I follow the order of relatives through to the surviving spouse's entitlement?,Dense
+Q-8ebc41879a,train,Our land is governed by Thesawalamai personal law and my brothers say daughters cannot inherit. Is that always true?,Dense
+Q-8f5abb5165,train,Can a condominium unit on a state grant be registered before the parent parcel and apartment plan are identified?,Dense
+Q-8f77e092b7,train,I cannot afford the survey payment by the deadline in my land case. Can I ask for more time?,Dense
+Q-8ffa832f64,train,"Where in the general-law divorce procedure can I check grounds, venue, pleadings and the evidence needed before filing?",BM25
+Q-900d16ba4e,train,We both want to end our marriage. Does it matter which marriage system we used?,Dense
+Q-901a728cc3,train,What is priority between instruments from a common grantor?,Dense
+Q-90ee806215,train,"What rules establish the spouses' capacity to make a gift, the form of the deed and how the transfer is completed?",Dense
+Q-9110813fe0,train,What is alimony pendente lite?,Dense
+Q-914340ac1c,train,What is a joint will between spouses?,Dense
+Q-9144924717,train,Would an interim injunction prevent my spouse transferring the house before the matrimonial property issue is heard?,Dense
+Q-9173a9e266,train,"If specific performance is impracticable, what evidence of loss supports damages for the failed land sale?",Dense
+Q-91d7e9fadc,train,What is revocation of a will by destruction?,Dense
+Q-9210189112,train,How would I show that a transfer to a fiancé was a conditional marriage gift rather than an outright donation?,Dense
+Q-92219e12c9,train,What is a section 523 application for letters of administration?,BM25
+Q-92760b72b4,train,How does a section 533 probate dispute move from stating the contested facts to hearing the evidence?,Dense
+Q-92c53ef7f6,train,How does a Fiscal's conveyance help a court-auction buyer obtain possession when the former owner refuses to leave?,Dense
+Q-92c8f5b9a4,train,"How do the sale agreement, rules on continuing obligations and prescription determine whether specific performance is still available?",Dense
+Q-930e98dd66,train,A relative due to inherit is accused of killing the person who died. How does the estate deal with that accusation?,Dense
+Q-9349109770,train,The agreement gives a poor description of the parcel. What should I match against the plan before asking the court for a conveyance?,Dense
+Q-9395c2f294,train,What is a deed of separation?,BM25
+Q-943bb007ce,train,What does section 14(d) of the Registration of Title Act address?,BM25
+Q-94692bfe99,train,I disagree with the application to accept a will. How do I get a disputed fact heard by a judge?,Dense
+Q-94e68fb889,train,"How do the registration provisions on folio placement, priority and correction operate when a rival deed has intervened?",Dense
+Q-952e94aa8d,train,What is an interim injunction under section 54 of the Judicature Act?,BM25
+Q-954d591cbe,train,Which Maintenance Act provisions deal with repeated monthly defaults?,Hierarchical
+Q-95c998dc1e,train,The family occupies one plot but the old court order seems to describe another. What should we compare?,Dense
+Q-9613c50816,train,What does section 12(1) of the Land Acquisition Ordinance address?,BM25
+Q-9673fcb44f,train,What enforcement can a beneficiary seek under the Trusts Ordinance when the agreed date to transfer the land has passed?,Dense
+Q-96c5f9b683,train,How does an attachment of salary help enforce several missed maintenance instalments?,Dense
+Q-96e265f8ed,train,I gave my fiancée land and then I broke off the engagement. Does it matter that it was my decision?,Dense
+Q-96e3732a76,train,What is acquiescence in a boundary encroachment?,Dense
+Q-977c939880,train,I found out about the divorce after judgment. How do I trace service in the court file and challenge the decree?,Dense
+Q-97ccfa719c,train,"How do the Civil Procedure Code rules on filing accounts, judicial settlement and omitted receipts fit together after approval?",Dense
+Q-97dcc0958e,train,Is it too late to sue on an old loan secured on a house?,Dense
+Q-980fe7b6bd,train,Would dependence on my spouse when I signed affect a section 111 challenge to our maintenance agreement?,BM25
+Q-989b8dbc50,train,Which execution provisions in the wills and frauds legislation should be checked alongside the notary's duties before challenging a will?,Dense
+Q-989e77e5b3,train,Which Act addresses a fidei commissary's right of repurchase?,Hybrid
+Q-9966dacf07,train,What is the collusion exception in section 7(2) of the Registration of Documents Ordinance?,BM25
+Q-998e7a4c20,train,What does section 93 of the Trusts Ordinance address in a subsequent sale?,BM25
+Q-99b3cbd43e,train,Would section 15(2) affect a pending action if the house vested in the Commissioner after the executrix sued?,Dense
+Q-99bf2a910c,train,Which authority approves an urban subdivision plan?,Dense
+Q-9a2a859a51,train,I want to leave land by will. Who needs to be present when I sign it?,Dense
+Q-9a59416a13,train,What formality does section 2 of the Prevention of Frauds Ordinance require for a land agreement?,BM25
+Q-9b0148da3d,train,Which Evidence Ordinance section concerns birth during marriage?,BM25
+Q-9b42af5bb6,train,Which Civil Procedure Code provision calls for an executor's account?,Hybrid
+Q-9b937dc990,train,Someone promised me land to honour a moral obligation. Can I enforce the promise even though no money changed hands?,Dense
+Q-9bc3c2be78,train,Which parts of the account mandate and estate procedure determine who can withdraw the balance and what proof the bank needs?,Dense
+Q-9c1c5d9fb5,train,Which parts of the separation and dissolution rules distinguish time since the decree from time living apart without a decree?,Dense
+Q-9c38ba26b8,train,Mother left a will but nobody was named to carry it out. Who deals with her bills and gifts?,Dense
+Q-9cbd605286,train,Does section 112 allow evidence of non-access to be raised in a dispute about a child born during marriage?,Dense
+Q-9d189208be,train,"Which clauses in a separation deed should cover payments and property, and which formalities matter if land is transferred?",BM25
+Q-9e2b3fab2f,train,"How do the partition possession remedy, its time limit and an ordinary title action fit together after a late dispossession?",Dense
+Q-9ecbce44ff,train,Who is a relevant person under the Prevention of Domestic Violence Act?,BM25
+Q-9f1acb742a,train,"Which acquisition notices, vesting provision and registry entries should I follow to trace the change of title?",Dense
+Q-9f879123ea,train,Does filing a section 14 maintenance appeal suspend the order I'm challenging?,BM25
+Q-9fbac2e739,train,The family found a signed will but doubts about the witnesses remain. How can we check whether it counts?,Dense
+Q-a02cb8db56,train,How could receipts and deeds establish that an asset now held by my spouse came from my dowry?,Hybrid
+Q-a11cb6f5c7,train,Our plot is already split into pieces too small to market. How can the owners obtain clear records of their interests?,Dense
+Q-a1f35c7570,train,How should I read the revocation clause alongside the statutory exception and the Kandyan cases interpreting it?,Dense
+Q-a20918c52d,train,Where in the compromise provisions and related cases can I find how consent is recorded and the grounds for setting it aside?,Dense
+Q-a2cae52773,train,"If forgery is alleged, what does the civil standard require from the people who witnessed execution of the will?",Dense
+Q-a2cf3287d8,train,"What does the Registration of Documents Ordinance require me to trace from the seller's title search through registration, including the exception for collusion?",Dense
+Q-a31d8030d9,train,The trust has ended but the person holding my land will not sign it over. What can I do?,Dense
+Q-a34eadce14,train,What is an amicable partition deed?,Dense
+Q-a368312a8e,train,Does section 13 protect a second minor who inherits before the first minor reaches adulthood?,Dense
+Q-a4ab1b40fe,train,I learned about an estate case before it was finished. Can I join it and explain why I am an heir?,Dense
+Q-a4acc132a1,train,What power is given by section 2 of the Definition of Boundaries Ordinance?,BM25
+Q-a5216fc90d,train,Can section 116 stop a neighbour denying my title if they originally entered the property with my permission?,BM25
+Q-a53a4ec0fe,train,Could I collect my monthly support at a post office?,Dense
+Q-a54a104ae6,train,Would section 130 protect a witness asked to produce title deeds to their own mortgaged property?,Dense
+Q-a55d45059e,train,"How do the sale deed, repurchase terms and evidence of permission determine when the former owner must give up occupation?",Dense
+Q-a56ff4f637,train,I'm over eighteen and still at university. Could I qualify for help with living costs?,Dense
+Q-a58de434a7,train,Can I ask for restoration of a maintenance application if I can document why I missed the hearing?,Dense
+Q-a604bc3c48,train,Which Civil Procedure Code provision addresses participation in a judicial settlement of an estate?,Dense
+Q-a6108d8509,train,Which documents trace an apartment sale from the registered plan and payment clearances to execution and registration of the unit deed?,Dense
+Q-a663080da9,train,"Which parts of the settlement, employment records and enforcement rules determine whether a pension or gratuity is covered and collectible?",Dense
+Q-a667311151,train,Someone drove me off my allotted plot more than ten years after it was divided. Can I still recover it?,Dense
+Q-a6d8ad1a09,train,Does paying nothing for continued occupation make the former owner a licensee during the repurchase period?,Dense
+Q-a71ed9441a,train,"How do the protection-order and maintenance procedures fit together, from urgent safety measures to proof of financial need?",Dense
+Q-a79816c3c5,train,"Which parts of the 2016 prescription legislation set out who qualifies, which land is covered and how the claim must be brought?",Dense
+Q-a81b677eb9,train,"How do the mortgage terms and the prescription provisions distinguish payment in advance, interest falling due and the date of suit?",Dense
+Q-a8552fbdad,train,What is the burden of proof in a vindicatory action for a house?,Dense
+Q-a85c9f1974,train,"Which parts of the acquisition and compensation procedure cover good-faith improvements, valuation evidence and objections to the award?",BM25
+Q-a890920f26,train,My parents gave me land as a dowry. Can they demand it back like an ordinary present?,Dense
+Q-a8dc2a5723,train,Can regret years later undo a compromise recorded under section 408 if nobody alleges fraud?,Dense
+Q-a93b3a5a37,train,What is substituted service in a maintenance proceeding?,Dense
+Q-a98a841ebb,train,Does the language of our Kandyan deed point to a donatio propter nuptias or an ordinary family gift?,Dense
+Q-a9bf602d26,train,How does the date the mortgage principal became due affect prescription on the bond?,Dense
+Q-aaacfd971f,train,An official wants my deeds for a boundary inquiry. Can I ask to see their authority?,Dense
+Q-aab4fab23a,train,Is it misjoinder to claim title and the unpaid price when both claims arise out of the same conveyance?,Dense
+Q-aae8b25ad0,train,What memorandum is required by section 4(2) of the Partition Law?,BM25
+Q-abc3ba1343,train,"Which recognition rules deal with the foreign court's authority, my opportunity to be heard and the decree's effect locally?",Dense
+Q-aca74a489a,train,Which body levies condominium service charges under the Apartment Ownership Law?,Dense
+Q-acb88eb5a8,train,I signed a marriage agreement that leaves me almost nothing to live on. Can I challenge how it was obtained?,Dense
+Q-acb908c41c,train,Can I seek more time under the Partition Law before the preliminary survey deposit falls due?,Dense
+Q-acf77f3741,train,"How do registration of a pending action, transfer during litigation and section 404 participation affect the new buyer?",BM25
+Q-ad4604d10a,train,"How do the provisions for demanding an account, examining it and requiring further disclosure work before final settlement?",Dense
+Q-ad5522a19f,train,How do the estate representation rules and the elements of prescription apply to a claim against land left intestate?,Dense
+Q-ae1566c76c,train,"How do the settlement instrument, rules on court approval and later abolition legislation bear on a historical sale for taxes?",BM25
+Q-ae6de62092,train,"I still want the plot, but the seller may be unable to transfer it. How would I ask for money instead?",Dense
+Q-ae82cbdf07,train,Which parts of the domestic violence statute explain who qualifies in an unmarried relationship and how interim protection is obtained?,Dense
+Q-aea0458f42,train,What condition of a Kandyan gift was considered in Tikira v. Tikira?,Hybrid
+Q-afd29316e2,train,"Which parts of a maintenance filing contain the signed request, statement of material facts and supporting records?",Dense
+Q-b01049c0db,train,How do the injunction procedure and the partition inquiry fit together when construction on undivided paddy land has begun?,Hybrid
+Q-b072d6cb15,train,Can co-owners seek removal of the manager appointed under the Registration of Title Act if the accounts are missing?,Dense
+Q-b08aafb72b,train,We never signed a separation agreement. How can I show what I put into the property during a long marriage?,Dense
+Q-b0950d2a3d,train,Which disability provision in the Prescription Ordinance concerns minority?,Hybrid
+Q-b0cd08bdcc,train,"The estate's accounts put my purchase in question. Where do I find the provisions on notice, objecting and reviewing the decision?",Dense
+Q-b0e8fc3b00,train,Where in section 112 can I identify the presumption about birth during marriage and the circumstances that can displace it?,BM25
+Q-b10f27740e,train,"How do the ownership and evidence rules deal with documentary title, the occupier's possession and any claim based on time?",Dense
+Q-b16286d931,train,"Where in the maintenance rules can I find who may apply for a child, how each parent's means are examined and how payment is ordered?",Dense
+Q-b189d08e26,train,Where in the Partition Law and its cases can I distinguish a correctable procedural defect from one that undermines the decree?,Dense
+Q-b18d9741c7,train,What application can estate creditors make under section 720(a)?,BM25
+Q-b1a64a8100,train,How should the disputed strip be described under section 41 if the building has crossed the boundary for years?,Dense
+Q-b1b4e25a7a,train,How do the registration and prescription authorities distinguish proving a conveyance from using it to explain the start of possession?,Dense
+Q-b216624037,train,What does purchaser pendente lite mean?,Dense
+Q-b248eb9264,train,What is laesio enormis in a land sale?,BM25
+Q-b2e0e8e48d,train,Which parts of the compromise procedure and evidence rules address capacity when the settlement was signed and how to challenge it?,Dense
+Q-b3086e86df,train,What did Fernando v. Caroline say about signing a deed in the executant's presence?,Dense
+Q-b3ebee3140,train,Can the court deal with a section 147 objection before hearing evidence on whether the gift deed is valid?,BM25
+Q-b4f4fbd9c2,train,How do the finality provision and damages provision of the Partition Law work together for someone left out of the case?,Dense
+Q-b580fd9e49,train,Which intestacy provisions deal with half-brothers and half-sisters?,Dense
+Q-b641009f97,train,"Which stages of the judicial separation procedure cover choosing the court, drafting the plaint and obtaining a decree?",Hybrid
+Q-b6c9a875c3,train,What is testamentary capacity at execution?,Dense
+Q-b6cd47b2ce,train,How does the wording of the will distinguish a demonstrative legacy from a gift of the account itself?,Dense
+Q-b6f5bff32c,train,Could a partition decree cover land shown on the survey but outside the corpus pleaded by the plaintiff?,Dense
+Q-b77422abf5,train,Which ordinance governs prescription of maintenance arrears?,BM25
+Q-b77de7806e,train,I sold my old house for a promised replacement. Can I make the seller let me move in?,Dense
+Q-b7ba2cffc6,train,Could interim alimony cover my living costs before the court decides the divorce?,Dense
+Q-b7dda09cae,train,How do the intestacy provisions move from searching successive degrees of kinship to disposing of an estate without an heir?,Dense
+Q-b7f31fffc6,train,Which mortgage actions are covered by section 5 of the Prescription Ordinance?,BM25
+Q-b84121ec41,train,How can I clear the mortgage entry from my land folio if the bank acknowledges repayment but has not signed a discharge?,Dense
+Q-b8a30ec048,train,Which ordinance governs a prior buyer's claim by prescription?,BM25
+Q-b8eb071351,train,Who may apply under section 2 of the Prevention of Domestic Violence Act?,BM25
+Q-b96024c792,train,What is the repurchase clause considered in Lebbe v. Kiribanda?,Hybrid
+Q-b99a63712b,train,How do sections 3 and 13 of the Prescription Ordinance interact when land passes successively between minors?,Dense
+Q-b9a2ce419c,train,Which Civil Procedure Code provision governs a recorded compromise?,Dense
+Q-ba1eac78fa,train,How would a concealed usufructuary mortgage affect my demand for vacant possession after paying the agreed price?,Dense
+Q-ba9a484adf,train,"Which parts of the Civil Procedure Code cover urgent restraint, the evidence supporting it and the later hearing on the property?",Dense
+Q-bab31c6851,train,Does a bequest for church work meet the charitable-trust provisions if the will also restricts later transfers?,Dense
+Q-bb302a7de6,train,What is first registration under the Registration of Title Act?,BM25
+Q-bc2d2cb7cb,train,Does money handed to a child count as proper payment of their inheritance?,Dense
+Q-bd07f8dac0,train,Could secondary evidence under section 65 fill the gap left by a missing registry folio?,Dense
+Q-bd57d3f636,train,Nobody formally handled my grandfather's estate. Can someone still gain ownership by occupying one of his fields?,Dense
+Q-bde2e21600,train,How do the initial nomination requirement and the substitution rules in section 81 operate when no memorandum was filed?,BM25
+Q-bdfe5800ba,train,Which registration statute covers title to individual condominium parcels?,Dense
+Q-be2010b806,train,What is the Prescription (Special Provisions) Act No. 5 of 2016?,BM25
+Q-bea5b748a4,train,Would tender after the deadline in a repurchase clause support specific performance against the buyer?,Dense
+Q-bee3cece42,train,Could section 93 give effect to an unregistered agreement against a later buyer who knew about it?,BM25
+Q-bef6dd22da,train,Can a return of service be challenged if it says I received the divorce summons at a house I had already left?,Dense
+Q-bf2672f6f1,train,My husband hurts me and threatens me at home. What can I take to court to ask for immediate protection?,Dense
+Q-c0569c5b15,train,"At which stages of seizure, claim inquiry and sale does the court recognise a secured creditor who never held the property?",Dense
+Q-c078f48498,train,What is a purchase-money resulting trust?,Dense
+Q-c094a3a314,train,"How do the statutory vesting date, evidence of the transfer and the procedural rules affect an executrix's pending case?",Dense
+Q-c1021be837,train,"How do the registration rules link the two original folios, the consolidated folio and the priority of later entries?",Dense
+Q-c12d0bdfd6,train,How would section 14 affect an owner's claim if the disability arose only after prescription began?,Dense
+Q-c1abf1b7c0,train,Can a buyer rely on section 7 after a double sale if the first purchaser alleges collusion?,Hybrid
+Q-c203ebe1b2,train,Does the Prevention of Domestic Violence Act cover abuse by an adult son who lives with his mother?,Dense
+Q-c2d5e95978,train,We're moving apart and want to write down who pays the bills and who keeps the house. What makes it enforceable?,Dense
+Q-c322f98cf2,train,"How do the procedural rules on changes of interest, amendment and relief apply after the plaintiff acquires the remaining share?",Dense
+Q-c351f98933,train,I let my neighbour use the land as a favour. Can they now say I never owned it?,Dense
+Q-c3bbea5778,train,Can a missing continuation-folio reference cost me priority if the Registrar made the omission?,Dense
+Q-c3d3b09847,train,"I'm trying to recover my plot, but the occupier says it belongs to someone else entirely. What must I prove about my own title?",Dense
+Q-c3d486a969,train,The divorce settlement mentions retirement money. How do I find out what my former spouse actually received?,Dense
+Q-c44baef591,train,"What do the gift and registration authorities say about the timing of revocation, the buyer's notice and joining the buyer to proceedings?",Dense
+Q-c46db24a27,train,"If a notarial will leaves a plot to my sister, what does the notary have to witness at execution?",Dense
+Q-c471a9c68f,train,What estate-ownership issue was decided in Gunaratnam v. Sellammah?,Hybrid
+Q-c49b2e360b,train,Does the effect of a judgment in rem depend on how notice was given in a partition action?,Dense
+Q-c53d1197ef,train,What is identification of the corpus in a partition decree?,Dense
+Q-c5c0d04bc0,train,How do substitution under section 81 and the court's power to revisit an order interact when an heir was denied a hearing?,Dense
+Q-c5f4c4b541,train,My spouse and I live in different places. Where do I start our divorce case?,Dense
+Q-c62e961b9f,train,Would invoices for improvements support compensation under the Land Acquisition Act if I believed the property was mine?,Hybrid
+Q-c63971bb21,train,My husband farmed land under a state permit and has died. Can I stay there?,Dense
+Q-c73913fc82,train,"How do the deed formalities, limits on oral evidence and trust exceptions apply to a claimed unwritten promise about land?",Dense
+Q-c7800babff,train,Can a grown child who cannot support herself ask her parents for help?,Dense
+Q-c7c4a30a31,train,"Which passages in the donation cases deal with dependence, independent advice and the burden of showing that a family gift was voluntary?",Dense
+Q-c8d2eebf11,train,"I've repaid the bank. What takes the loan from a final payment receipt to a clean registry entry, and what if the bank won't sign?",Dense
+Q-c8fd8746cf,train,I reserved a chance to buy back my land. What happens if I miss the date in our deed?,Dense
+Q-c93a70bd92,train,Does section 35 require me to account for a lifetime gift before sharing my parent's intestate estate?,BM25
+Q-c9c064df77,train,What is a non-possessory lien in execution proceedings?,Dense
+Q-cafcc4ed96,train,Who may apply for a child's maintenance under the Maintenance Act?,BM25
+Q-cbbd2426b0,train,"Which parts of section 48 deal with a minor left without representation, the application for relief and the available orders?",BM25
+Q-cc0ee86baa,train,Who qualifies as disabled adult offspring under section 2(4) of the Maintenance Act?,BM25
+Q-cc528cafb0,train,I paid the full price for a house and then found someone entitled to stay there for a loan. What can I claim from the seller?,Dense
+Q-cc665f57b4,train,Which parts of the domestic violence statute define covered family members and explain how a parent can obtain protective terms?,Dense
+Q-cc76102365,train,Would an express denial of my share change when prescription begins to run between the co-owners?,Dense
+Q-cc8853c1be,train,Who appoints a manager of co-owned land under the Registration of Title Act?,Dense
+Q-cd50fc0304,train,How do I connect the trust provision on who supplied the money with the evidence of intention and the relief a spouse can seek?,Dense
+Q-cd6eb306d9,train,"Which parts of the title-registration regime deal with appointment of a manager, oversight of the property and a request to replace them?",Dense
+Q-cdcda64af5,train,"How should the mahar clause, transfer formalities and stamp classification be read together when examining the deed?",Dense
+Q-ce47a39c59,train,Could evidence that I helped acquire the farmland support a trust claim alongside maintenance for living costs?,Dense
+Q-ce5c9bb73b,train,The shared roof leaks into my flat. Who can make management fix it?,Dense
+Q-ce6e9dcd0e,train,"What parts of the mortgage bond and the prescription rules should I compare to identify the due date, later payments and filing deadline?",Dense
+Q-ce844ff6af,train,Could I obtain specific performance if I can prove the deposit and produce the notarial sale agreement?,Dense
+Q-cee2d2aebb,train,What medical and financial evidence would support a section 2(4) claim for an adult child?,BM25
+Q-cf6b6c1640,train,"My Second Class Title is being challenged. Where in the Act can I trace its initial status, the objection and the decision about the entry?",Dense
+Q-d00a181b2f,train,Would section 10(1) affect a bequest where the will remained unregistered and an heir recorded a sale?,BM25
+Q-d04967132d,train,"How do the registration provisions on a common source of title, prior registration and fraud apply to rival buyers?",Dense
+Q-d0f65841f4,train,What is a gratuity in a matrimonial property claim?,Hybrid
+Q-d1121c6055,train,Could a survey plan be registered if the proposed subdivision breaches the local minimum lot size?,Dense
+Q-d175bc84a3,train,We've lived apart since the separation order. When can I ask for the marriage to end?,Dense
+Q-d19eddeb61,train,"How do land-contract formalities, notice to the second buyer and the trust remedy work together in a claim to complete the first sale?",Dense
+Q-d1b69a0b10,train,We signed a sale and a separate promise to sell back. How can I show it really was a sale when the buyer calls it a loan?,Dense
+Q-d20e21b931,train,Could section 404 let a purchaser pendente lite be heard before the existing title dispute is decided?,Dense
+Q-d2227cb87b,train,Would independent advice make a difference to an undue-influence claim over a gift to a close relative?,Dense
+Q-d2421ec790,train,I bought land from the person dealing with an estate. What if the owner already sold or pledged it before dying?,Dense
+Q-d2e167c222,train,Could section 49 give me damages for a share extinguished in a partition suit I never heard about?,Dense
+Q-d2f4a753b6,train,Can I claim money for a share lost in a land division I never heard about?,Dense
+Q-d2fe4884dc,train,"If personal law points one way but the land is held under a state permit, which succession rule governs it?",Dense
+Q-d326161223,train,Could medical evidence from the time of signing support a challenge to a section 408 property settlement?,Dense
+Q-d3356372b7,train,"After recording that our land is in a court case, what must the lawyer still check before the case moves on?",Dense
+Q-d3f416f1d0,train,Does section 48 finality protect a partition decree if a mandatory procedural step was omitted?,Dense
+Q-d46a50ec0e,train,I waited before objecting to the corner of a building on my land. Could I still receive compensation?,Dense
+Q-d4b7eb2d80,train,I bought land from an estate. Now the family questions the sale at an accounts hearing. Can I speak there?,Dense
+Q-d4efc7cf4c,train,"How do execution of the agreement, proof of payment and the available remedies affect a buyer trying to enforce the sale?",Dense
+Q-d4ff31b208,train,Where in the Thesawalamai succession rules do I check the category of property before working out the shares of daughters and sons?,Dense
+Q-d598600dcc,train,How did Fernando v. Dochchi treat prescription against estate property?,Hybrid
+Q-d5bd5a8c1d,train,Which payment and estate-accounting rules determine whether a minor could give a valid receipt and how to recover an unpaid legacy?,Dense
+Q-d63e62b229,train,What records establish arrears under a Sri Lankan maintenance order?,BM25
+Q-d6b6e48233,train,Can payment records establish a beneficial interest in matrimonial land if there was never a separation deed?,Dense
+Q-d6be2073a1,train,Which attestation defect would put a family will at risk under the Prevention of Frauds Ordinance?,Dense
+Q-d6c235a30b,train,Can a former cohabiting partner come within the Protection Order provisions even though there was no marriage?,Dense
+Q-d724d2d188,train,Does a relationship with a married testator make a beneficiary unworthy to inherit under Roman-Dutch law?,Dense
+Q-d77088e8f8,train,Which Evidence Ordinance provision concerns a matrimonial finding of adultery?,Hybrid
+Q-d78c78ba5b,train,Can a widow bring a claim for gross ingratitude if the donor died before starting it?,Dense
+Q-d7a534b1ad,train,Does section 2(1) allow partition to proceed if I can prove my title but cannot prove any other co-owner's title?,Dense
+Q-d7ee92620b,train,Two plots were combined on one register page. Where should I record the next deed so it can still be traced?,Dense
+Q-d81d335e43,train,What is intervention under section 551 of the Civil Procedure Code?,BM25
+Q-d8e2f726f4,train,The judge accepted the family shares without checking our deeds. How can I raise that before the division becomes final?,Dense
+Q-d924691751,train,How can title deeds support an objection to including my land in the probate inventory?,Dense
+Q-d9293c4f73,train,What does mutual consent divorce mean under Kandyan law?,Hybrid
+Q-d97b36bc4e,train,"Where in the service rules should I look for proof of attempted delivery, another means of notice and the next hearing?",Dense
+Q-daaddf2f2c,train,What land description does section 41 of the Civil Procedure Code require?,BM25
+Q-daf14b5322,train,What does recognition of a foreign divorce decree mean?,Dense
+Q-db96ff60d6,train,Who must be joined as mortgagee in a partition action?,Dense
+Q-dba770a555,train,Could my unregistered deed show the start of possession even if it gives me no registration priority?,Dense
+Q-dc064a4ea3,train,One child inherited land from another child. Does the time a stranger has occupied it run the same way against each of them?,Dense
+Q-dc60e52a98,train,Which Trusts Ordinance provision concerns a resulting trust in a land transfer?,Dense
+Q-dc67ed4a84,train,Will transfer slips answer an allegation of neglect under the Maintenance Act if the payments went directly to my spouse?,Hybrid
+Q-dc9e47f5b4,train,What is advance payment of interest for mortgage prescription?,Dense
+Q-dcc01f0e1b,train,"How do the ownership and prescription authorities distinguish the claimant's title, a stranger's alleged possession and the occupier's defence?",Dense
+Q-dda9436342,train,Which ordinance addresses a spouse's claim to dowry property?,Dense
+Q-ddfa6e12fa,train,How do the Kandyan gift provisions and decisions distinguish dowry from other gifts and explain when revocation is possible?,Dense
+Q-de1ddf3fa1,train,Where in the maintenance procedure should we look for varying a combined award and collecting each person's share?,Dense
+Q-de36dd61f4,train,"How do the clauses about each spouse's share, reciprocal benefits and the survivor's choices interact in a joint will?",Dense
+Q-de6f828c96,train,My husband signed land over to me as part of what he promised at our wedding. Is it treated as a gift?,Dense
+Q-deb1e17d92,train,"If I am staying at a shelter, does section 2 allow me to apply in that district for a protection order?",Dense
+Q-ded76961ce,train,Can section 41B of the Evidence Ordinance help prove adultery in a later civil dispute?,Dense
+Q-def16685d8,train,Does an executor get a valid discharge by paying a minor legatee directly while she is still under age?,Dense
+Q-df26885be5,train,Can a police officer ask for protection on my behalf?,Dense
+Q-df59e3f516,train,How do sections 720 to 722 of the Civil Procedure Code take creditors from an application to a decision about payment?,BM25
+Q-e005523856,train,What is a resulting trust under section 83?,BM25
+Q-e0446c750f,train,Can I get my land title settled once instead of paying for repeated checks?,Dense
+Q-e0a9442f4f,train,What are mutual wills?,Dense
+Q-e0baf6cb04,train,Which statute governs referrals to a Mediation Board?,Dense
+Q-e0f30835e3,train,"What does the State Lands Ordinance require before a preferential grant, and where do the review provisions address a challenge?",Dense
+Q-e1277a2dd9,train,Can specific performance be ordered if a survey identifies the parcel despite an imprecise description in the agreement?,Dense
+Q-e2429d109b,train,Does university enrolment by itself establish dependence for a maintenance claim after eighteen?,Dense
+Q-e244377b25,train,Would municipal rate receipts satisfy section 3 without evidence that the claimant actually occupied the premises?,Dense
+Q-e2940ab521,train,"How do the formal deed, limits on oral evidence and resulting-trust provisions apply where the promise to retransfer is missing?",Dense
+Q-e30ab59efc,train,"Which parts of the maintenance procedure allow the respondent to contest neglect, submit records and challenge the amount claimed?",Dense
+Q-e3cf60f1f3,train,My aunt left me her land but the other heirs recorded a sale before I knew about the will. Can I protect my gift?,Dense
+Q-e452ab4569,train,What is service of summons in a divorce action?,BM25
+Q-e4856237cf,train,"Which clauses in a will distinguish a specific asset, a general sum and a named source of payment, and what happens if that source fails?",Dense
+Q-e50f1aa895,train,Could an heir use the 2016 special prescription legislation if displacement prevented the family bringing its claim?,Dense
+Q-e572dae5c5,train,Which parts of the domestic violence statute cover an officer applying for someone else and the court considering interim protection?,BM25
+Q-e582b9f112,train,How does the Partition Law take a claim based on occupation from public notice through appearance and the binding decree?,Dense
+Q-e5a84aabbb,train,"How do the time clause in the sale deed, tender of payment and the time for bringing proceedings affect a repurchase claim?",Dense
+Q-e5de7784f1,train,"Which terms and evidence would a court examine to assign fault, decide forfeiture and work out how much of the advance is repayable?",Dense
+Q-e6ce777d8e,train,Can the Trusts Ordinance support my neighbour's oral-promise claim despite the absolute title in my deed?,Dense
+Q-e6e9b83fd1,train,Where in the Evidence Ordinance are the relevance of the earlier matrimonial finding and the limits on its use addressed?,Dense
+Q-e795b5cab4,train,Someone has produced an agreement nobody registered and says it gives them an interest in my land. What should I check first?,Dense
+Q-e7add19bbf,train,"When two plots enter one folio, what cross-reference is needed to preserve registration priority for my deed?",Dense
+Q-e833d1ec09,train,"Which Partition Law provisions connect the investigation of title, entry of the interlocutory decree and an appeal?",Hybrid
+Q-e85c6faabf,train,What does specific performance require about identification of the land?,Hierarchical
+Q-e8f11feca7,train,I already have a court order but I'm still frightened to go home. Can the arrangements be changed?,Dense
+Q-e93d96ae92,train,My deed was signed around the wedding but it doesn't say much about why. Does the date make it a wedding gift?,Dense
+Q-e998507140,train,"If our separation deed allocates land as well as monthly payments, what has to be signed before a notary?",Dense
+Q-e9b9a31677,train,What does section 10(1) of the Registration of Documents Ordinance say about wills?,BM25
+Q-e9e01b18c4,train,"The trust term has ended. Which clause triggers the handover, and how do I get the transfer ordered and recorded?",Dense
+Q-ea2f8dc912,train,"Where in the variation procedure do I show the previous order, my loss of earnings and what I can now afford?",Dense
+Q-ea6c2e1514,train,Can I stop my spouse selling our home while the divorce is pending?,Dense
+Q-ea7c041225,train,What is laesio enormis in distinction to a secured loan?,Dense
+Q-eabdc1bbcf,train,I agreed to divide the house while I was seriously unwell. Can my condition at the time matter now?,Dense
+Q-eb582e7590,train,"Under section 7, does the first registered buyer need to show both deeds came from the same grantor?",Dense
+Q-ebf2ddd20a,train,"Where do the donation authorities address the reason for the gift, whether it was completed and the grounds for restitution?",Hybrid
+Q-ec324a9f10,train,Which section 74 exemption applies to the documents I need to file or register in a partition action?,BM25
+Q-ec43ca9bb6,train,Which Act provides for maintenance of a dependent adult with a disability?,Dense
+Q-ec8d765cec,train,Does a promise to retransfer prove a mortgage if the other evidence points to an outright sale?,Dense
+Q-ecdf8f7737,train,The State says it is taking my land. Which records will establish what I owned and when it passed out of my hands?,Dense
+Q-ed04aa2ff2,train,What is a fiduciary heir under a fidei commissum?,Dense
+Q-ed9ce36808,train,What is an interim injunction against alienation of matrimonial property?,BM25
+Q-edb2e5a50c,train,How do the registration statute and its cases distinguish notice of an earlier transaction from actual collusion in obtaining the later deed?,Dense
+Q-ede2bbc8e1,train,What does the Maintenance Act say about adult offspring?,Hybrid
+Q-ee2da66676,train,"Which parts of the maintenance rules cover eligibility for a disabled adult, evidence of need and the application itself?",Dense
+Q-ee668c84bb,train,Does the Apartment Ownership Law make the management corporation responsible if the leak comes from a common element?,Dense
+Q-ee6eb35609,train,Can evidence of a promised payment change the classification of an instrument headed deed of gift?,Dense
+Q-ee9ae26ba8,train,What are mesne profits after a partition award?,Dense
+Q-ef30e72a38,train,Which ordinance sets out the duties of a trustee of immovable property?,Dense
+Q-ef53397218,train,What protection did Horatala v. Sanchi discuss for a bona fide purchaser?,Hybrid
+Q-ef8243137e,train,Which Act provides a protection order for domestic violence?,BM25
+Q-f015cf3e1a,train,Can records of threats support an interim protection order as well as evidence of physical harm?,Dense
+Q-f01f24b604,train,My gift deed says “everything.” Where do the donation cases deal separately with what I owned then and what I bought later?,Dense
+Q-f04063eb09,train,I'm a witness in someone else's case. Do I have to hand over the deeds to my own house?,Dense
+Q-f0464791db,train,"Which parts of the maintenance application cover medical evidence, expenses and proof of the parents' means?",Dense
+Q-f068a6f5f5,train,"Which documents trace the original dowry to the asset I now claim, and where do the property rules deal with recovering it?",Dense
+Q-f0c3d722a3,train,Can heirs rely on the section 81 substitution rules when an appellate partition order was made after their parent died?,BM25
+Q-f0eceeac21,train,The registrar failed to link two pages in the land records and a buyer missed my deed. Who bears the consequences?,Dense
+Q-f105cd7110,train,What is a section 83 resulting trust in a dispute about farmland?,Hybrid
+Q-f1196e617c,train,I've missed more than two months of payments from my former partner. Can the court collect the money from wages?,Dense
+Q-f145ee3696,train,I discovered a fraudulent transfer only recently. Which parts of the Paulian action cases explain when time starts and how to prove discovery?,Dense
+Q-f14d60ef95,train,A road might be widened across a plot I'm buying. How can I find out how much land could be affected?,Dense
+Q-f173fb113a,train,What form does section 2 of the Prevention of Frauds Ordinance require for a land agreement?,BM25
+Q-f28087c449,train,My husband farms our land and keeps the whole harvest. Can I claim some of the crop as well as money to live on?,Dense
+Q-f2de607b44,train,"Under the Matrimonial Rights and Inheritance Ordinance, what happens if the intestate leaves a spouse and no qualifying kin?",Dense
+Q-f339d822ef,train,What is a codicil?,Dense
+Q-f3f59aa06e,train,When does prescription begin for a Paulian action if the transfer was concealed from creditors?,Dense
+Q-f3fb8b85a0,train,Which ordinance governs registration priority between deeds?,BM25
+Q-f419c76c8c,train,Could unpaid compensation for improvements answer a demand for mesne profits after allotment?,Dense
+Q-f4293064a1,train,Which court has matrimonial jurisdiction under section 597 of the Civil Procedure Code?,BM25
+Q-f480f174b4,train,"How do sections 8 and 9 of the Partition Law deal with fixing the deposit, extending time and failure to pay?",Dense
+Q-f5769fb00c,train,Which ordinance governs testamentary freedom in Sri Lanka?,Hybrid
+Q-f591b263ab,train,"In a partition suit, would exclusive use of one strip prove ouster without evidence that my co-owners knew I denied their title?",Dense
+Q-f691746036,train,"How should the mediation record, dates of possession and prescription provisions be read together in an action for land?",Dense
+Q-f6a6d5e1f0,train,What finality does section 48(1) give a partition decree?,BM25
+Q-f6c3b55787,train,We were allowed to drop the old case about dividing the land. What do we need to start again?,Dense
+Q-f7586dddac,train,My family could not pursue its land claim while we were displaced. Could that lost time be taken into account?,Dense
+Q-f86a575c79,train,"My partner died without a will. If no other relatives qualify, what happens to the estate?",Dense
+Q-f882b48b56,train,How does the title-registration process move from investigation of an old deed chain to a register that later buyers can use?,Dense
+Q-f8bac408e1,train,"My child has started full-time work. Can I stop paying, or do I need to go back to court?",Dense
+Q-f8e519a412,train,My aunt's gift names an account with too little money. Do I lose the balance?,Dense
+Q-f8fa9edea3,train,What is Second Class Title under the Registration of Title Act?,Dense
+Q-f934bd6ef5,train,My parents live separately and each tells me to ask the other for money. Who can help me get support?,Hybrid
+Q-f95f62a3b3,train,The person appointed to run our shared land won't account for what they're doing. How can we challenge them?,Dense
+Q-f9e713b18e,train,Could a sale for unpaid taxes defeat a fidei commissum if the fiduciary never obtained court approval?,Dense
+Q-fa605ce19f,train,My family's land was sold over unpaid irrigation charges. We found a later receipt. Can it help us get the title back?,Dense
+Q-faed6bf0e3,train,Who should represent an unadministered intestate estate when an occupier asserts prescriptive title against it?,Dense
+Q-fb798a7c10,train,One of us already received land from our parents. Does that affect how we divide what is left?,Dense
+Q-fc1618152e,train,"How do the prescription cases distinguish rate records, physical control and occupation adverse to the owner?",Dense
+Q-fc2f1081f3,train,What does administration with the will annexed mean?,Dense
+Q-fc7e24eabd,train,"How do registration of lis pendens, the title search and the lawyer's declaration fit together under the Partition Law?",Dense
+Q-fcc2c09a5a,train,Can I give my wife a piece of land outright while we are married?,Dense
+Q-fcfebb1195,train,I own a house but never moved in. Can I recover it from someone living there without permission?,Dense
+Q-fd166b6189,train,What is a declaration of title based on deed and prescription?,Dense
+Q-fd333af2aa,train,Which provision governs venue under the Prevention of Domestic Violence Act?,Hybrid
+Q-fd40db867d,train,"How do the rules on a married woman's capacity, the form of the agreement and the time for challenge apply to this land sale?",Dense
+Q-fe1866331e,train,"How do the decree schedule, survey plan and deeds fit together when identifying the particular land delivered under a partition?",Hybrid
+Q-fe1df88a36,train,What are common elements under the Apartment Ownership Law?,Hybrid
+Q-feb133f92b,train,How does section 408 apply if I contest the divorce settlement because I did not understand it when I signed?,Dense
+Q-fec70b6daf,train,Could a resulting trust explain the loan even if the written transfer contains no promise to reconvey?,Dense
+Q-ff13dc3891,train,"I want to appeal a maintenance order. Where do I file, what papers go in, and what happens to payments meanwhile?",Dense
+Q-ff6e35d643,train,My spouse died and the bank won't release our shared savings. What paperwork should I bring?,Dense
+Q-0034db2694,validation,What is marriage by habit and repute?,Dense
+Q-06db3b6252,validation,How do sections 17 and 18 of the Civil Procedure Code fit together when an omitted owner objects in a servitude suit?,BM25
+Q-0770f9da73,validation,My family says an old custom allowed a man to have two wives. Would a court still recognise that today?,Dense
+Q-08044498af,validation,"Which documents would show a grant to draw water, and where do the prescription rules address a claim made without a grant?",Dense
+Q-0de2419d98,validation,"If the deeds say nothing about drawing water, could my neighbours still prove a servitude over the well?",Dense
+Q-11f8fd1679,validation,A relative calls her partner her common-law husband. Why would a Sri Lankan judge look at a South African book about their relationship?,Dense
+Q-13355ede41,validation,"Where in the rules on ways of necessity can I find the requirements for access, choice of route and compensation?",Dense
+Q-1488bbc62c,validation,"In the cases about building higher, where is the distinction between an express restriction and a claimed right based on years of light?",Dense
+Q-177659b3cb,validation,Could habit and repute establish marriage if the couple never lived together?,Dense
+Q-17b28ae4e4,validation,Which case discusses the poruwa ceremony as proof of marriage?,Dense
+Q-183cbb6d91,validation,Which parts of the servitude authorities distinguish a benefit to the land from personal permission to hang washing there?,Dense
+Q-185c84fbea,validation,How can a survey showing an unburdened strip help me challenge a claimed rural servitude between two fields?,Dense
+Q-205ec0e8e9,validation,Where in the marriage authorities should I look to trace the older custom and the later statutory rule on polygamy?,Dense
+Q-2666d5a7d0,validation,How do South African and other foreign authorities influence Sri Lankan treatment of concubinage and common-law marriage?,Hybrid
+Q-26febd6c8f,validation,Can my neighbour stop me adding a floor just because their window has always had daylight?,Dense
+Q-2c35b1385a,validation,Can the servient owner redirect our cart-way even if the route we actually used is the one we say we acquired by prescription?,Dense
+Q-300cbbe0ba,validation,How do statutory age limits affect a marriage permitted by a family's personal law?,Dense
+Q-33ac043d53,validation,Which ordinance governs registration of a customary marriage under general law?,BM25
+Q-3609009697,validation,Which Civil Procedure Code sections govern nonjoinder and addition of parties?,Dense
+Q-3a4659f70b,validation,Which parts of the habit-and-repute cases distinguish a failed account of a wedding from proof of an actual impediment?,Dense
+Q-3ca7b61a4c,validation,What did Sellathurai v. Chelliah say about an omitted right of way?,Hybrid
+Q-42c5ef0063,validation,What is the scope of the General Marriage Registration Ordinance No. 19 of 1907?,BM25
+Q-445b6534e0,validation,My new deed omits a path in the old one. How does the accessory nature of a servitude affect my position?,Dense
+Q-448a2e7fba,validation,"In the rules for Kandyan marriages, where are the formalities I should check before asking for a declaration about my marital status?",Dense
+Q-45a702a583,validation,The seller concealed a servitude. Could a Trusts Ordinance remedy help me recover the land or money?,Dense
+Q-45eaceebe5,validation,Can using a right over land for years give me a claim even though I never possessed the whole field?,Dense
+Q-468abd7ad4,validation,I bought a plot after being told nobody could cross it. What can I do now that someone has proved a crossing right?,Dense
+Q-4a997d2577,validation,Relatives saw us on the wedding platform. What else could help show that we were married?,Dense
+Q-4d26ad6587,validation,What is a praedial servitude for drying clothes?,Dense
+Q-5736ac25e4,validation,Could drying clothes next door qualify as a praedial servitude if the arrangement mainly benefits my family?,Dense
+Q-5950040c44,validation,My neighbours insist they can use my well. How do I find out whether I have to let them?,Dense
+Q-5b5179e2ff,validation,Could a right attached to my field count as immovable property for a claim under section 3 of the Prescription Ordinance?,BM25
+Q-5c5c2bb673,validation,Which parts of the marriage authorities explain the status of the first marriage after conversion and the consequences for a second ceremony?,Dense
+Q-5cf37df28f,validation,"In the authorities on transfer of the dominant land, where are the rules on passing an existing way and on extinguishing it?",Dense
+Q-5dd7cf2c53,validation,Will a failed search of the Kandyan marriage register help me challenge a customary ceremony said to bind me?,Dense
+Q-5e63b2b15d,validation,"If my husband refuses registration, can proof of our customary wedding help establish my status when his estate is divided?",Dense
+Q-60ff24ac50,validation,Does our community's custom decide how young someone can marry?,Dense
+Q-634292b2d3,validation,What should I check in the grant and the authorities on co-ownership to establish whose consent was needed and how to contest the deed?,Dense
+Q-65c633ba5a,validation,"Trace a life tenant through a partition suit. When are they named, heard and protected in the final allocation?",Dense
+Q-66dae9d9ef,validation,We used a substitute necklace at our wedding. How could we show that our community accepts that?,Dense
+Q-674c7244b2,validation,Does Thesawalamai recognize polygamy via old codifications?,Dense
+Q-6adb6d4a50,validation,We have always hung washing in the next yard. Can we keep doing that after the owner changes?,Dense
+Q-6d72a3c1b7,validation,Which customary marriage decisions address symbolic use of a thali and who must prove that a local rite is indispensable?,Dense
+Q-70097083c8,validation,Our families disapproved because we belonged to different castes. Can neighbours still give evidence that we lived as spouses?,Hybrid
+Q-7121bc5598,validation,"Across the cohabitation decisions, where do judges discuss the ceremony, the community's reaction and the evidence needed to rebut marriage?",Dense
+Q-747c2dc561,validation,A strip of someone else's land separates the two plots. How could my neighbour still claim a path between them?,Dense
+Q-76eedd6780,validation,Who is a necessary party under section 5 of the Partition Law?,BM25
+Q-782a11df9d,validation,One of the three fields crossed by our right of way has been released. How does indivisibility affect the remaining stretch?,Dense
+Q-78f6b1dbd6,validation,Where do the prescription authorities classify rights attached to land and then explain how long use of such a right is proved?,Dense
+Q-7e449244d6,validation,My neighbour used the phrase “negative servitude of light.” How do the Roman-Dutch authorities use that term?,Dense
+Q-7fee6bb415,validation,How do Sri Lankan courts balance marriage versus concubinage when interpreting cohabitation evidence?,Dense
+Q-8457b36279,validation,We've always driven our cart along one track. Can the owner move it to the far end of the field?,Dense
+Q-88cf34e970,validation,We are trying to work out which marriage rules apply to our wedding. Who comes under the general system?,Dense
+Q-88f458f0ca,validation,Where does the General Marriage Registration Ordinance set its scope before laying out the steps for notice and solemnization?,Dense
+Q-8d2f085b37,validation,I'm reading the inter-caste marriage cases. How did the judges distinguish the couple's conduct from their families' objections?,Dense
+Q-8da1e3e327,validation,The neighbour calls daylight a negative servitude. Can that stop my extension if our deeds contain no height restriction?,Dense
+Q-8ed826afef,validation,One co-owner signed a deed granting a servitude. Can the grantee use it against the owners who never signed?,Dense
+Q-901fbd314c,validation,Can I check whether the traditional wedding someone describes ever made it into the marriage register?,Dense
+Q-a33122464a,validation,What is the continuity requirement for a rural servitude?,Dense
+Q-a464db031a,validation,Does section 64 take a marriage celebrated under Kandyan law outside the general registration system?,Dense
+Q-a4a8327cb1,validation,Which rules would I follow from establishing our customary marriage through correcting the record and asserting a share in the estate?,Dense
+Q-a4e32a27c1,validation,Where should I look in the marriage laws to check the applicable age rule and the consequence of failing it?,Dense
+Q-a9a6950eb4,validation,Which statute governs registration of a Kandyan marriage?,Dense
+Q-ab110946e7,validation,"Everyone called them husband and wife, but one was already married. Would the neighbours' evidence settle it?",Dense
+Q-ad73d63d75,validation,What is a servitude to draw water?,Dense
+Q-adbc0c752a,validation,Who may grant a servitude over undivided land?,BM25
+Q-ae2e7f3a31,validation,"In Fernando v. Fernando, which part describes the route across the properties and which explains the effect of releasing one?",Dense
+Q-afb2f888fc,validation,"If witnesses remember the poruwa but there is no certificate, how much does living publicly as spouses add?",Dense
+Q-b02d0f7f37,validation,Our path goes through three plots. Can we still use it if the middle owner is no longer bound?,Dense
+Q-b05a063429,validation,"In a judgment that cites foreign writing on cohabitation, where should I look for the definition it borrows and the local rule it actually applies?",Dense
+Q-b06c7f16ef,validation,What does concubinage mean in the Roman-Dutch marriage authorities?,Hybrid
+Q-b4ffa4d3b5,validation,The family wants to divide a plot where I have a lifetime right to live. How can I make sure the court hears me?,Dense
+Q-b55ebd1a24,validation,What does indivisibility of a servitude mean in Fernando v. Fernando?,Dense
+Q-b7d86b5100,validation,I need to challenge the route on this plan. Where do the servitude cases deal with an intervening plot that owes no passage?,Dense
+Q-b94249d299,validation,"Would a symbolic thali satisfy the custom in our community, and who has to prove what that custom requires?",Dense
+Q-bd6b2cdce5,validation,How did Sediris v. Roslin treat evidence of social ostracism?,Hybrid
+Q-c554f75405,validation,What is bigamy under the General Marriage Ordinance?,BM25
+Q-c7ced847de,validation,"In Sophia Hamine v. Appuhamy, where does the discussion move from the wedding ritual to how the couple lived afterwards?",Dense
+Q-c89879aac3,validation,I left one path owner out of the case. Can I add them?,Dense
+Q-ca1604c880,validation,My plot has no outlet to the road. How do I get across the next property?,Dense
+Q-ca448e36c5,validation,Where should a life-interest holder identify their claim if the partition plaint lists only the co-owners?,Dense
+Q-ce6a02d3b4,validation,Which marriage presumption was considered in Thiagarajah v. Karthigesu?,Dense
+Q-d05b070022,validation,People stopped visiting my parents when they moved in together. What does that prove about whether they married?,Dense
+Q-d41b62e02b,validation,Can section 18 be used to add a servient owner after the defence objects that part of the path is outside the case?,BM25
+Q-dba96f581d,validation,How does the General Marriage Ordinance affect an older Thesawalamai rule about multiple wives?,Dense
+Q-dbdd4c145a,validation,"Which sources cover the false statement about the servitude, evidence that I relied on it and a remedy affecting the deed?",Dense
+Q-dca20aee6d,validation,My first marriage was under the General Marriage Ordinance. Does converting to Islam change my capacity to marry someone else?,Dense
+Q-dfb2e8e34c,validation,Our old deed mentions a path but the new one leaves it out. Have we lost the right to cross?,Dense
+Q-e09f113b21,validation,What is a way of necessity?,Dense
+Q-e0f952a336,validation,Would a way of necessity help me reach the public road without proving years of adverse use?,Dense
+Q-e13b3b8fbf,validation,What is meant by marriageable age?,Dense
+Q-e31c9269a5,validation,We had a traditional wedding. My husband won't help put it on record. How could I prove our relationship if the children and I need to inherit?,Dense
+Q-eb147d032a,validation,What is rescission for misrepresentation about a servitude?,Dense
+Q-ed3cf410ae,validation,How is a praedial servitude classified for section 3 prescription?,BM25
+Q-ed786120bb,validation,I need the cart-way decision about a diverted track. Which findings identify the original route and explain the remedy?,Dense
+Q-f0708adb2a,validation,Which case discusses a symbolic thali in a Hindu marriage?,Dense
+Q-f1d44dcaaa,validation,What is a prescriptive cart-way?,Dense
+Q-f77d30b1ba,validation,My brother let someone use a path across the land we own together. Does his signature bind me?,Dense
+Q-fa2fd0fba7,validation,My husband changed religion and says he can marry again although our first marriage has never ended. Where do I stand?,Dense
+Q-ff7dd7d440,validation,How would a court weigh caste-based disapproval against habit and repute?,Dense
+Q-003c28dc49,test,What evidence of a new safety risk would justify an interim change before the existing custody order is reviewed?,Dense
+Q-04b9d61276,test,What is interim guardianship of a grandchild?,Dense
+Q-05d3cc4210,test,What is an interlocutory partition decree's effect on tenancy?,BM25
+Q-06dd5e239d,test,Could someone occupying under an informal lease claim compensation for improvements made in good faith?,Dense
+Q-07352f7749,test,What parts of the Rent Act cover tender or deposit of rent and defending an ejectment claim after a disputed transfer?,Dense
+Q-076ee568ca,test,"Where in the Rent Act are withdrawal of services, pressure to leave and the remedies for each dealt with?",Dense
+Q-09423f653e,test,"I got a full month's warning, but it ends mid-month. Do I have to move on that date?",Dense
+Q-0bb1ae52c2,test,"Our school needs a decision this week. Where in the custody procedure can I find the notice rules, temporary direction and final order?",Dense
+Q-0c9093521e,test,Does an interlocutory partition decree end my tenancy or just change the person entitled to the rent?,Dense
+Q-0e83ba8fb7,test,"The house I rent has been divided between its owners. Who gets my next payment, and do I have to leave?",Dense
+Q-1065438f2a,test,"In an adoption proceeding, at what point are consents checked, the child's welfare assessed and parental status changed?",Dense
+Q-1416f942a3,test,Would a District Court petition or habeas corpus fit an ordinary disagreement about a child's home?,Dense
+Q-14891539a8,test,Which sections of the Rent Act concern repairs and loss of amenities?,Dense
+Q-165e5f051c,test,How would a probation report support my petition to adopt an orphaned relative?,Dense
+Q-19ea7d66a5,test,Which parts of the vesting order and the tenancy judgment determine when the property changed hands and what happened to the letting?,Dense
+Q-1a28fc74dc,test,How can an existing custody order help a parent seeking return of a child taken abroad?,Dense
+Q-1ab6469447,test,Someone is keeping my child from me despite the existing order. Can I get a judge to act urgently?,Dense
+Q-22dc55528b,test,Can we adopt a child we've raised for years without a parent's agreement?,Dense
+Q-2ce42b735b,test,Could a section 21 deposit protect me from arrears when two co-owners each demand the same rent?,BM25
+Q-2cef962342,test,Where in the informal lease decisions do courts distinguish a defective lease from a claim for the value of improvements?,Dense
+Q-2e2618240a,test,Can grandparents rely on school records to support an interim custody request if both parents are using drugs?,Dense
+Q-305741207f,test,My niece has lost both parents. What will the court want to know before she can join our family permanently?,Dense
+Q-32a5ef0177,test,Does a notice to quit have to follow the rental month's end date if the landlord gave a full month?,Dense
+Q-3309d86602,test,Who is an authorised recipient of rent under section 21(1)?,BM25
+Q-34d5ae7960,test,How did Hassanally v. Cassim treat improvements under an informal lease?,Hybrid
+Q-41814d0f26,test,What status does section 39 of the Rent Act give Rent Board proceedings?,BM25
+Q-4960651789,test,"How do the Rent Act provisions on repairs, loss of services and proposed demolition fit together in one complaint?",Dense
+Q-4a42209d9e,test,I pay every month in cash but my landlord won't give me a receipt. How do I prove I've paid?,Dense
+Q-4d6af193b4,test,What is an application to vary a custody order?,BM25
+Q-4dad829e01,test,"If we adopt, when do we legally become the child's parents and how do the records change?",Dense
+Q-4efcda196f,test,Where do the Rent Act and Evidence Ordinance deal with the link to the premises and the documents needed to prove the conviction?,Dense
+Q-4f5afacb5a,test,"In Sabapathipillai v. Ramapillai, where does the court discuss the purchaser's notice and the tenant's conduct after it?",Dense
+Q-5153145e15,test,Our deed predates the adoption. Does its reference to children overcome the section 6(3) proviso?,Dense
+Q-51f96ace7e,test,"My child needs to change schools, but the other parent objects. How can the school get a clear decision?",Dense
+Q-52d6df68a2,test,"Which parts of the matrimonial procedure cover temporary care, proof of the children's expenses and enforcement before trial?",Dense
+Q-57347ee811,test,Which adoption provision concerns a de facto adoption without parental consent?,Dense
+Q-57ff70c372,test,I paid to improve the house I rented on a handshake. Can I get anything back when I leave?,Dense
+Q-588c2f517e,test,Can I pay an authorised person under section 21 after the landlord repeatedly refuses to issue rent receipts?,BM25
+Q-589bfeacfd,test,Could proof of tender help me resist section 22 ejectment while the new owner's right to collect rent is disputed?,BM25
+Q-5bf0b1026a,test,What rule about an adopted child's inheritance was considered in Ghouse v. Ghouse?,Dense
+Q-5cf3124a19,test,My child lives with my former partner. How can we set regular times when I can see them?,Dense
+Q-6020887155,test,Where does section 21 of the Rent Act provide for rent deposits?,BM25
+Q-60659fef3c,test,A family deed was signed before we adopted our daughter. Can she receive anything under it?,Dense
+Q-616bf3e187,test,What is an interim custody order?,BM25
+Q-635a054844,test,What services does section 15 of the Rent Act protect?,BM25
+Q-655592a3d4,test,"Which parts of the guardianship process cover evidence from grandparents, an urgent placement and review if the parents recover?",Dense
+Q-664e4329a0,test,Which court can issue directions about a school transfer during a custody dispute?,Dense
+Q-6a82e410cb,test,We disagree about where our child lives. Where do we file the case?,Dense
+Q-6ae02a4e2e,test,How would an adoption order affect my share under Muslim intestate succession when my adoptive parent left no will?,Dense
+Q-6bc1cb9f2a,test,Which parts of the monthly tenancy decisions explain the traditional expiry date and the later approach to a full month's notice?,Dense
+Q-74a6f36d4f,test,Two owners want the same month's rent. Whom do I pay?,Dense
+Q-7723e1073f,test,What Sri Lankan procedure concerns international parental child abduction?,Hybrid
+Q-77b0b36313,test,What protection from ejectment does section 22 of the Rent Act provide?,BM25
+Q-7a5d60225a,test,What evidence of the child's best interests would support an interim school-transfer direction?,Dense
+Q-7f2cbbf4f1,test,A buyer denies I'm the tenant and won't take my rent. How can I keep my home while the sale is disputed?,Dense
+Q-80c9f576dd,test,Where do the partition and tenancy authorities distinguish a change of landlord from the grounds for ending occupation?,Dense
+Q-81b885ada3,test,Where in the jurisdiction and procedure rules can I identify the custody court and the papers it expects with a petition?,Dense
+Q-831262eec3,test,"When I read the adoption provision alongside the family deed, which dates and wording should I check to see who benefits?",Dense
+Q-836df0ba80,test,"If a Rent Board hearing counts as judicial proceedings, how does that affect a witness who gives false evidence?",Dense
+Q-8604fce05e,test,Which court hears a relative's petition for an adoption order?,Dense
+Q-861249a4cf,test,"Where in the rules for parental access should I look for the initial application, the welfare inquiry and enforcement of a visiting schedule?",Dense
+Q-86ff60504a,test,Can a landlord establish section 22(1)(d) ejectment by describing a conviction without producing the record?,BM25
+Q-8734c5d079,test,How does the two-year period matter to a section 8 application when consent is missing?,Dense
+Q-8a58024da1,test,Which statute governs an adoption order in Sri Lanka?,Dense
+Q-8b78d70e02,test,Can I seek repairs under section 13 if my landlord is withholding them while trying to demolish the building?,Dense
+Q-8f91f6c671,test,Can an interim custody application also address school expenses before the divorce trial?,Dense
+Q-953ad1f46e,test,"I'm preparing for a Rent Board hearing. Where does section 39 address public access, the board members and evidence given there?",Dense
+Q-9558a9f8ef,test,"Which stages of a relative's adoption application cover guardian consent, interim care and updating records after the order?",Dense
+Q-969968f2f2,test,Which court has original custody jurisdiction under the Judicature Act reforms?,Hybrid
+Q-96f1e1edc3,test,How does Ghouse v. Ghouse connect the adoption order with the rules used to distribute an intestate Muslim estate?,Dense
+Q-9977479e67,test,What is habeas corpus in a child custody dispute?,Dense
+Q-9b5ca488a7,test,What does reasonable access mean for a non-custodial parent?,Dense
+Q-9e638764bf,test,I stayed on after the buyer's letter but paid nothing and signed nothing. Could that amount to attornment?,Dense
+Q-9ea7830461,test,What does attornment mean when rented premises are sold?,Dense
+Q-9f14767d09,test,Could a non-custodial parent ask for set visiting days if informal contact keeps breaking down?,Dense
+Q-a07d650797,test,My landlord cut off the water to make me leave. Who can order it turned back on?,Dense
+Q-a0a095f69f,test,A bank has taken over the house I rent. Do I keep the same protections?,Dense
+Q-a193fbc3a8,test,Does the Rent Act still cover my home after a vesting order in favour of the Ceylon State Mortgage Bank?,Dense
+Q-acd8159d73,test,What is a vesting order under section 70C(3) of the Ceylon State Mortgage Bank legislation?,Dense
+Q-add15b95ee,test,My child's other parent took them overseas without telling me. Who can help bring them back?,Dense
+Q-afabfec6e5,test,"When does habeas corpus address a child's detention, and when should I ask the District Court to change its order?",Dense
+Q-b17e7b69cf,test,What expiry rule for a notice to quit was considered in Loku Menika v. Charles Sinno?,Dense
+Q-bd20fa6acf,test,How would section 15 apply if the landlord switched off the water to pressure us into leaving?,Dense
+Q-bd7cd8c985,test,The owner wants to demolish our building and has let everything break down. Can we make the owner put it right?,Dense
+Q-bfab2cb338,test,"Where in the adoption rules are the period of care, the welfare inquiry and the discretion to dispense with consent dealt with?",Dense
+Q-c4fad07998,test,Whose consent would the Adoption of Children Ordinance require before our parental rights are recorded?,Dense
+Q-c9e8a24738,test,"Where in the writ procedure should I look for the affidavit, evidence of danger and limits where a custody order already exists?",Dense
+Q-cec8eb5d22,test,My child no longer feels safe staying with their father. How can I ask for the arrangements to change quickly?,Dense
+Q-cedef55b01,test,"Both parents are struggling with drugs. Could the children stay with us, their grandparents, while their parents get help?",Dense
+Q-d057875467,test,"My children were taken overseas. Where do I start, and which part of the return process involves the authorities there?",Dense
+Q-de29ab3d39,test,My adoptive Muslim parents died without wills. How is my place in the family taken into account?,Dense
+Q-df90b44e03,test,What ground for ejectment is set out in section 22(1)(d) of the Rent Act?,BM25
+Q-e1aba5b108,test,My landlord says I was convicted of something and wants me out. Is saying it in court enough?,Dense
+Q-e2aec1075a,test,"Is a Rent Board hearing open to people outside the dispute, and what happens if a witness lies?",Dense
+Q-e481d5b4b9,test,Our divorce hearing is months away. Who decides where the children stay and how their expenses are paid until then?,Dense
+Q-e843d8729d,test,Which parts of the rent payment rules let me use another recipient and keep proof if arrears are later alleged?,Dense
+Q-e9bbe4f513,test,The buyer asked me to accept him as landlord. I stayed but never answered. What does my silence count for?,Dense
+Q-eeb79cd523,test,Which Rent Act provisions cover depositing disputed rent and relying on those payments if either owner claims arrears?,Dense
+Q-f42137092e,test,What is the section 6(3) proviso on pre-adoption instruments?,BM25
+Q-fee078edb6,test,"Which parts of the custody procedure address urgent protection, evidence of changed conditions and a permanent change?",Dense

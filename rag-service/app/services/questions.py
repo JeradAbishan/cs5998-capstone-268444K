@@ -5,7 +5,7 @@ from time import perf_counter
 from app.rag.embeddings import encoder
 from app.rag.generation.gemini import generate
 from app.rag.retrieval.reranker import rerank
-from app.rag.retrieval.router import probabilities
+from app.rag.retrieval.router import decide
 
 log = logging.getLogger(__name__)
 
@@ -19,9 +19,9 @@ def extractive_answer(passages):
 
 
 def ask(question, store, threshold):
-    weights = probabilities(question)
-    first = max(weights, key=weights.get)
-    elapsed = 0.0
+    started = perf_counter()
+    first, scores, kind = decide(question)
+    elapsed = perf_counter() - started  # routing time counts towards retrieval latency
     attempted = []
     seen = {}
 
@@ -40,7 +40,8 @@ def ask(question, store, threshold):
         ranked = sorted(seen.values(), key=lambda r: -r["score"])[:5]
         sufficient = [row for row in ranked if row["score"] >= threshold]
         elapsed += perf_counter() - started
-        metrics = dict(probabilities=weights, retrieval_ms=round(elapsed * 1000), retrieved_count=len(seen))
+        metrics = dict(strategy_scores=scores, score_kind=kind, retrieval_ms=round(elapsed * 1000),
+                       retrieved_count=len(seen))
         if sufficient:
             try:
                 result = generate(question, sufficient)
