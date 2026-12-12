@@ -1,0 +1,27 @@
+{
+  "LexAdaptive (router v2)": {
+    "questions": 40,
+    "answer_rate": 0.6,
+    "abstention_rate": 0.4,
+    "fallback_rate": 0,
+    "gold_cited_among_generated": 0.792,
+    "claims_per_answer": 1.79,
+    "median_total_ms": 2931,
+    "median_generation_ms": 1457,
+    "mean_input_tokens": 657,
+    "mean_output_tokens": 132
+  },
+  "Fixed Hybrid baseline": {
+    "questions": 40,
+    "answer_rate": 0.575,
+    "abstention_rate": 0.425,
+    "fallback_rate": 0,
+    "gold_cited_among_generated": 0.783,
+    "claims_per_answer": 1.91,
+    "median_total_ms": 3170,
+    "median_generation_ms": 1323,
+    "mean_input_tokens": 658,
+    "mean_output_tokens": 141
+  },
+  "note": "Gemini free tier: no charge for these calls. Token counts allow costing on a paid tier; threshold 0.87; sample of 40 test questions, 10 per rubric label."
+}
