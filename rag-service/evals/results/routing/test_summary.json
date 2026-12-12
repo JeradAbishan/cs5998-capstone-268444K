@@ -1,0 +1,44 @@
+{
+  "split": "test",
+  "queries": 100,
+  "frozen_config": {
+    "family": "utility",
+    "model": {
+      "family": "RF",
+      "features": "qpp",
+      "params": {
+        "min_samples_leaf": 10
+      }
+    },
+    "decision_lam": 0.25,
+    "fallback": "Hybrid",
+    "latency_scale_ms": 2165.9,
+    "meets_target_on_validation": true,
+    "selection_rule": "among settings with nDCG@10 loss <= 0.02 vs the best fixed strategy on validation (both families), those within 1% of the largest median-latency reduction count as equally fast and the most relevant is chosen; models are chosen by 5-fold topic-grouped CV utility regret on train"
+  },
+  "best_fixed_on_validation": "Hybrid",
+  "router_v2": {
+    "ndcg": 0.6732,
+    "median_ms": 1378.7,
+    "p95_ms": 2020.7,
+    "oracle_regret": 0.0645,
+    "ndcg_loss": 0.0342,
+    "latency_reduction": 0.2345
+  },
+  "router_v2_ndcg_delta_ci95_scenario_bootstrap": [
+    -0.082,
+    0.002
+  ],
+  "route_counts": {
+    "Dense": 83,
+    "BM25": 14,
+    "Hybrid": 3
+  },
+  "meets_target": false,
+  "test_rmse_by_strategy": {
+    "BM25": 0.4244,
+    "Dense": 0.4061,
+    "Hybrid": 0.3831,
+    "Hierarchical": 0.4707
+  }
+}
