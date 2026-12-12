@@ -1,0 +1,12 @@
+system,recall,mrr,ndcg,strict_ndcg,median_ms,p95_ms
+BM25,0.69,0.57,0.6,0.6,1784,2537
+Dense,0.65,0.544,0.57,0.57,1212,1860
+Hybrid,0.72,0.595,0.625,0.625,1939,2914
+Hierarchical,0.44,0.412,0.419,0.419,569,896
+Router v1 (provisional labels),0.65,0.546,0.572,0.572,1335,2170
+Rubric label (no model),0.65,0.54,0.567,0.567,1382,2333
+Oracle (best per query),0.77,0.65,0.678,0.678,659,2092
+BM25 without reranker,,,0.482,,822,1483
+Dense without reranker,,,0.463,,289,456
+Hybrid without reranker,,,0.552,,996,1909
+Hierarchical without reranker,,,0.387,,162,293
