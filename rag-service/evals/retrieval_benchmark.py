@@ -41,9 +41,13 @@ def store():
 
 
 def records():
-    """Yield (source_id, record) for data.json, applying the notebook's two text repairs."""
+    """Yield (source_id, record) for data.json, applying the notebook's two text repairs.
+
+    Source IDs use the release format L<4-digit line>.<slot>, e.g. L0733.1, so they
+    match the source_id column of the split files.
+    """
     decoder = json.JSONDecoder()
-    for line_no, text in enumerate((DATA / "data.json").read_text(encoding="utf-8").split("\n"), 1):
+    for line_no, text in enumerate((DATA / "data.json").read_text(encoding="utf-8-sig").splitlines(), 1):
         if line_no == 3741:
             text = text.replace('"given as hereinbefore provided"', r'\"given as hereinbefore provided\"')
         text = text.removesuffix("Thinking")
@@ -52,7 +56,7 @@ def records():
             record, end = decoder.raw_decode(text.lstrip())
             text = text.lstrip()[end:]
             slot += 1
-            yield f"L{line_no}.{slot}", record
+            yield f"L{line_no:04d}.{slot}", record
 
 
 def index():
