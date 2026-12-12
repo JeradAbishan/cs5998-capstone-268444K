@@ -1,0 +1,101 @@
+query_id,question,label,label_status,empirical_label,source_id,scenario_id,split,domain,topic
+Q-0034db2694,What is marriage by habit and repute?,BM25,provisional_heuristic,,L0015.1,S-4fe67fbe,validation,family,marriage formation
+Q-06db3b6252,How do sections 17 and 18 of the Civil Procedure Code fit together when an omitted owner objects in a servitude suit?,Hierarchical,provisional_heuristic,,L2472.1,S-fd742360,validation,property,servitudes
+Q-0770f9da73,My family says an old custom allowed a man to have two wives. Would a court still recognise that today?,Dense,provisional_heuristic,,L0056.1,S-b66a6676,validation,family,marriage formation
+Q-08044498af,"Which documents would show a grant to draw water, and where do the prescription rules address a claim made without a grant?",Hierarchical,provisional_heuristic,,L3960.1,S-66c91bd9,validation,property,servitudes
+Q-0de2419d98,"If the deeds say nothing about drawing water, could my neighbours still prove a servitude over the well?",Hybrid,provisional_heuristic,,L3960.1,S-66c91bd9,validation,property,servitudes
+Q-11f8fd1679,A relative calls her partner her common-law husband. Why would a Sri Lankan judge look at a South African book about their relationship?,Dense,provisional_heuristic,,L4744.1,S-d88821cc,validation,family,marriage formation
+Q-13355ede41,"Where in the rules on ways of necessity can I find the requirements for access, choice of route and compensation?",Hierarchical,provisional_heuristic,,L2273.1,S-430f731c,validation,property,servitudes
+Q-1488bbc62c,"In the cases about building higher, where is the distinction between an express restriction and a claimed right based on years of light?",Hierarchical,provisional_heuristic,,L2261.1,S-233aa588,validation,property,servitudes
+Q-177659b3cb,Could habit and repute establish marriage if the couple never lived together?,Hybrid,provisional_heuristic,,L4713.1,S-0e123cee,validation,family,marriage formation
+Q-17b28ae4e4,Which case discusses the poruwa ceremony as proof of marriage?,BM25,provisional_heuristic,,L4737.1,S-abcfc793,validation,family,marriage formation
+Q-183cbb6d91,Which parts of the servitude authorities distinguish a benefit to the land from personal permission to hang washing there?,Hierarchical,provisional_heuristic,,L2268.1,S-8c7b01d8,validation,property,servitudes
+Q-185c84fbea,How can a survey showing an unburdened strip help me challenge a claimed rural servitude between two fields?,Hybrid,provisional_heuristic,,L2283.1,S-1395a923,validation,property,servitudes
+Q-205ec0e8e9,Where in the marriage authorities should I look to trace the older custom and the later statutory rule on polygamy?,Hierarchical,provisional_heuristic,,L0056.1,S-b66a6676,validation,family,marriage formation
+Q-2666d5a7d0,How do South African and other foreign authorities influence Sri Lankan treatment of concubinage and common-law marriage?,Hybrid,provisional_heuristic,,L4744.1,S-d88821cc,validation,family,marriage formation
+Q-26febd6c8f,Can my neighbour stop me adding a floor just because their window has always had daylight?,Dense,provisional_heuristic,,L2261.1,S-233aa588,validation,property,servitudes
+Q-2c35b1385a,Can the servient owner redirect our cart-way even if the route we actually used is the one we say we acquired by prescription?,Hybrid,provisional_heuristic,,L2243.1,S-4b278e92,validation,property,servitudes
+Q-300cbbe0ba,How do statutory age limits affect a marriage permitted by a family's personal law?,Hybrid,provisional_heuristic,,L0079.1,S-ca31daad,validation,family,marriage formation
+Q-33ac043d53,Which ordinance governs registration of a customary marriage under general law?,BM25,provisional_heuristic,,L3319.1,S-82cf9c22,validation,family,marriage formation
+Q-3609009697,Which Civil Procedure Code sections govern nonjoinder and addition of parties?,BM25,provisional_heuristic,,L2472.1,S-fd742360,validation,property,servitudes
+Q-3a4659f70b,Which parts of the habit-and-repute cases distinguish a failed account of a wedding from proof of an actual impediment?,Hierarchical,provisional_heuristic,,L4713.1,S-0e123cee,validation,family,marriage formation
+Q-3ca7b61a4c,What did Sellathurai v. Chelliah say about an omitted right of way?,BM25,provisional_heuristic,,L2317.1,S-243f4059,validation,property,servitudes
+Q-42c5ef0063,What is the scope of the General Marriage Registration Ordinance No. 19 of 1907?,BM25,provisional_heuristic,,L4697.1,S-f958386e,validation,family,marriage formation
+Q-445b6534e0,My new deed omits a path in the old one. How does the accessory nature of a servitude affect my position?,Hybrid,provisional_heuristic,,L2317.1,S-243f4059,validation,property,servitudes
+Q-448a2e7fba,"In the rules for Kandyan marriages, where are the formalities I should check before asking for a declaration about my marital status?",Hierarchical,provisional_heuristic,,L3956.1,S-a160ad01,validation,family,marriage formation
+Q-45a702a583,The seller concealed a servitude. Could a Trusts Ordinance remedy help me recover the land or money?,Hybrid,provisional_heuristic,,L2483.1,S-4fe369c3,validation,property,servitudes
+Q-45eaceebe5,Can using a right over land for years give me a claim even though I never possessed the whole field?,Dense,provisional_heuristic,,L2294.1,S-4a5bd73b,validation,property,servitudes
+Q-468abd7ad4,I bought a plot after being told nobody could cross it. What can I do now that someone has proved a crossing right?,Dense,provisional_heuristic,,L2483.1,S-4fe369c3,validation,property,servitudes
+Q-4a997d2577,Relatives saw us on the wedding platform. What else could help show that we were married?,Dense,provisional_heuristic,,L4737.1,S-abcfc793,validation,family,marriage formation
+Q-4d26ad6587,What is a praedial servitude for drying clothes?,BM25,provisional_heuristic,,L2268.1,S-8c7b01d8,validation,property,servitudes
+Q-5736ac25e4,Could drying clothes next door qualify as a praedial servitude if the arrangement mainly benefits my family?,Hybrid,provisional_heuristic,,L2268.1,S-8c7b01d8,validation,property,servitudes
+Q-5950040c44,My neighbours insist they can use my well. How do I find out whether I have to let them?,Dense,provisional_heuristic,,L3960.1,S-66c91bd9,validation,property,servitudes
+Q-5b5179e2ff,Could a right attached to my field count as immovable property for a claim under section 3 of the Prescription Ordinance?,Hybrid,provisional_heuristic,,L2294.1,S-4a5bd73b,validation,property,servitudes
+Q-5c5c2bb673,Which parts of the marriage authorities explain the status of the first marriage after conversion and the consequences for a second ceremony?,Hierarchical,provisional_heuristic,,L0824.1,S-4f6e0820,validation,family,marriage formation
+Q-5cf37df28f,"In the authorities on transfer of the dominant land, where are the rules on passing an existing way and on extinguishing it?",Hierarchical,provisional_heuristic,,L2317.1,S-243f4059,validation,property,servitudes
+Q-5dd7cf2c53,Will a failed search of the Kandyan marriage register help me challenge a customary ceremony said to bind me?,Hybrid,provisional_heuristic,,L3956.1,S-a160ad01,validation,family,marriage formation
+Q-5e63b2b15d,"If my husband refuses registration, can proof of our customary wedding help establish my status when his estate is divided?",Hybrid,provisional_heuristic,,L3319.1,S-82cf9c22,validation,family,marriage formation
+Q-60ff24ac50,Does our community's custom decide how young someone can marry?,Dense,provisional_heuristic,,L0079.1,S-ca31daad,validation,family,marriage formation
+Q-634292b2d3,What should I check in the grant and the authorities on co-ownership to establish whose consent was needed and how to contest the deed?,Hierarchical,provisional_heuristic,,L2385.1,S-17792852,validation,property,servitudes
+Q-65c633ba5a,"Trace a life tenant through a partition suit. When are they named, heard and protected in the final allocation?",Hierarchical,provisional_heuristic,,L2834.1,S-ba69c4e0,validation,property,servitudes
+Q-66dae9d9ef,We used a substitute necklace at our wedding. How could we show that our community accepts that?,Dense,provisional_heuristic,,L4736.1,S-e4df8a0e,validation,family,marriage formation
+Q-674c7244b2,Does Thesawalamai recognize polygamy via old codifications?,BM25,provisional_heuristic,,L0056.1,S-b66a6676,validation,family,marriage formation
+Q-6adb6d4a50,We have always hung washing in the next yard. Can we keep doing that after the owner changes?,Dense,provisional_heuristic,,L2268.1,S-8c7b01d8,validation,property,servitudes
+Q-6d72a3c1b7,Which customary marriage decisions address symbolic use of a thali and who must prove that a local rite is indispensable?,Hierarchical,provisional_heuristic,,L4736.1,S-e4df8a0e,validation,family,marriage formation
+Q-70097083c8,Our families disapproved because we belonged to different castes. Can neighbours still give evidence that we lived as spouses?,Dense,provisional_heuristic,,L0015.1,S-4fe67fbe,validation,family,marriage formation
+Q-7121bc5598,"Across the cohabitation decisions, where do judges discuss the ceremony, the community's reaction and the evidence needed to rebut marriage?",Hierarchical,provisional_heuristic,,L4714.1,S-fe825e62,validation,family,marriage formation
+Q-747c2dc561,A strip of someone else's land separates the two plots. How could my neighbour still claim a path between them?,Dense,provisional_heuristic,,L2283.1,S-1395a923,validation,property,servitudes
+Q-76eedd6780,Who is a necessary party under section 5 of the Partition Law?,BM25,provisional_heuristic,,L2834.1,S-ba69c4e0,validation,property,servitudes
+Q-782a11df9d,One of the three fields crossed by our right of way has been released. How does indivisibility affect the remaining stretch?,Hybrid,provisional_heuristic,,L2322.1,S-dcf1946c,validation,property,servitudes
+Q-78f6b1dbd6,Where do the prescription authorities classify rights attached to land and then explain how long use of such a right is proved?,Hierarchical,provisional_heuristic,,L2294.1,S-4a5bd73b,validation,property,servitudes
+Q-7e449244d6,My neighbour used the phrase “negative servitude of light.” How do the Roman-Dutch authorities use that term?,BM25,provisional_heuristic,,L2261.1,S-233aa588,validation,property,servitudes
+Q-7fee6bb415,How do Sri Lankan courts balance marriage versus concubinage when interpreting cohabitation evidence?,Hybrid,provisional_heuristic,,L4714.1,S-fe825e62,validation,family,marriage formation
+Q-8457b36279,We've always driven our cart along one track. Can the owner move it to the far end of the field?,Dense,provisional_heuristic,,L2243.1,S-4b278e92,validation,property,servitudes
+Q-88cf34e970,We are trying to work out which marriage rules apply to our wedding. Who comes under the general system?,Dense,provisional_heuristic,,L4697.1,S-f958386e,validation,family,marriage formation
+Q-88f458f0ca,Where does the General Marriage Registration Ordinance set its scope before laying out the steps for notice and solemnization?,Hierarchical,provisional_heuristic,,L4697.1,S-f958386e,validation,family,marriage formation
+Q-8d2f085b37,I'm reading the inter-caste marriage cases. How did the judges distinguish the couple's conduct from their families' objections?,Hierarchical,provisional_heuristic,,L0015.1,S-4fe67fbe,validation,family,marriage formation
+Q-8da1e3e327,The neighbour calls daylight a negative servitude. Can that stop my extension if our deeds contain no height restriction?,Hybrid,provisional_heuristic,,L2261.1,S-233aa588,validation,property,servitudes
+Q-8ed826afef,One co-owner signed a deed granting a servitude. Can the grantee use it against the owners who never signed?,Hybrid,provisional_heuristic,,L2385.1,S-17792852,validation,property,servitudes
+Q-901fbd314c,Can I check whether the traditional wedding someone describes ever made it into the marriage register?,Dense,provisional_heuristic,,L3956.1,S-a160ad01,validation,family,marriage formation
+Q-a33122464a,What is the continuity requirement for a rural servitude?,BM25,provisional_heuristic,,L2283.1,S-1395a923,validation,property,servitudes
+Q-a464db031a,Does section 64 take a marriage celebrated under Kandyan law outside the general registration system?,Hybrid,provisional_heuristic,,L4697.1,S-f958386e,validation,family,marriage formation
+Q-a4a8327cb1,Which rules would I follow from establishing our customary marriage through correcting the record and asserting a share in the estate?,Hierarchical,provisional_heuristic,,L3319.1,S-82cf9c22,validation,family,marriage formation
+Q-a4e32a27c1,Where should I look in the marriage laws to check the applicable age rule and the consequence of failing it?,Hierarchical,provisional_heuristic,,L0079.1,S-ca31daad,validation,family,marriage formation
+Q-a9a6950eb4,Which statute governs registration of a Kandyan marriage?,BM25,provisional_heuristic,,L3956.1,S-a160ad01,validation,family,marriage formation
+Q-ab110946e7,"Everyone called them husband and wife, but one was already married. Would the neighbours' evidence settle it?",Dense,provisional_heuristic,,L4713.1,S-0e123cee,validation,family,marriage formation
+Q-ad73d63d75,What is a servitude to draw water?,BM25,provisional_heuristic,,L3960.1,S-66c91bd9,validation,property,servitudes
+Q-adbc0c752a,Who may grant a servitude over undivided land?,BM25,provisional_heuristic,,L2385.1,S-17792852,validation,property,servitudes
+Q-ae2e7f3a31,"In Fernando v. Fernando, which part describes the route across the properties and which explains the effect of releasing one?",Hierarchical,provisional_heuristic,,L2322.1,S-dcf1946c,validation,property,servitudes
+Q-afb2f888fc,"If witnesses remember the poruwa but there is no certificate, how much does living publicly as spouses add?",Hybrid,provisional_heuristic,,L4737.1,S-abcfc793,validation,family,marriage formation
+Q-b02d0f7f37,Our path goes through three plots. Can we still use it if the middle owner is no longer bound?,Dense,provisional_heuristic,,L2322.1,S-dcf1946c,validation,property,servitudes
+Q-b05a063429,"In a judgment that cites foreign writing on cohabitation, where should I look for the definition it borrows and the local rule it actually applies?",Hierarchical,provisional_heuristic,,L4744.1,S-d88821cc,validation,family,marriage formation
+Q-b06c7f16ef,What does concubinage mean in the Roman-Dutch marriage authorities?,BM25,provisional_heuristic,,L4744.1,S-d88821cc,validation,family,marriage formation
+Q-b4ffa4d3b5,The family wants to divide a plot where I have a lifetime right to live. How can I make sure the court hears me?,Dense,provisional_heuristic,,L2834.1,S-ba69c4e0,validation,property,servitudes
+Q-b55ebd1a24,What does indivisibility of a servitude mean in Fernando v. Fernando?,BM25,provisional_heuristic,,L2322.1,S-dcf1946c,validation,property,servitudes
+Q-b7d86b5100,I need to challenge the route on this plan. Where do the servitude cases deal with an intervening plot that owes no passage?,Hierarchical,provisional_heuristic,,L2283.1,S-1395a923,validation,property,servitudes
+Q-b94249d299,"Would a symbolic thali satisfy the custom in our community, and who has to prove what that custom requires?",Hybrid,provisional_heuristic,,L4736.1,S-e4df8a0e,validation,family,marriage formation
+Q-bd6b2cdce5,How did Sediris v. Roslin treat evidence of social ostracism?,BM25,provisional_heuristic,,L4714.1,S-fe825e62,validation,family,marriage formation
+Q-c554f75405,What is bigamy under the General Marriage Ordinance?,BM25,provisional_heuristic,,L0824.1,S-4f6e0820,validation,family,marriage formation
+Q-c7ced847de,"In Sophia Hamine v. Appuhamy, where does the discussion move from the wedding ritual to how the couple lived afterwards?",Hierarchical,provisional_heuristic,,L4737.1,S-abcfc793,validation,family,marriage formation
+Q-c89879aac3,I left one path owner out of the case. Can I add them?,Dense,provisional_heuristic,,L2472.1,S-fd742360,validation,property,servitudes
+Q-ca1604c880,My plot has no outlet to the road. How do I get across the next property?,Dense,provisional_heuristic,,L2273.1,S-430f731c,validation,property,servitudes
+Q-ca448e36c5,Where should a life-interest holder identify their claim if the partition plaint lists only the co-owners?,Hybrid,provisional_heuristic,,L2834.1,S-ba69c4e0,validation,property,servitudes
+Q-ce6a02d3b4,Which marriage presumption was considered in Thiagarajah v. Karthigesu?,BM25,provisional_heuristic,,L4713.1,S-0e123cee,validation,family,marriage formation
+Q-d05b070022,People stopped visiting my parents when they moved in together. What does that prove about whether they married?,Dense,provisional_heuristic,,L4714.1,S-fe825e62,validation,family,marriage formation
+Q-d41b62e02b,Can section 18 be used to add a servient owner after the defence objects that part of the path is outside the case?,Hybrid,provisional_heuristic,,L2472.1,S-fd742360,validation,property,servitudes
+Q-dba96f581d,How does the General Marriage Ordinance affect an older Thesawalamai rule about multiple wives?,Hybrid,provisional_heuristic,,L0056.1,S-b66a6676,validation,family,marriage formation
+Q-dbdd4c145a,"Which sources cover the false statement about the servitude, evidence that I relied on it and a remedy affecting the deed?",Hierarchical,provisional_heuristic,,L2483.1,S-4fe369c3,validation,property,servitudes
+Q-dca20aee6d,My first marriage was under the General Marriage Ordinance. Does converting to Islam change my capacity to marry someone else?,Hybrid,provisional_heuristic,,L0824.1,S-4f6e0820,validation,family,marriage formation
+Q-dfb2e8e34c,Our old deed mentions a path but the new one leaves it out. Have we lost the right to cross?,Dense,provisional_heuristic,,L2317.1,S-243f4059,validation,property,servitudes
+Q-e09f113b21,What is a way of necessity?,BM25,provisional_heuristic,,L2273.1,S-430f731c,validation,property,servitudes
+Q-e0f952a336,Would a way of necessity help me reach the public road without proving years of adverse use?,Hybrid,provisional_heuristic,,L2273.1,S-430f731c,validation,property,servitudes
+Q-e13b3b8fbf,What is meant by marriageable age?,BM25,provisional_heuristic,,L0079.1,S-ca31daad,validation,family,marriage formation
+Q-e31c9269a5,We had a traditional wedding. My husband won't help put it on record. How could I prove our relationship if the children and I need to inherit?,Dense,provisional_heuristic,,L3319.1,S-82cf9c22,validation,family,marriage formation
+Q-eb147d032a,What is rescission for misrepresentation about a servitude?,BM25,provisional_heuristic,,L2483.1,S-4fe369c3,validation,property,servitudes
+Q-ed3cf410ae,How is a praedial servitude classified for section 3 prescription?,BM25,provisional_heuristic,,L2294.1,S-4a5bd73b,validation,property,servitudes
+Q-ed786120bb,I need the cart-way decision about a diverted track. Which findings identify the original route and explain the remedy?,Hierarchical,provisional_heuristic,,L2243.1,S-4b278e92,validation,property,servitudes
+Q-f0708adb2a,Which case discusses a symbolic thali in a Hindu marriage?,BM25,provisional_heuristic,,L4736.1,S-e4df8a0e,validation,family,marriage formation
+Q-f1d44dcaaa,What is a prescriptive cart-way?,BM25,provisional_heuristic,,L2243.1,S-4b278e92,validation,property,servitudes
+Q-f77d30b1ba,My brother let someone use a path across the land we own together. Does his signature bind me?,Dense,provisional_heuristic,,L2385.1,S-17792852,validation,property,servitudes
+Q-fa2fd0fba7,My husband changed religion and says he can marry again although our first marriage has never ended. Where do I stand?,Dense,provisional_heuristic,,L0824.1,S-4f6e0820,validation,family,marriage formation
+Q-ff7dd7d440,How would a court weigh caste-based disapproval against habit and repute?,Hybrid,provisional_heuristic,,L0015.1,S-4fe67fbe,validation,family,marriage formation

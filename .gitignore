@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local course documents (not part of the project release)
+*Student Guide*.pdf
+Project Definition Document*.pdf
