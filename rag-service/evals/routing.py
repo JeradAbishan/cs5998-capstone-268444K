@@ -299,6 +299,15 @@ def select_classifiers(c):
     write_csv(OUT / "validation_policies.csv", val_rows)
 
 
+def single_threaded(pipeline):
+    """Use one thread at inference: identical predictions, but no thread start-up cost per question
+    (Random Forest routing fell from ~188 ms to ~35 ms per question)."""
+    model = pipeline.steps[-1][1]
+    if "n_jobs" in model.get_params():
+        model.set_params(n_jobs=1)
+    return pipeline
+
+
 def fit_utility_router(spec, rows, X, scale, stats, lam=0.0):
     return UtilityRouter(build_regressor(spec, stats).fit(list(X), ndcg_matrix(rows)), typical_latency(rows), scale, lam)
 
@@ -404,6 +413,7 @@ def final():
     else:
         deployed = fit_utility_router(spec, train, X_train, scale, stats, lam=config["decision_lam"])
         deployed.metadata = config["model"] | dict(decision_lam=config["decision_lam"])
+        single_threaded(deployed.regressor)
         expected = deployed.expected_ndcg(X_test)
         route_ms = routing_ms(deployed.regressor, X_test)
         routes = deployed.decide(expected)
