@@ -1,0 +1,90 @@
+{
+  "threshold": 0.8704,
+  "chosen_on": "validation + out-of-scope tuning questions (Youden's J)",
+  "escalation_ablation": {
+    "with_escalation": {
+      "answerable": {
+        "threshold": 0.8704,
+        "escalate": true,
+        "questions": 100,
+        "answer_rate": 0.6,
+        "escalation_rate": 0.41,
+        "supported_answer_rate": 0.5,
+        "unsupported_among_answered": 0.167,
+        "ndcg": 0.6968,
+        "median_ms": 1701.2,
+        "p95_ms": 3183.4
+      },
+      "out_of_scope": {
+        "threshold": 0.8704,
+        "escalate": true,
+        "questions": 20,
+        "abstention_rate": 0.9,
+        "false_answer_rate": 0.1,
+        "abstention_by_category": {
+          "non-legal": 1,
+          "other Sri Lankan law": 0.8,
+          "foreign family/property law": 0.8,
+          "in-domain, not in corpus": 1
+        },
+        "median_ms": 2952.9
+      }
+    },
+    "without_escalation": {
+      "answerable": {
+        "threshold": 0.8704,
+        "escalate": false,
+        "questions": 100,
+        "answer_rate": 0.59,
+        "escalation_rate": 0,
+        "supported_answer_rate": 0.49,
+        "unsupported_among_answered": 0.169,
+        "ndcg": 0.6732,
+        "median_ms": 1140.3,
+        "p95_ms": 1798.6
+      },
+      "out_of_scope": {
+        "threshold": 0.8704,
+        "escalate": false,
+        "questions": 20,
+        "abstention_rate": 0.9,
+        "false_answer_rate": 0.1,
+        "abstention_by_category": {
+          "non-legal": 1,
+          "other Sri Lankan law": 0.8,
+          "foreign family/property law": 0.8,
+          "in-domain, not in corpus": 1
+        },
+        "median_ms": 1053.8
+      }
+    }
+  },
+  "milestone2_threshold_0_5": {
+    "answerable": {
+      "threshold": 0.5,
+      "escalate": true,
+      "questions": 100,
+      "answer_rate": 0.74,
+      "escalation_rate": 0.27,
+      "supported_answer_rate": 0.56,
+      "unsupported_among_answered": 0.243,
+      "ndcg": 0.6909,
+      "median_ms": 1388.0,
+      "p95_ms": 3076.5
+    },
+    "out_of_scope": {
+      "threshold": 0.5,
+      "escalate": true,
+      "questions": 20,
+      "abstention_rate": 0.75,
+      "false_answer_rate": 0.25,
+      "abstention_by_category": {
+        "non-legal": 1,
+        "other Sri Lankan law": 0.8,
+        "foreign family/property law": 0.4,
+        "in-domain, not in corpus": 0.833
+      },
+      "median_ms": 2732.2
+    }
+  }
+}
