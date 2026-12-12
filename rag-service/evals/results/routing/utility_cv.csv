@@ -1,0 +1,8 @@
+model,cv_regret,cv_rmse
+Ridge · tfidf+qpp · alpha=3.0,0.1471,0.4391
+Ridge · emb+qpp · alpha=3.0,0.1418,0.4379
+Ridge · emb+qpp · alpha=30.0,0.139,0.4344
+RF · qpp · min_samples_leaf=10,0.1342,0.4407
+RF · emb+qpp · min_samples_leaf=10,0.1352,0.4317
+XGB · qpp · max_depth=2,0.1498,0.4443
+XGB · emb+qpp · max_depth=2,0.1545,0.4419

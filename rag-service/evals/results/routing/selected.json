@@ -1,0 +1,61 @@
+{
+  "family": "utility",
+  "model": {
+    "family": "RF",
+    "features": "qpp",
+    "params": {
+      "min_samples_leaf": 10
+    }
+  },
+  "decision_lam": 0.25,
+  "fallback": "Hybrid",
+  "latency_scale_ms": 2165.9,
+  "meets_target_on_validation": true,
+  "validation": {
+    "router_v2": {
+      "model": "RF \u00b7 qpp \u00b7 min_samples_leaf=10",
+      "decision_lam": 0.25,
+      "share_BM25": 0.09,
+      "share_Dense": 0.86,
+      "share_Hybrid": 0.05,
+      "share_Hierarchical": 0.0,
+      "ndcg": 0.618,
+      "median_ms": 1408.6,
+      "p95_ms": 2191.4,
+      "oracle_regret": 0.0604,
+      "ndcg_loss": 0.0074,
+      "latency_reduction": 0.2734,
+      "family": "utility"
+    },
+    "best_fixed": {
+      "system": "Hybrid",
+      "ndcg": 0.6254,
+      "median_ms": 1938.7,
+      "p95_ms": 2914.1,
+      "oracle_regret": 0.053
+    },
+    "router_v1": {
+      "ndcg": 0.5721,
+      "median_ms": 1335.3,
+      "p95_ms": 2170.3,
+      "oracle_regret": 0.1064,
+      "ndcg_loss": 0.0533,
+      "latency_reduction": 0.3112
+    },
+    "heuristic": {
+      "ndcg": 0.5978,
+      "median_ms": 1469.7,
+      "p95_ms": 2173.0,
+      "oracle_regret": 0.0806,
+      "ndcg_loss": 0.0276,
+      "latency_reduction": 0.2419
+    },
+    "validation_rmse_by_strategy": {
+      "BM25": 0.4161,
+      "Dense": 0.4375,
+      "Hybrid": 0.4086,
+      "Hierarchical": 0.4695
+    }
+  },
+  "selection_rule": "among settings with nDCG@10 loss <= 0.02 vs the best fixed strategy on validation (both families), those within 1% of the largest median-latency reduction count as equally fast and the most relevant is chosen; models are chosen by 5-fold topic-grouped CV utility regret on train"
+}
