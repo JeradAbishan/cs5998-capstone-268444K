@@ -29,7 +29,8 @@ comparable within this environment.
 | Sentence embeddings (384-d) | `sentence-transformers/all-MiniLM-L6-v2` | `1110a243fdf4706b3f48f1d95db1a4f5529b4d41` |
 | Reranker (cross-encoder) | `cross-encoder/ms-marco-MiniLM-L6-v2` | `233902d25c440f23af6f7d6e94d2946bac0bee0a` |
 | Answer generator (external API) | Google `gemini-3.1-flash-lite`, free tier | Hosted model, no revision pinning available |
-| Strategy router | `rag-service/model/legal_retrieval_router.joblib` (scikit-learn 1.6.1) | Committed artefact |
+| Strategy router v2 (final) | `rag-service/model/legal_retrieval_router_v2.joblib` (scikit-learn 1.6.1) | Committed artefact |
+| Strategy router v1 (Milestone 2) | `rag-service/model/legal_retrieval_router.joblib` (scikit-learn 1.6.1) | Committed artefact |
 
 Model revisions are pinned in `app/rag/embeddings/encoder.py` and `app/rag/retrieval/reranker.py`,
 so a fresh download fetches the same weights.

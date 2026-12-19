@@ -34,7 +34,7 @@ The best fixed strategy was chosen on validation: Hybrid. Relevance uses duplica
 - **Measured labels help.** Router v2 cuts router v1's loss from 0.090 to 0.034. Router v1 was trained on rubric labels that matched the best strategy for only 27% of questions.
 - **Headroom remains.** The oracle beats Hybrid on relevance (0.738) and speed (720 ms), so better per-question choices are possible in principle.
 
-**How router v2 works.** Classifiers trained on the measured "best" strategy did poorly: logistic regression, random forest and XGBoost all had cross-validated utility regret ≥ 0.155, against 0.097 for the rule-based router. The cost of a wrong route is asymmetric, and a classification target ignores that. Router v2 instead predicts the expected nDCG@10 of every strategy from pre-retrieval query-performance features: IDF statistics, out-of-vocabulary rate, legal-reference cues and question word. It then picks the strategy with the best expected nDCG minus a latency penalty (λ = 0.25). The model is a random forest (300 trees, `min_samples_leaf=10`), chosen by topic-grouped 5-fold cross-validation on train.
+**How router v2 works.** Classifiers trained on the measured "best" strategy did poorly. Logistic regression, random forest and XGBoost were tried at 16 label settings, and at every one the best classifier had a higher cross-validated utility regret than the rule-based router (0.149–0.174 against 0.097–0.145). The cost of a wrong route is asymmetric, and a classification target ignores that. Router v2 instead predicts the expected nDCG@10 of every strategy from pre-retrieval query-performance features: IDF statistics, out-of-vocabulary rate, legal-reference cues and question word. It then picks the strategy with the best expected nDCG minus a latency penalty (λ = 0.25). The model is a random forest (300 trees, `min_samples_leaf=10`), chosen by topic-grouped 5-fold cross-validation on train.
 
 ### 2. Evidence check, escalation and abstention (test)
 
@@ -46,7 +46,7 @@ The evidence threshold of 0.87 was tuned on validation by Youden's J (AUC 0.775)
 | Threshold 0.87, no escalation | 59% | 16.9% | 90% | 0.673 | 1140 |
 | Threshold 0.5 (Milestone 2) | 74% | 24.3% | 75% | 0.691 | 1388 |
 
-"Unsupported among answered" means the system answered but the gold passage was not in its top-5 evidence. Escalation raises nDCG by 0.024 at a cost of about 560 ms. The tuned threshold cuts unsupported answers by about a third and abstains on 90% of out-of-scope questions. The cost is answering fewer in-scope questions.
+"Unsupported among answered" means the system answered but the gold passage was not in its top-5 evidence. Latencies in this table exclude the routing step (33 ms median). Escalation raises nDCG by 0.024 at a cost of about 560 ms. The tuned threshold cuts unsupported answers by about a third and abstains on 90% of out-of-scope questions. The cost is answering fewer in-scope questions.
 
 ### 3. Ablations (test)
 
