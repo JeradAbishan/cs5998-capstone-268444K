@@ -4,7 +4,8 @@
 
 .DESCRIPTION
   Default: recompute all analyses, tables and figures from the committed ranking logs (about 45
-  minutes, mostly the router cross-validation) in rag-service/evals/results/. Relevance metrics
+  minutes, mostly the router cross-validation) in rag-service/evals/results/. The first run downloads
+  the two revision-pinned MiniLM models (about 170 MB); router selection embeds the questions. Relevance metrics
   and strategy latencies come from the logs, so they reproduce exactly; only router v2's own
   routing time (tens of milliseconds) is re-timed.
 
@@ -42,7 +43,6 @@ try {
     }
 
     if ($Full) {
-        $env:HF_HUB_OFFLINE = ""
         Step "Start PostgreSQL 17 + pgvector" { docker compose -f compose.yaml up -d --wait }
         foreach ($db in "legal_bench", "legal_bench_section") {
             docker exec newfolder-postgres-1 createdb -U legal $db 2>$null
@@ -62,8 +62,6 @@ try {
             foreach ($split in "validation", "test") { Invoke-Python -m evals.retrieval_benchmark run $split }
         }
         $env:BENCH_VARIANT = ""; $env:BENCH_DATABASE_URL = $main
-    } else {
-        $env:HF_HUB_OFFLINE = "1"
     }
 
     Step "Benchmark summaries (best fixed strategy chosen on validation)" {
