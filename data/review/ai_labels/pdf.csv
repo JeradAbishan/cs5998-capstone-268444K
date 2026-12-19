@@ -1,0 +1,122 @@
+judge_no,query_id,passage_id,verdict,note
+1,P-62b33138ee,251,N,nullity / prohibited degrees
+2,P-62b33138ee,191,N,void marriages
+3,P-62b33138ee,274,N,registration evidence
+4,P-62b33138ee,148,N,"divorce procedure in the CPC, no grounds"
+5,P-62b33138ee,214,N,nullity and consent
+6,P-62b33138ee,150,P,says Roman-Dutch provisions also count as divorce grounds; no s.19 grounds
+7,P-62b33138ee,258,N,English voidable grounds
+8,P-62b33138ee,149,N,scope of the ordinance
+9,P-62b33138ee,275,N,Kandyan registration
+10,P-3b0a0112c0,311,Y,
+11,P-3b0a0112c0,310,P,introduces the three property categories
+12,P-3b0a0112c0,312,P,refers to the half-share on intestacy; no definition
+13,P-3b0a0112c0,294,N,
+14,P-3b0a0112c0,315,N,
+15,P-3b0a0112c0,328,N,"s.6 reform, not Thediathetam"
+16,P-3b0a0112c0,169,N,
+17,P-3b0a0112c0,215,N,
+18,P-1eb25fc0be,312,P,introduces Kandyan succession; cut off before the answer
+19,P-1eb25fc0be,302,Y,
+20,P-1eb25fc0be,32,N,
+21,P-1eb25fc0be,320,N,
+22,P-1eb25fc0be,313,Y,
+23,P-1eb25fc0be,211,N,
+24,P-1eb25fc0be,311,N,
+25,P-1eb25fc0be,5,P,mentions the binna/diga system only
+26,P-1eb25fc0be,33,P,names the 1938 ordinance on Kandyan inheritance
+27,P-1eb25fc0be,277,P,presumption of diga marriage; not inheritance
+28,P-64ddeacdb8,206,N,
+29,P-64ddeacdb8,199,N,
+30,P-64ddeacdb8,324,Y,
+31,P-64ddeacdb8,178,N,
+32,P-64ddeacdb8,323,P,introduces the PDVA orders; cut off before the duration
+33,P-64ddeacdb8,321,N,
+34,P-64ddeacdb8,293,N,mentions the PDVA only in passing
+35,P-64ddeacdb8,196,N,
+36,P-64ddeacdb8,176,N,
+37,P-aa7355b8a0,229,N,
+38,P-aa7355b8a0,230,N,
+39,P-aa7355b8a0,212,N,
+40,P-aa7355b8a0,316,Y,
+41,P-aa7355b8a0,224,N,
+42,P-aa7355b8a0,321,N,
+43,P-aa7355b8a0,227,N,
+44,P-aa7355b8a0,211,N,
+45,P-457da073fb,230,N,
+46,P-457da073fb,229,N,
+47,P-457da073fb,207,N,"marriage age, not adoption"
+48,P-457da073fb,211,N,
+49,P-457da073fb,321,Y,
+50,P-457da073fb,212,N,
+51,P-457da073fb,225,N,
+52,P-457da073fb,320,P,introduces the adoption ordinance; cut off before the age conditions
+53,P-457da073fb,322,N,other adoption regimes
+54,P-a20cee6e93,314,N,
+55,P-a20cee6e93,154,N,
+56,P-a20cee6e93,302,P,introduces Muslim marriage law; cut off before the answer
+57,P-a20cee6e93,157,N,
+58,P-a20cee6e93,299,N,general-law monogamy
+59,P-a20cee6e93,156,N,
+60,P-a20cee6e93,175,N,bigamy offence generally
+61,P-a20cee6e93,303,Y,
+62,P-a20cee6e93,294,N,
+63,P-a20cee6e93,326,N,MMDA reform; polygyny not in this passage
+64,P-a20cee6e93,304,N,other MMDA rules
+65,P-a20cee6e93,174,P,implies Muslim men may marry again; no number or notice
+66,P-a20cee6e93,107,N,
+67,P-5df39c7d3c,59,Y,
+68,P-5df39c7d3c,93,Y,
+69,P-5df39c7d3c,62,P,cohabitation as the key element; related context
+70,P-5df39c7d3c,61,P,presumption and its rebuttal
+71,P-5df39c7d3c,91,P,limits of the presumption
+72,P-5df39c7d3c,53,Y,"a prior public ceremony is required, so cohabitation alone is not enough"
+73,P-5df39c7d3c,77,P,presumption may be formed; not the full answer
+74,P-54db1385e7,267,N,
+75,P-54db1385e7,138,P,brokerage-type contracts and a dissent; not the agent's fee
+76,P-54db1385e7,135,P,distinguishes a father's covenant from brokerage contracts
+77,P-54db1385e7,131,P,older view that such agreements were enforceable
+78,P-54db1385e7,137,Y,
+79,P-54db1385e7,136,P,Livera v Gonsalves facts; holding cut off
+80,P-54db1385e7,113,N,"promissory note case, different issue"
+81,P-ff4cdd3d0b,186,Y,
+82,P-ff4cdd3d0b,290,N,
+83,P-ff4cdd3d0b,288,N,
+84,P-ff4cdd3d0b,187,Y,
+85,P-ff4cdd3d0b,280,N,
+86,P-ff4cdd3d0b,185,P,what a death-bed marriage is; not its effect
+87,P-ff4cdd3d0b,261,P,s.40 death-bed marriages; not their effect
+88,P-26ff08ddf7,246,P,historical prohibition; cut off before the answer
+89,P-26ff08ddf7,255,Y,
+90,P-26ff08ddf7,254,P,prohibited during the wife's lifetime; cut off before the answer
+91,P-26ff08ddf7,248,Y,
+92,P-26ff08ddf7,247,P,English reform; cut off before the Sri Lankan position
+93,P-9eeff82cb2,229,P,under-18 bar overrides consent; not the 18+ question
+94,P-9eeff82cb2,230,P,"consent needed under 18, implying not at 18+"
+95,P-9eeff82cb2,207,P,who consents for a person under 18
+96,P-9eeff82cb2,222,P,age of majority and marriage both 18
+97,P-9eeff82cb2,212,Y,
+98,P-9eeff82cb2,231,Y,
+99,P-9eeff82cb2,225,Y,
+100,P-76efc92458,269,P,preliminaries and notice sections; cut off before the caveat procedure
+101,P-76efc92458,234,N,
+102,P-76efc92458,274,N,
+103,P-76efc92458,278,N,
+104,P-76efc92458,280,N,heading mentions a caveat; text is about registration
+105,P-76efc92458,272,N,
+106,P-76efc92458,268,N,
+107,P-b3fb620007,234,N,
+108,P-b3fb620007,238,Y,lunatic may validly marry in a lucid interval; capacity to consent is the test
+109,P-b3fb620007,222,N,
+110,P-b3fb620007,235,Y,
+111,P-b3fb620007,193,N,
+112,P-b3fb620007,237,Y,
+113,P-b3fb620007,236,Y,
+114,P-b3fb620007,192,N,
+115,P-b3fb620007,144,P,"lists insanity among nullity grounds, without explanation"
+116,P-b3fb620007,221,N,
+117,P-6dbbf06b8f,69,P,introduces the thali; cut off
+118,P-6dbbf06b8f,97,Y,
+119,P-6dbbf06b8f,72,Y,
+120,P-6dbbf06b8f,70,Y,
+121,P-6dbbf06b8f,96,Y,states the Ratnamma holding
