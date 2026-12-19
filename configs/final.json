@@ -1,0 +1,53 @@
+{
+  "_about": "Frozen LexAdaptive configuration scored once on the test split. Every value was chosen on train/validation; the router was committed (013eb0a) before test was scored. tests/unit/test_final_config.py checks this file against the code and the saved selection.",
+  "corpus": {
+    "passage_words": 100,
+    "passage_stride_words": 80,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "embedding_dimensions": 384
+  },
+  "retrieval": {
+    "strategies": ["BM25", "Dense", "Hybrid", "Hierarchical"],
+    "candidates": 16,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "rrf_k": 60,
+    "hierarchical_sections": 3,
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "reranker_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "evidence_passages": 5
+  },
+  "router": {
+    "version": "v2",
+    "file": "rag-service/model/legal_retrieval_router_v2.joblib",
+    "family": "utility",
+    "model": "RandomForestRegressor, 300 trees, min_samples_leaf=10, one output per strategy (expected nDCG@10)",
+    "features": "pre-retrieval query-performance features (qpp)",
+    "decision": "argmax over strategies of expected nDCG@10 - lambda * typical_ms / latency_scale_ms",
+    "decision_lambda": 0.25,
+    "latency_scale_ms": 2165.9,
+    "fallback_strategy": "Hybrid",
+    "seed": 42,
+    "inference_threads": 1
+  },
+  "adaptive_loop": {
+    "evidence_threshold": 0.87,
+    "threshold_source": "Youden's J on validation (AUC 0.775); exact optimum 0.8704",
+    "escalation": "if the top-5 evidence of the routed strategy is below the threshold, retry once with Hybrid (Hierarchical if Hybrid was the routed strategy), merge the two candidate sets, then abstain if the best evidence is still below the threshold",
+    "milestone2_threshold": 0.5
+  },
+  "generation": {
+    "model": "gemini-3.1-flash-lite",
+    "structured_output": "json_schema (claims with cited passage IDs)",
+    "max_retries": 2,
+    "timeout_s": 45
+  },
+  "evaluation": {
+    "splits": {"train": 800, "validation": 100, "test": 100},
+    "out_of_scope": {"tuning": 10, "heldout": 20},
+    "primary_metric": "nDCG@10 (duplicate-aware gold)",
+    "target": "median latency at least 15% lower with nDCG@10 loss at most 0.02 vs the best fixed strategy chosen on validation",
+    "bootstrap": "scenario-cluster bootstrap, 10,000 draws, seed 42"
+  }
+}

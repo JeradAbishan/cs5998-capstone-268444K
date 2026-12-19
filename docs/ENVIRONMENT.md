@@ -38,5 +38,7 @@ so a fresh download fetches the same weights.
 
 | Where | Seed |
 |---|---|
-| Router training and selection (`notebooks/legal_retrieval_router.ipynb`) | `SEED = 2718` |
-| Retrieval benchmark bootstrap (`rag-service/evals/retrieval_benchmark.py`) | `SEED = 42` |
+| Router v1 training (`notebooks/legal_retrieval_router.ipynb`, Milestone 2) | `SEED = 2718` |
+| Retrieval benchmark: query order and scenario bootstrap (`rag-service/evals/retrieval_benchmark.py`) | `SEED = 42` |
+| Router v2: model fitting and cross-validation (`rag-service/evals/routing.py`, reuses the benchmark seed) | `SEED = 42` |
+| Out-of-scope tuning/held-out split and the 40-question answer sample (`evals/answers.py`) | `42` |
