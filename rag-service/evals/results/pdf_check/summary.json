@@ -1,7 +1,7 @@
 {
   "questions": 15,
-  "judgments_complete": false,
-  "judged_passages": 0,
+  "judgments_complete": true,
+  "judged_passages": 121,
   "route_counts": {
     "BM25": 2,
     "Dense": 13,
@@ -11,30 +11,48 @@
   "systems": {
     "BM25": {
       "page_hit": 0.933,
-      "median_ms": 2606.0
+      "p_at_5": 0.56,
+      "top1_relevant": 0.867,
+      "ndcg_at_5": 0.763,
+      "median_ms": 984.2
     },
     "Dense": {
       "page_hit": 0.933,
-      "median_ms": 2540.4
+      "p_at_5": 0.64,
+      "top1_relevant": 0.867,
+      "ndcg_at_5": 0.854,
+      "median_ms": 1000.7
     },
     "Hybrid": {
       "page_hit": 0.933,
-      "median_ms": 2837.2
+      "p_at_5": 0.613,
+      "top1_relevant": 0.867,
+      "ndcg_at_5": 0.845,
+      "median_ms": 1086.5
     },
     "Hierarchical": {
       "page_hit": 0.867,
-      "median_ms": 2414.3
+      "p_at_5": 0.573,
+      "top1_relevant": 0.867,
+      "ndcg_at_5": 0.799,
+      "median_ms": 941.1
     },
     "Router v2": {
       "page_hit": 0.933,
-      "median_ms": 2713.9
+      "p_at_5": 0.64,
+      "top1_relevant": 0.867,
+      "ndcg_at_5": 0.854,
+      "median_ms": 1040.4
     }
   },
   "adaptive_loop": {
     "threshold": 0.87,
     "answer_rate": 0.867,
     "escalation_rate": 0.133,
-    "median_ms": 2792.2
+    "median_ms": 1040.4,
+    "answered_with_relevant_evidence": 1,
+    "answered_with_fully_relevant_evidence": 0.846,
+    "abstained_with_relevant_passage_in_top5": 2
   },
-  "note": "page_hit: a top-5 passage comes from the page the question was drafted from (proxy). p_at_5 / top1_relevant / ndcg_at_5 use the pooled hand judgments (Y=1, P=0.5)."
+  "note": "page_hit: a top-5 passage comes from the page the question was drafted from (proxy). p_at_5 / top1_relevant / ndcg_at_5 use the pooled relevance labels (Y=1, P=0.5): Claude as LLM judge, checked against the student's blinded sample (results/review)."
 }

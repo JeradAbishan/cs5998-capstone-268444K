@@ -1,0 +1,109 @@
+{
+  "citation_support": {
+    "Fixed Hybrid baseline": {
+      "claims": {
+        "S": 0.909,
+        "P": 0.091,
+        "U": 0.0,
+        "n": 44
+      },
+      "answers": 23,
+      "answers_all_supported": 0.913,
+      "answers_with_unsupported": 0
+    },
+    "LexAdaptive (router v2)": {
+      "claims": {
+        "S": 0.86,
+        "P": 0.14,
+        "U": 0.0,
+        "n": 43
+      },
+      "answers": 24,
+      "answers_all_supported": 0.792,
+      "answers_with_unsupported": 0
+    },
+    "all": {
+      "claims": {
+        "S": 0.885,
+        "P": 0.115,
+        "U": 0.0,
+        "n": 87
+      }
+    }
+  },
+  "gold_validity": {
+    "validation": {
+      "Y": 0.9,
+      "P": 0.1,
+      "N": 0.0,
+      "n": 100
+    },
+    "test": {
+      "Y": 0.9,
+      "P": 0.1,
+      "N": 0.0,
+      "n": 100
+    }
+  },
+  "robustness_to_gold_validity": {
+    "validation": {
+      "all": {
+        "questions": 100,
+        "router_v2": 0.618,
+        "BM25": 0.5995,
+        "Dense": 0.5697,
+        "Hybrid": 0.6254,
+        "Hierarchical": 0.4189,
+        "router_v2_loss_vs_hybrid": 0.0074
+      },
+      "gold_Y_only": {
+        "questions": 90,
+        "router_v2": 0.6173,
+        "BM25": 0.5967,
+        "Dense": 0.5636,
+        "Hybrid": 0.6255,
+        "Hierarchical": 0.421,
+        "router_v2_loss_vs_hybrid": 0.0082
+      },
+      "gold_Y_or_P": {
+        "questions": 100,
+        "router_v2": 0.618,
+        "BM25": 0.5995,
+        "Dense": 0.5697,
+        "Hybrid": 0.6254,
+        "Hierarchical": 0.4189,
+        "router_v2_loss_vs_hybrid": 0.0074
+      }
+    },
+    "test": {
+      "all": {
+        "questions": 100,
+        "router_v2": 0.6732,
+        "BM25": 0.6307,
+        "Dense": 0.665,
+        "Hybrid": 0.7074,
+        "Hierarchical": 0.5145,
+        "router_v2_loss_vs_hybrid": 0.0342
+      },
+      "gold_Y_only": {
+        "questions": 90,
+        "router_v2": 0.7035,
+        "BM25": 0.6598,
+        "Dense": 0.702,
+        "Hybrid": 0.7454,
+        "Hierarchical": 0.5494,
+        "router_v2_loss_vs_hybrid": 0.0419
+      },
+      "gold_Y_or_P": {
+        "questions": 100,
+        "router_v2": 0.6732,
+        "BM25": 0.6307,
+        "Dense": 0.665,
+        "Hybrid": 0.7074,
+        "Hierarchical": 0.5145,
+        "router_v2_loss_vs_hybrid": 0.0342
+      }
+    }
+  },
+  "note": "All rates use the AI labels (Claude as LLM judge, docs/labeling_guidelines.md); see agreement.json for their agreement with the student's blinded sample."
+}

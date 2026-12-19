@@ -2,18 +2,19 @@
 
 The benchmark corpus is short Q&A records; this check asks whether the frozen system still behaves
 sensibly on real, long legal documents (58 OCR'd/extracted pages, 328 passages in the app database).
-There is no gold label here, so relevance is judged by hand on a pooled, blinded sheet:
+There is no gold label here, so relevance is labelled on a pooled, blinded sheet:
 
     run    - for every question, run all four strategies (search 16 + rerank) against the app
              database, log rankings and latencies, and write the judgment sheet: the union of each
              strategy's top 5 passages, shuffled so the judge cannot tell which system found them.
     retime - re-measure latencies on an idle machine; rankings must match the log exactly.
-    score  - after the sheet is filled (Y relevant, P partly, N not), score every strategy, router v2
-             and the full adaptive loop (threshold 0.87 with escalation). The sheet quotes the PDFs,
-             so it is git-ignored; score copies the labels without the text to pdf_check_labels.csv.
+    score  - score every strategy, router v2 and the full adaptive loop (threshold 0.87 with
+             escalation) with the relevance labels (Y relevant, P partly, N not).
 
-Before judgments exist, `score` reports a proxy: whether a top-5 passage comes from the page the
-question was drafted from.
+The sheet quotes the PDFs, so it is git-ignored. Claude labelled every passage on it as an LLM judge
+(docs/labeling_guidelines.md); the labels, without the text, are in data/review/ai_labels/pdf.csv,
+and evals/review.py checks them against the student's blinded sample. `score` also reports a proxy
+that needs no labels: whether a top-5 passage comes from the page the question was drafted from.
 
     python -m evals.pdf_check run
     python -m evals.pdf_check retime
@@ -35,9 +36,9 @@ SERVICE = Path(__file__).resolve().parents[1]
 DATA = SERVICE.parent / "data"
 QUESTIONS = DATA / "pdf_check_questions.csv"
 # The sheet quotes the uploaded PDFs (possibly copyrighted), so it stays local and git-ignored;
-# score() writes the text-free labels file that is committed.
+# the committed labels file carries only ids and verdicts.
 SHEET = DATA / "review" / "private" / "pdf_check_judgments.csv"
-LABELS = DATA / "review" / "pdf_check_labels.csv"
+LABELS = DATA / "review" / "ai_labels" / "pdf.csv"
 RESULTS = SERVICE / "evals" / "results" / "pdf_check"
 LOG = RESULTS / "rankings.jsonl"
 CANDIDATES, POOL_DEPTH, K = 16, 5, 5
@@ -124,12 +125,18 @@ def retime():
     decide("warm-up")
     meta = {q["query_id"]: q for q in questions()}
     entries = [json.loads(line) for line in LOG.open(encoding="utf-8")]
+    # Routing is timed in its own pass, as in the benchmark (evals/routing.py) and as in the app,
+    # where it is the first step of a request. Timed straight after an embedding call it ran at
+    # 57-80 ms instead of 31-35 ms on the development laptop, probably because PyTorch's worker
+    # threads were still busy.
+    for e in entries:
+        question = meta[e["query_id"]]["question"]
+        t = time.perf_counter(); routed = decide(question)[0]; e["route_ms"] = round(1000 * (time.perf_counter() - t), 2)
+        assert routed == e["routed"], e["query_id"]
     rng = random.Random(f"{SEED}:pdf_check:retime")
     for e in entries:
         question = meta[e["query_id"]]["question"]
         t = time.perf_counter(); vec = encoder.embed([question])[0]; e["embed_ms"] = round(1000 * (time.perf_counter() - t), 2)
-        t = time.perf_counter(); routed = decide(question)[0]; e["route_ms"] = round(1000 * (time.perf_counter() - t), 2)
-        assert routed == e["routed"], e["query_id"]
         order = ROUTES[:]
         rng.shuffle(order)
         for s in order:
@@ -163,23 +170,19 @@ def score():
         where = dict(db.execute("SELECT p.id, s.title || '|' || s.section FROM legal_passages p "
                                 "JOIN legal_sections s ON p.section_id = s.id").fetchall())
     judged = {}
-    source = SHEET if SHEET.exists() else LABELS
-    if source.exists():
-        with source.open(encoding="utf-8-sig") as f:
-            for r in csv.DictReader(f):
-                v = r["relevant"].strip().upper()[:1]
-                if v:
-                    if v not in GAIN:
-                        sys.exit(f"judge_no {r['judge_no']}: use Y, P or N (got {r['relevant']!r})")
-                    judged[(r["query_id"], int(r["passage_id"]))] = GAIN[v]
-    if source == SHEET and judged:
-        with SHEET.open(encoding="utf-8-sig") as f:
-            labelled = [{k: r[k] for k in ("judge_no", "query_id", "passage_id", "document", "page", "relevant", "note")}
-                        for r in csv.DictReader(f)]
-        with LABELS.open("w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=list(labelled[0]))
-            w.writeheader()
-            w.writerows(labelled)
+    if LABELS.exists():
+        with LABELS.open(encoding="utf-8-sig") as f:
+            labels = list(csv.DictReader(f))
+        if SHEET.exists():  # the labels must line up with the sheet they were made on
+            with SHEET.open(encoding="utf-8-sig") as f:
+                sheet = {r["judge_no"]: (r["query_id"], r["passage_id"]) for r in csv.DictReader(f)}
+            if {r["judge_no"]: (r["query_id"], r["passage_id"]) for r in labels} != sheet:
+                sys.exit(f"{LABELS} does not match the judgment sheet {SHEET}")
+        for r in labels:
+            v = r["verdict"].strip().upper()
+            if v not in GAIN:
+                sys.exit(f"judge_no {r['judge_no']}: use Y, P or N (got {r['verdict']!r})")
+            judged[(r["query_id"], int(r["passage_id"]))] = GAIN[v]
     complete = all((e["query_id"], pid) in judged for e in entries for s in ROUTES
                    for pid, _, _ in e["strategies"][s]["ranked"][:POOL_DEPTH])
 
@@ -214,21 +217,28 @@ def score():
     adaptive = []
     for e in entries:
         r = replay(e, e["routed"], THRESHOLD)
-        evidence_ok = complete and any(judged.get((e["query_id"], pid), 0) > 0 for pid in r["evidence"])
-        adaptive.append(dict(answered=r["answered"], escalated=r["escalated"], supported=evidence_ok,
+        gain = lambda pid: judged.get((e["query_id"], pid), 0)
+        adaptive.append(dict(answered=r["answered"], escalated=r["escalated"],
+                             supported=complete and any(gain(pid) > 0 for pid in r["evidence"]),
+                             fully_supported=complete and any(gain(pid) == 1.0 for pid in r["evidence"]),
+                             relevant_in_top5=complete and any(gain(pid) == 1.0 for pid in r["shown"][:K]),
                              ms=r["ms"] + e["route_ms"]))
     answered = [a for a in adaptive if a["answered"]]
     loop = dict(threshold=THRESHOLD, answer_rate=round(mean(a["answered"] for a in adaptive), 3),
                 escalation_rate=round(mean(a["escalated"] for a in adaptive), 3),
                 median_ms=round(median(a["ms"] for a in adaptive), 1))
+    if complete and answered:
+        loop["answered_with_relevant_evidence"] = round(mean(a["supported"] for a in answered), 3)  # Y or P
+        loop["answered_with_fully_relevant_evidence"] = round(mean(a["fully_supported"] for a in answered), 3)  # Y
     if complete:
-        loop["answered_with_relevant_evidence"] = round(mean(a["supported"] for a in answered), 3) if answered else None
+        loop["abstained_with_relevant_passage_in_top5"] = sum(a["relevant_in_top5"] for a in adaptive if not a["answered"])
     routes = {s: sum(e["routed"] == s for e in entries) for s in ROUTES}
 
     out = dict(questions=len(entries), judgments_complete=complete, judged_passages=len(judged),
                route_counts=routes, systems=summary, adaptive_loop=loop,
                note=("page_hit: a top-5 passage comes from the page the question was drafted from (proxy). "
-                     "p_at_5 / top1_relevant / ndcg_at_5 use the pooled hand judgments (Y=1, P=0.5)."))
+                     "p_at_5 / top1_relevant / ndcg_at_5 use the pooled relevance labels (Y=1, P=0.5): "
+                     "Claude as LLM judge, checked against the student's blinded sample (results/review)."))
     (RESULTS / "summary.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
     print(json.dumps(out, indent=2))
 

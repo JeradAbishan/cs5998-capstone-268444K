@@ -67,16 +67,27 @@ The evidence threshold of 0.87 was tuned on validation by Youden's J (AUC 0.775)
 | Median generation time | 1.5 s | 1.3 s |
 | Mean tokens (input / output) | 657 / 132 | 658 / 141 |
 | Generator failures (fallback used) | 0 | 0 |
+| Claims fully supported by the cited passage | 86.0% (37 of 43) | 90.9% (40 of 44) |
+| Claims not supported by the cited passage | 0 | 0 |
+| Answers whose every claim is fully supported | 79.2% (19 of 24) | 91.3% (21 of 23) |
 
-The claim-level citation audit is a blinded sheet ([data/review/citation_audit.csv](data/review/citation_audit.csv)); section 6 explains how it was labelled and checked.
+The claim rows come from a blinded citation audit ([data/review/citation_audit.csv](data/review/citation_audit.csv)), labelled by an AI judge and checked by the student (section 6). No claim from either system was unsupported (0 of 87; the 95% upper bound is 3.4% by the rule of three). Seven of the 10 partly supported claims connect points that the passage keeps separate; the other three add a detail the passage does not state or apply it to a different situation. The differences between the two systems are not significant (Fisher's exact test: p = 0.52 for claims, 0.42 for answers).
 
 ### 5. Real-document check (15 questions, two uploaded PDFs)
 
-The benchmark corpus is made of short Q&A records. To test real documents, 15 questions were asked over the 58 pages (328 passages) of two family-law PDFs indexed through the app ([rag-service/evals/pdf_check.py](rag-service/evals/pdf_check.py)). Relevance is judged by hand on a blinded pool made of each strategy's top 5 passages. The PDFs and the passage text are not committed, for copyright reasons; only the labels are ([data/review/pdf_check_labels.csv](data/review/pdf_check_labels.csv)).
+The benchmark corpus is made of short Q&A records. To test real documents, 15 questions were asked over the 58 pages (328 passages) of two family-law PDFs indexed through the app ([rag-service/evals/pdf_check.py](rag-service/evals/pdf_check.py)). Relevance was labelled on a blinded pool of 121 passages, made of each strategy's top 5 (section 6 explains the labelling). The PDFs and the passage text are not committed, for copyright reasons; only the labels are ([data/review/ai_labels/pdf.csv](data/review/ai_labels/pdf.csv)).
 
-- **Page proxy (before judgments):** every strategy except Hierarchical put the page each question was drafted from in its top 5 for 14 of 15 questions; Hierarchical managed 13.
-- **Same top passage:** on this small collection all four strategies return the same top passage for 10 of 15 questions, so routing matters much less than on the 10,026-passage benchmark.
-- **Abstentions:** with the 0.87 threshold the system would answer 13 of 15 questions. It would abstain on the protection-order question (top score 0.84) and the adoption-age question (0.45).
+| | BM25 | Dense | Hybrid | Hierarchical | Router v2 |
+| --- | --- | --- | --- | --- | --- |
+| nDCG@5 (relevant = 1, partly = 0.5) | 0.763 | **0.854** | 0.845 | 0.799 | **0.854** |
+| Precision@5 (relevant or partly) | 0.56 | 0.64 | 0.61 | 0.57 | 0.64 |
+| Top passage relevant or partly relevant | 13 of 15 | 13 of 15 | 13 of 15 | 13 of 15 | 13 of 15 |
+| Median ms | 984 | 1001 | 1087 | 941 | 1040 |
+
+- **Routing:** router v2 chose Dense for 13 questions and BM25 for 2, and matched the best fixed strategy. On this small collection every strategy costs about 1 s, mostly reranking, so routing saves no time; it adds a median of 38 ms.
+- **Same top passage:** all four strategies return the same top passage for 10 of 15 questions, so routing matters much less here than on the 10,026-passage benchmark.
+- **Page proxy (no labels needed):** every strategy except Hierarchical put the page each question was drafted from in its top 5 for 14 of 15 questions; Hierarchical managed 13.
+- **Evidence check:** with the 0.87 threshold the system answers 13 of 15 questions. Every answered question had at least a partly relevant passage in its evidence, and 11 of 13 had a fully relevant one. The two weaker answers (divorce grounds under section 19; objecting to an intended marriage) passed with reranker scores of 0.96–0.99, although no strategy had a fully relevant passage in its top 5. The system abstained on the other two even though a relevant passage was retrieved. The protection-order question's top passage scored 0.84, just under the threshold; for the adoption-age question the relevant passage ranked fourth, at 0.30. The threshold tuned on the benchmark therefore transfers only roughly to long textbook passages.
 
 ### 6. Review labels: an AI judge checked against a blinded human sample
 
@@ -90,6 +101,8 @@ Three review sheets were labelled in full by Claude (Anthropic), acting as an LL
 | All three | 90 | 92.2% | 0.85 | 96.7% |
 
 All 7 disagreements are one step apart on the scale; none sets "yes" against "no". The AI was stricter than the student on 2 citation claims and 3 PDF passages, and more lenient on 2 gold answers. Neither the AI nor the student marked any sampled citation claim unsupported. Overall κ = 0.85 is "almost perfect" agreement on the Landis–Koch scale, and 0.76 is "substantial". Source: [agreement.json](rag-service/evals/results/review/agreement.json).
+
+**Gold answers.** The AI judge found that 90% of the gold answers in validation and 90% in test answer their question, and 10% only partly; none fails. Of the 20 partial ones, 9 are "What is X?" questions whose gold answer discusses the term without defining it. The other 11 answer only part of the question, for example without naming the exact provision. On the 90 test questions whose gold answer is fully valid, router v2 scores 0.704 nDCG@10 against Hybrid's 0.745. That gap of 0.042 compares with 0.034 on all 100 questions, and the order of the five strategies is unchanged. On validation the gap is 0.008 (0.007 on all). The conclusions therefore do not depend on the partly valid gold answers. Source: [rates.json](rag-service/evals/results/review/rates.json).
 
 ### Figures
 
@@ -150,6 +163,8 @@ bash scripts/reproduce.sh                                             # add --fu
 
 The script creates `rag-service/.venv` from [rag-service/requirements.lock.txt](rag-service/requirements.lock.txt) if it is missing. The first run downloads the two revision-pinned MiniLM models (about 170 MB). `-Full` / `--full` also needs Docker.
 
+**Clean-room check (19 December 2026).** The default script was run in a fresh clone from GitHub, with a new environment built from the lock file, and completed end to end with the unit tests passing. Every relevance number came out identical. The same router model and λ were selected, and router v2 made the same 1,000 routing decisions ([data/predictions_v2.csv](data/predictions_v2.csv)). Only timings moved. For example, the router v2 test median was 1,182 ms (34% faster than Hybrid), against 1,379 ms (23%) in the frozen run, whose routing step had used several threads. An earlier attempt found a setup bug in the Windows script, which was fixed before this run.
+
 ### Reproducibility checklist (Student Guide Appendix A)
 
 | Item | Where |
@@ -161,6 +176,7 @@ The script creates `rag-service/.venv` from [rag-service/requirements.lock.txt](
 | Splits | 800 / 100 / 100 by scenario; out-of-scope 10 tuning / 20 held out |
 | Preprocessing | [notebooks/legal_data_preprocessing.ipynb](notebooks/legal_data_preprocessing.ipynb) |
 | Hyperparameters | [configs/final.json](configs/final.json), checked against the code by a unit test |
+| Independent rerun | Clean-room check above: a fresh clone and environment reproduced every relevance number |
 | Model architecture | MiniLM-L6-v2 embeddings (384-d) and the ms-marco-MiniLM-L6-v2 cross-encoder, both revision-pinned; random-forest router; Gemini model name |
 
 ## Run the application locally (Windows)
@@ -213,6 +229,7 @@ digram/        system architecture diagrams
 - **Small evaluation sets.** Test has 100 questions from 25 scenarios, so confidence intervals are wide; the relevance loss on test is not statistically distinguishable from zero.
 - **Benchmark corpus.** The benchmark corpus is the Q&A dataset's own answers, not full statutes or case law. Each record is short, which makes hierarchical search cheaper than it would be on long documents.
 - **Gold labels.** Gold evidence comes from the dataset. The AI judge found that 180 of the 200 validation and test gold answers answer their question and 20 do so only partly; none fails. The student's blinded sample agreed on 28 of 30 ([data/review/gold_evidence_review.csv](data/review/gold_evidence_review.csv), section 6).
+- **AI-judged review labels.** The citation, gold-answer and PDF relevance labels come from an LLM judge. The student checked 30 rows per sheet (κ 0.76–0.85), so the unchecked rows may contain errors.
 - **Shortcut risk.** Question length is the router's strongest feature, which may not transfer to differently written questions.
 - **Latency.** All latencies are from one CPU-only laptop.
 - **Not legal advice.** Outputs are informational only.
