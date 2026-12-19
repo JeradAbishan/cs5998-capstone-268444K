@@ -96,7 +96,7 @@ The Milestone 2 benchmark indexed source records as `L733.1`, while the split fi
 
 ## Data
 
-- **Source:** a public Sri Lankan legal question-answer dataset of 4,798 records covering family and property law (source repository: *link to be added*).
+- **Source:** a question-answer dataset of 4,798 records on Sri Lankan family and property law, created by a fellow student and shared privately. It is not a published dataset; a data card with its provenance and terms of use will be added.
 - **Preprocessing:** [notebooks/legal_data_preprocessing.ipynb](notebooks/legal_data_preprocessing.ipynb) recovers the records from a malformed JSON-lines file, profiles duplicates and citation conflicts, and curates 250 scenarios into 1,000 questions.
 - **Splits:** 800 train / 100 validation / 100 test, grouped by scenario so that no scenario crosses splits. Four topics never appear in training: marriage formation and servitudes (validation only), child custody and adoption and residential tenancy (test only). [scripts/rebuild_validation_split.py](scripts/rebuild_validation_split.py) regenerates `validation.csv` and first proves its method by rebuilding `train.csv` and `test.csv` byte for byte.
 - **Out-of-scope set:** [data/challenge.csv](data/challenge.csv) has 30 questions: non-legal, other Sri Lankan law, foreign family/property law, and in-domain questions not covered by the corpus. They are split 10 tuning / 20 held out. The questions were drafted with AI assistance and approved by the student on 12 Dec 2026; authorship is recorded in the file.
@@ -117,7 +117,7 @@ The Milestone 2 benchmark indexed source records as `L733.1`, while the split fi
 
 | Planned | Final state |
 | --- | --- |
-| Corpus of lawyer-provided scans processed by OCR | The router and benchmark use a 4,798-record public Sri Lankan legal Q&A dataset. Live documents are uploaded as PDFs, and scanned pages are OCR'd in the browser (Tesseract.js) |
+| Corpus of lawyer-provided scans processed by OCR | The router and benchmark use a 4,798-record Sri Lankan legal Q&A dataset created by a fellow student. Live documents are uploaded as PDFs, and scanned pages are OCR'd in the browser (Tesseract.js) |
 | Route labels from measured strategy performance | Done. The labels showed that a classifier is the wrong tool, so router v2 predicts each strategy's expected relevance instead |
 | Local Qwen3-1.7B generator, no API spend | Gemini API (free tier) with an extractive fallback. A local generator is left as future work |
 | Validation-tuned evidence threshold | Done: 0.87 by Youden's J on validation (Milestone 2 used a fixed 0.5) |
