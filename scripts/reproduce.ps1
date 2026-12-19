@@ -24,19 +24,21 @@ function Step($title, [scriptblock]$action) {
     & $action
     if ($LASTEXITCODE -and $LASTEXITCODE -ne 0) { throw "Step failed: $title (exit $LASTEXITCODE)" }
 }
-function Py { & $python @args; if ($LASTEXITCODE -ne 0) { throw "python $args failed" } }
+function Invoke-Python { & $python @args; if ($LASTEXITCODE -ne 0) { throw "python $args failed" } }
 
 if (-not (Test-Path $python)) {
     Step "Create the Python environment (exact versions)" {
-        py -3.12 -m venv (Join-Path $service ".venv")
-        & $python -m pip install -r (Join-Path $service "requirements.lock.txt")
+        # py.exe, not py: PowerShell names are case-insensitive, so a bare "py" could resolve to a function.
+        py.exe -3.12 -m venv (Join-Path $service ".venv")
+        if ($LASTEXITCODE -ne 0) { throw "Could not create the virtual environment (is Python 3.12 installed?)" }
+        Invoke-Python -m pip install -r (Join-Path $service "requirements.lock.txt")
     }
 }
 
 Push-Location $service
 try {
     Step "Rebuild and verify the validation split (train/test must match byte for byte)" {
-        Py (Join-Path $root "scripts\rebuild_validation_split.py") (Join-Path $root "data")
+        Invoke-Python (Join-Path $root "scripts\rebuild_validation_split.py") (Join-Path $root "data")
     }
 
     if ($Full) {
@@ -48,16 +50,16 @@ try {
         $main = "postgresql://legal:legal_local@127.0.0.1:5433/legal_bench"
         Step "Index the benchmark corpus (100-word windows)" {
             $env:BENCH_DATABASE_URL = $main; $env:BENCH_VARIANT = ""
-            Py -m evals.retrieval_benchmark index
+            Invoke-Python -m evals.retrieval_benchmark index
         }
         Step "Log rankings and latencies (validation, test, train, out-of-scope)" {
-            foreach ($split in "validation", "test", "train", "challenge") { Py -m evals.retrieval_benchmark run $split }
+            foreach ($split in "validation", "test", "train", "challenge") { Invoke-Python -m evals.retrieval_benchmark run $split }
         }
         Step "Chunking ablation corpus (one passage per section)" {
             $env:BENCH_DATABASE_URL = "postgresql://legal:legal_local@127.0.0.1:5433/legal_bench_section"
             $env:BENCH_VARIANT = "section"
-            Py -m evals.retrieval_benchmark index
-            foreach ($split in "validation", "test") { Py -m evals.retrieval_benchmark run $split }
+            Invoke-Python -m evals.retrieval_benchmark index
+            foreach ($split in "validation", "test") { Invoke-Python -m evals.retrieval_benchmark run $split }
         }
         $env:BENCH_VARIANT = ""; $env:BENCH_DATABASE_URL = $main
     } else {
@@ -65,23 +67,23 @@ try {
     }
 
     Step "Benchmark summaries (best fixed strategy chosen on validation)" {
-        foreach ($split in "validation", "train", "test") { Py -m evals.retrieval_benchmark summarize $split }
+        foreach ($split in "validation", "train", "test") { Invoke-Python -m evals.retrieval_benchmark summarize $split }
     }
-    Step "Router v2: measured labels, controller comparison, selection on validation" { Py -m evals.routing select all }
-    Step "Router v2: frozen configuration scored once on test" { Py -m evals.routing final }
+    Step "Router v2: measured labels, controller comparison, selection on validation" { Invoke-Python -m evals.routing select all }
+    Step "Router v2: frozen configuration scored once on test" { Invoke-Python -m evals.routing final }
     Step "Router snapshots (v1 and v2 reproduce 1,000 recorded predictions)" {
-        Py -m evals.verify_router record
-        Py -m evals.verify_router
+        Invoke-Python -m evals.verify_router record
+        Invoke-Python -m evals.verify_router
     }
     Step "Evidence threshold, abstention and escalation" {
-        Py -m evals.adaptive tune
-        Py -m evals.adaptive final
+        Invoke-Python -m evals.adaptive tune
+        Invoke-Python -m evals.adaptive final
     }
     Step "Ablations and figures" {
-        Py -m evals.ablations
-        Py -m evals.figures
+        Invoke-Python -m evals.ablations
+        Invoke-Python -m evals.figures
     }
-    Step "Unit tests" { Py -m unittest discover -s tests/unit }
+    Step "Unit tests" { Invoke-Python -m unittest discover -s tests/unit }
     Write-Host "`nDone. Results: rag-service\evals\results\  Figures: docs\figures\" -ForegroundColor Green
 } finally {
     Pop-Location
