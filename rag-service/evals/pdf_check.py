@@ -9,7 +9,8 @@ There is no gold label here, so relevance is judged by hand on a pooled, blinded
              strategy's top 5 passages, shuffled so the judge cannot tell which system found them.
     retime - re-measure latencies on an idle machine; rankings must match the log exactly.
     score  - after the sheet is filled (Y relevant, P partly, N not), score every strategy, router v2
-             and the full adaptive loop (threshold 0.87 with escalation).
+             and the full adaptive loop (threshold 0.87 with escalation). The sheet quotes the PDFs,
+             so it is git-ignored; score copies the labels without the text to pdf_check_labels.csv.
 
 Before judgments exist, `score` reports a proxy: whether a top-5 passage comes from the page the
 question was drafted from.
@@ -33,7 +34,10 @@ from evals.retrieval_benchmark import ROUTES, SEED
 SERVICE = Path(__file__).resolve().parents[1]
 DATA = SERVICE.parent / "data"
 QUESTIONS = DATA / "pdf_check_questions.csv"
-SHEET = DATA / "review" / "pdf_check_judgments.csv"
+# The sheet quotes the uploaded PDFs (possibly copyrighted), so it stays local and git-ignored;
+# score() writes the text-free labels file that is committed.
+SHEET = DATA / "review" / "private" / "pdf_check_judgments.csv"
+LABELS = DATA / "review" / "pdf_check_labels.csv"
 RESULTS = SERVICE / "evals" / "results" / "pdf_check"
 LOG = RESULTS / "rankings.jsonl"
 CANDIDATES, POOL_DEPTH, K = 16, 5, 5
@@ -159,14 +163,23 @@ def score():
         where = dict(db.execute("SELECT p.id, s.title || '|' || s.section FROM legal_passages p "
                                 "JOIN legal_sections s ON p.section_id = s.id").fetchall())
     judged = {}
-    if SHEET.exists():
-        with SHEET.open(encoding="utf-8-sig") as f:
+    source = SHEET if SHEET.exists() else LABELS
+    if source.exists():
+        with source.open(encoding="utf-8-sig") as f:
             for r in csv.DictReader(f):
                 v = r["relevant"].strip().upper()[:1]
                 if v:
                     if v not in GAIN:
                         sys.exit(f"judge_no {r['judge_no']}: use Y, P or N (got {r['relevant']!r})")
                     judged[(r["query_id"], int(r["passage_id"]))] = GAIN[v]
+    if source == SHEET and judged:
+        with SHEET.open(encoding="utf-8-sig") as f:
+            labelled = [{k: r[k] for k in ("judge_no", "query_id", "passage_id", "document", "page", "relevant", "note")}
+                        for r in csv.DictReader(f)]
+        with LABELS.open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=list(labelled[0]))
+            w.writeheader()
+            w.writerows(labelled)
     complete = all((e["query_id"], pid) in judged for e in entries for s in ROUTES
                    for pid, _, _ in e["strategies"][s]["ranked"][:POOL_DEPTH])
 
