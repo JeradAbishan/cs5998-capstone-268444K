@@ -201,6 +201,8 @@ npm run dev                           # http://localhost:5173
 
 Upload PDFs on the Documents page, review the extracted text, select **Index document**, then ask questions in the chat. The answer panel shows the chosen strategy, each strategy's expected relevance and the cited passages. API docs: http://localhost:8000/docs.
 
+**One-command demo.** After the one-time setup above, `powershell -ExecutionPolicy Bypass -File scripts\demo.ps1` starts the database, opens the API and the web app in their own windows (close them to stop), serves a production build of the web app, and warms up the models so that the first question answers in about a second.
+
 **Tests**
 
 ```powershell
