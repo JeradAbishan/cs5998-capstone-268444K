@@ -1,0 +1,40 @@
+{
+  "questions": 15,
+  "judgments_complete": false,
+  "judged_passages": 0,
+  "route_counts": {
+    "BM25": 2,
+    "Dense": 13,
+    "Hybrid": 0,
+    "Hierarchical": 0
+  },
+  "systems": {
+    "BM25": {
+      "page_hit": 0.933,
+      "median_ms": 2606.0
+    },
+    "Dense": {
+      "page_hit": 0.933,
+      "median_ms": 2540.4
+    },
+    "Hybrid": {
+      "page_hit": 0.933,
+      "median_ms": 2837.2
+    },
+    "Hierarchical": {
+      "page_hit": 0.867,
+      "median_ms": 2414.3
+    },
+    "Router v2": {
+      "page_hit": 0.933,
+      "median_ms": 2713.9
+    }
+  },
+  "adaptive_loop": {
+    "threshold": 0.87,
+    "answer_rate": 0.867,
+    "escalation_rate": 0.133,
+    "median_ms": 2792.2
+  },
+  "note": "page_hit: a top-5 passage comes from the page the question was drafted from (proxy). p_at_5 / top1_relevant / ndcg_at_5 use the pooled hand judgments (Y=1, P=0.5)."
+}
