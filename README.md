@@ -70,6 +70,14 @@ The evidence threshold of 0.87 was tuned on validation by Youden's J (AUC 0.775)
 
 The claim-level citation audit is a blinded sheet labelled by hand: [data/review/citation_audit.csv](data/review/citation_audit.csv).
 
+### 5. Real-document check (15 questions, two uploaded PDFs)
+
+The benchmark corpus is made of short Q&A records. To test real documents, 15 questions were asked over the 58 pages (328 passages) of two family-law PDFs indexed through the app ([rag-service/evals/pdf_check.py](rag-service/evals/pdf_check.py)). Relevance is judged by hand on a blinded pool made of each strategy's top 5 passages. The PDFs and the passage text are not committed, for copyright reasons; only the labels are ([data/review/pdf_check_labels.csv](data/review/pdf_check_labels.csv)).
+
+- **Page proxy (before judgments):** every strategy except Hierarchical put the page each question was drafted from in its top 5 for 14 of 15 questions; Hierarchical managed 13.
+- **Same top passage:** on this small collection all four strategies return the same top passage for 10 of 15 questions, so routing matters much less than on the 10,026-passage benchmark.
+- **Abstentions:** with the 0.87 threshold the system would answer 13 of 15 questions. It would abstain on the protection-order question (top score 0.84) and the adoption-age question (0.45).
+
 ### Figures
 
 All figures are generated from the saved results by [rag-service/evals/figures.py](rag-service/evals/figures.py).
