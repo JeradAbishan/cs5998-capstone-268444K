@@ -1,0 +1,91 @@
+{
+  "citation": {
+    "n": 30,
+    "agreement": 0.933,
+    "kappa": 0.762,
+    "weighted_kappa": 0.762,
+    "binary_agreement": 1,
+    "ai_counts": {
+      "Y": 24,
+      "P": 6
+    },
+    "human_counts": {
+      "Y": 26,
+      "P": 4
+    },
+    "confusion": {
+      "AI P / human P": 4,
+      "AI P / human Y": 2,
+      "AI Y / human Y": 24
+    }
+  },
+  "gold": {
+    "n": 30,
+    "agreement": 0.933,
+    "kappa": 0.762,
+    "weighted_kappa": 0.762,
+    "binary_agreement": 1,
+    "ai_counts": {
+      "P": 4,
+      "Y": 26
+    },
+    "human_counts": {
+      "P": 6,
+      "Y": 24
+    },
+    "confusion": {
+      "AI P / human P": 4,
+      "AI Y / human P": 2,
+      "AI Y / human Y": 24
+    }
+  },
+  "pdf": {
+    "n": 30,
+    "agreement": 0.9,
+    "kappa": 0.846,
+    "weighted_kappa": 0.888,
+    "binary_agreement": 0.9,
+    "ai_counts": {
+      "N": 15,
+      "Y": 8,
+      "P": 7
+    },
+    "human_counts": {
+      "P": 10,
+      "Y": 8,
+      "N": 12
+    },
+    "confusion": {
+      "AI N / human N": 12,
+      "AI N / human P": 3,
+      "AI P / human P": 7,
+      "AI Y / human Y": 8
+    }
+  },
+  "all": {
+    "n": 90,
+    "agreement": 0.922,
+    "kappa": 0.851,
+    "weighted_kappa": 0.891,
+    "binary_agreement": 0.967,
+    "ai_counts": {
+      "Y": 58,
+      "P": 17,
+      "N": 15
+    },
+    "human_counts": {
+      "Y": 58,
+      "P": 20,
+      "N": 12
+    },
+    "confusion": {
+      "AI N / human N": 12,
+      "AI N / human P": 3,
+      "AI P / human P": 15,
+      "AI P / human Y": 2,
+      "AI Y / human P": 2,
+      "AI Y / human Y": 56
+    }
+  },
+  "note": "Labels on the common Y/P/N scale (citation S->Y, U->N). Kappa corrects agreement for chance; with skewed label shares it can be low even when agreement is high, so both are reported. 'binary' merges P into Y (any support vs none)."
+}

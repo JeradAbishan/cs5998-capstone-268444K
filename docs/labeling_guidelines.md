@@ -15,6 +15,9 @@ not being judged. If unsure, choose the middle label and write a short note.
 - **Human labels (sample).** The student labelled a seeded random sample of 30 rows per sheet
   (seed 42; 90 rows; `data/review/human_sample_manifest.csv`) without seeing the AI labels.
   Agreement between the two (percent agreement and Cohen's kappa) is reported with the results.
+  The student decided every mark; an AI tool was used only to polish the English of the
+  optional notes. The marks and notes, without document text, are in
+  `data/review/human_sample_labels.csv` (collected on 20 December 2026).
 
 ## A. Citation check (`citation_audit.csv`, 87 claims)
 

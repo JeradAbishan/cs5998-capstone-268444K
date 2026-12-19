@@ -68,7 +68,7 @@ The evidence threshold of 0.87 was tuned on validation by Youden's J (AUC 0.775)
 | Mean tokens (input / output) | 657 / 132 | 658 / 141 |
 | Generator failures (fallback used) | 0 | 0 |
 
-The claim-level citation audit is a blinded sheet labelled by hand: [data/review/citation_audit.csv](data/review/citation_audit.csv).
+The claim-level citation audit is a blinded sheet ([data/review/citation_audit.csv](data/review/citation_audit.csv)); section 6 explains how it was labelled and checked.
 
 ### 5. Real-document check (15 questions, two uploaded PDFs)
 
@@ -77,6 +77,19 @@ The benchmark corpus is made of short Q&A records. To test real documents, 15 qu
 - **Page proxy (before judgments):** every strategy except Hierarchical put the page each question was drafted from in its top 5 for 14 of 15 questions; Hierarchical managed 13.
 - **Same top passage:** on this small collection all four strategies return the same top passage for 10 of 15 questions, so routing matters much less than on the 10,026-passage benchmark.
 - **Abstentions:** with the 0.87 threshold the system would answer 13 of 15 questions. It would abstain on the protection-order question (top score 0.84) and the adoption-age question (0.45).
+
+### 6. Review labels: an AI judge checked against a blinded human sample
+
+Three review sheets were labelled in full by Claude (Anthropic), acting as an LLM judge under [docs/labeling_guidelines.md](docs/labeling_guidelines.md). The sheets cover 87 citation claims, 200 gold answers and 121 PDF passages. Claude belongs to a different model family from the Gemini generator, and its labels were committed before any human label was seen ([data/review/ai_labels/](data/review/ai_labels/)). The student then marked a seeded random sample of 30 rows per sheet without seeing the AI labels ([data/review/human_sample_labels.csv](data/review/human_sample_labels.csv)).
+
+| Sheet | Rows compared | Agreement | Cohen's κ | Agreement on any support vs none |
+| --- | --- | --- | --- | --- |
+| Citation claims (supported / partly / unsupported) | 30 | 93.3% | 0.76 | 100% |
+| Gold answers (yes / partly / no) | 30 | 93.3% | 0.76 | 100% |
+| PDF passages (yes / partly / no) | 30 | 90.0% | 0.85 | 90.0% |
+| All three | 90 | 92.2% | 0.85 | 96.7% |
+
+All 7 disagreements are one step apart on the scale; none sets "yes" against "no". The AI was stricter than the student on 2 citation claims and 3 PDF passages, and more lenient on 2 gold answers. Neither the AI nor the student marked any sampled citation claim unsupported. Overall κ = 0.85 is "almost perfect" agreement on the Landis–Koch scale, and 0.76 is "substantial". Source: [agreement.json](rag-service/evals/results/review/agreement.json).
 
 ### Figures
 
@@ -199,11 +212,11 @@ digram/        system architecture diagrams
 
 - **Small evaluation sets.** Test has 100 questions from 25 scenarios, so confidence intervals are wide; the relevance loss on test is not statistically distinguishable from zero.
 - **Benchmark corpus.** The benchmark corpus is the Q&A dataset's own answers, not full statutes or case law. Each record is short, which makes hierarchical search cheaper than it would be on long documents.
-- **Gold labels.** Gold evidence comes from the dataset; a sample is being verified by hand ([data/review/gold_evidence_review.csv](data/review/gold_evidence_review.csv)).
+- **Gold labels.** Gold evidence comes from the dataset. The AI judge found that 180 of the 200 validation and test gold answers answer their question and 20 do so only partly; none fails. The student's blinded sample agreed on 28 of 30 ([data/review/gold_evidence_review.csv](data/review/gold_evidence_review.csv), section 6).
 - **Shortcut risk.** Question length is the router's strongest feature, which may not transfer to differently written questions.
 - **Latency.** All latencies are from one CPU-only laptop.
 - **Not legal advice.** Outputs are informational only.
 
 ## Use of AI tools
 
-Development was assisted by an AI coding agent (Claude Code, Anthropic) for code, evaluation scripts and documentation drafts. The student set the research question, directed and reviewed the work, approved the out-of-scope questions, and labels the review sheets by hand. Gemini is used only inside the system, as the answer generator described above.
+Development was assisted by an AI coding agent (Claude Code, Anthropic) for code, evaluation scripts and documentation drafts. Claude also labelled the three review sheets as an LLM judge. The student checked those labels by marking a blinded random sample of 90 rows; an AI tool was used only to polish the English of the student's optional notes on that sample (section 6). The student set the research question, directed and reviewed the work, and approved the out-of-scope and real-document questions that Claude drafted. Gemini is used only inside the system, as the answer generator described above.

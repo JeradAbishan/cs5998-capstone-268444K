@@ -1,0 +1,91 @@
+sample_no,sheet,row,human_mark,note
+1,citation,82,Y,
+2,citation,15,Y,
+3,citation,4,Y,
+4,citation,36,Y,
+5,citation,32,Y,
+6,citation,29,P,The passage treats two years of care and the welfare assessment as separate steps.
+7,citation,18,P,It says to check rights and custody orders together. It does not say the order itself proves those rights.
+8,citation,14,Y,
+9,citation,70,Y,
+10,citation,12,Y,
+11,citation,76,Y,
+12,citation,55,Y,
+13,citation,5,Y,
+14,citation,85,Y,
+15,citation,78,Y,
+16,citation,28,Y,
+17,citation,30,Y,
+18,citation,65,Y,
+19,citation,74,Y,
+20,citation,26,Y,
+21,citation,54,Y,
+22,citation,87,P,The passage lists rights and orders to check. It leaves unclear how the order proves parental rights.
+23,citation,58,Y,
+24,citation,84,Y,
+25,citation,52,Y,
+26,citation,56,P,The court application covers custody orders. The passage only mentions checking for an access order and says nothing about a holiday.
+27,citation,1,Y,
+28,citation,49,Y,
+29,citation,63,Y,
+30,citation,11,Y,
+31,gold,179,P,The answer repeats the word “vested” and focuses on eviction. It leaves the meaning of vesting unclear.
+32,gold,109,Y,
+33,gold,88,Y,
+34,gold,72,Y,
+35,gold,40,Y,
+36,gold,56,Y,
+37,gold,87,Y,
+38,gold,27,Y,
+39,gold,24,P,It names the Act and gives examples of formalities without identifying where in the Act to find them.
+40,gold,98,Y,
+41,gold,25,Y,
+42,gold,92,Y,
+43,gold,89,Y,
+44,gold,155,Y,
+45,gold,68,Y,
+46,gold,12,Y,
+47,gold,118,Y,
+48,gold,138,Y,
+49,gold,32,Y,
+50,gold,97,Y,
+51,gold,21,Y,
+52,gold,142,P,It cites section 21 but gives neither a subsection nor a place to deposit rent.
+53,gold,76,Y,
+54,gold,161,P,It covers all three steps and names the ordinances but gives no specific provisions to consult.
+55,gold,159,Y,
+56,gold,93,P,The answer lists rescission as a remedy without explaining what it does to the sale.
+57,gold,148,Y,
+58,gold,50,P,It explains how a claim to light can fail but leaves the meaning of the term unclear.
+59,gold,18,Y,
+60,gold,185,Y,
+61,pdf,85,P,It discusses registration as proof of marriage but leaves the effect of missing acknowledgement unresolved.
+62,pdf,30,Y,
+63,pdf,99,Y,
+64,pdf,38,N,
+65,pdf,11,P,The excerpt ends before the three categories are listed. The earlier half share concerns inheritance.
+66,pdf,110,Y,
+67,pdf,120,Y,
+68,pdf,111,N,
+69,pdf,13,P,It identifies the law governing marital property but gives no definition or share for Thediathetam.
+70,pdf,49,Y,
+71,pdf,36,N,
+72,pdf,59,P,It points to the Muslim Marriage and Divorce Act but gives neither the limit nor the notice requirement.
+73,pdf,82,N,
+74,pdf,107,N,
+75,pdf,47,N,
+76,pdf,21,N,
+77,pdf,48,N,
+78,pdf,46,N,
+79,pdf,27,P,It explains when a marriage is presumed to be Diga. It gives no inheritance rule.
+80,pdf,86,P,It identifies section 40 and the procedure for a death-bed marriage. The effect of missing acknowledgement is absent.
+81,pdf,35,N,
+82,pdf,90,P,The ban covers the wife’s lifetime. The excerpt cuts off before it explains the exception.
+83,pdf,88,P,The common-law rule mentions a wife’s sister but leaves the position after the wife’s death unclear.
+84,pdf,83,N,
+85,pdf,10,Y,
+86,pdf,78,Y,
+87,pdf,109,N,
+88,pdf,22,Y,
+89,pdf,69,P,It weighs evidence of marriage without saying whether habit and repute alone create one.
+90,pdf,32,P,It identifies the Act and starts describing interim orders. The duration of a protection order is missing.

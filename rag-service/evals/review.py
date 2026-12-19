@@ -10,7 +10,7 @@ student labelled a seeded random sample of 30 rows per sheet without seeing the 
 agreement between the two shows how far the AI labels can be trusted.
 
     python -m evals.review sample      # draw the sample; write the manifest and the student's workbook
-    python -m evals.review collect     # copy the student's marks, without document text, to a CSV
+    python -m evals.review collect [workbook]  # copy the student's marks, without document text, to a CSV
     python -m evals.review agreement   # AI vs student agreement (percent and Cohen's kappa)
     python -m evals.review rates       # citation support, gold validity and robustness, from the AI labels
 
@@ -180,11 +180,13 @@ def build_workbook(items):
     wb.save(WORKBOOK)
 
 
-def collect():
-    """Copy the student's marks (and notes) out of the private workbook into a text-free CSV."""
+def collect(path=None):
+    """Copy the student's marks (and notes) out of the private workbook into a text-free CSV.
+
+    `path` is the filled-in workbook if it was saved under another name; by default, the one `sample` wrote."""
     from openpyxl import load_workbook
 
-    ws = load_workbook(WORKBOOK, read_only=True)["Your sample"]
+    ws = load_workbook(Path(path) if path else WORKBOOK, read_only=True)["Your sample"]
     manifest = {int(m["sample_no"]): m for m in read(MANIFEST)}
     out = []
     for no, task, _, _, _, _, mark, note, ref in ws.iter_rows(min_row=2, values_only=True):
@@ -299,4 +301,4 @@ if __name__ == "__main__":
     command = sys.argv[1] if len(sys.argv) > 1 else ""
     if command not in commands:
         sys.exit(f"usage: python -m evals.review {{{'|'.join(commands)}}}")
-    commands[command]()
+    commands[command](*sys.argv[2:])
