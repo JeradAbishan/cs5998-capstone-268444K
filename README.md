@@ -75,7 +75,7 @@ The claim rows come from a blinded citation audit ([data/review/citation_audit.c
 
 ### 5. Real-document check (15 questions, two uploaded PDFs)
 
-The benchmark corpus is made of short Q&A records. To test real documents, 15 questions were asked over the 58 pages (328 passages) of two family-law PDFs indexed through the app ([rag-service/evals/pdf_check.py](rag-service/evals/pdf_check.py)). Relevance was labelled on a blinded pool of 121 passages, made of each strategy's top 5 (section 6 explains the labelling). The PDFs and the passage text are not committed, for copyright reasons; only the labels are ([data/review/ai_labels/pdf.csv](data/review/ai_labels/pdf.csv)).
+The benchmark corpus is made of short Q&A records. To test real documents, 15 questions were asked over the 58 pages (328 passages) of two family-law PDFs indexed through the app ([rag-service/evals/pdf_check.py](rag-service/evals/pdf_check.py)). Relevance was labelled on a blinded pool of 121 passages, made of each strategy's top 5 (section 6 explains the labelling). For copyright reasons the PDFs are not in the repository, and passage text from them, which one early commit contained, has been removed; only the labels are published ([data/review/ai_labels/pdf.csv](data/review/ai_labels/pdf.csv)).
 
 | | BM25 | Dense | Hybrid | Hierarchical | Router v2 |
 | --- | --- | --- | --- | --- | --- |
