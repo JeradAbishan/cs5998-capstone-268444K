@@ -86,5 +86,65 @@
       },
       "median_ms": 2732.2
     }
+  },
+  "complete_loop_vs_fixed_hybrid": {
+    "validation": {
+      "fixed_hybrid": {
+        "threshold": 0.8704,
+        "escalate": true,
+        "questions": 100,
+        "answer_rate": 0.55,
+        "escalation_rate": 0.45,
+        "supported_answer_rate": 0.44,
+        "unsupported_among_answered": 0.2,
+        "ndcg": 0.6254,
+        "median_ms": 2242.2,
+        "p95_ms": 3159.2
+      },
+      "router_v2_median_ms_with_routing": 2204.5,
+      "fixed_hybrid_median_ms": 2242.2,
+      "latency_reduction": 0.017,
+      "ndcg_delta": 0.0159,
+      "ndcg_delta_ci95_scenario_bootstrap": [
+        -0.001,
+        0.04
+      ]
+    },
+    "test": {
+      "fixed_hybrid": {
+        "threshold": 0.8704,
+        "escalate": true,
+        "questions": 100,
+        "answer_rate": 0.6,
+        "escalation_rate": 0.4,
+        "supported_answer_rate": 0.49,
+        "unsupported_among_answered": 0.183,
+        "ndcg": 0.7071,
+        "median_ms": 2016.1,
+        "p95_ms": 2753.1
+      },
+      "router_v2_median_ms_with_routing": 1733.7,
+      "fixed_hybrid_median_ms": 2016.1,
+      "latency_reduction": 0.14,
+      "ndcg_delta": -0.0103,
+      "ndcg_delta_ci95_scenario_bootstrap": [
+        -0.034,
+        0.006
+      ]
+    },
+    "out_of_scope": {
+      "threshold": 0.8704,
+      "escalate": true,
+      "questions": 20,
+      "abstention_rate": 0.9,
+      "false_answer_rate": 0.1,
+      "abstention_by_category": {
+        "non-legal": 1,
+        "other Sri Lankan law": 0.8,
+        "foreign family/property law": 0.8,
+        "in-domain, not in corpus": 1
+      },
+      "median_ms": 2373.9
+    }
   }
 }

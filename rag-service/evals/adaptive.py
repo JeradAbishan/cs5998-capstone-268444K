@@ -91,6 +91,27 @@ def evaluate(entries, routes, threshold, escalate=True):
                 median_ms=round(median(ms), 1), p95_ms=round(ms[int(np.ceil(0.95 * len(ms))) - 1], 1))
 
 
+def against_fixed_hybrid(entries, routes, threshold):
+    """Router v2 and fixed Hybrid in the same loop (threshold, one escalation), so that latency
+    includes every second search. Router v2 is charged its median single-threaded routing time."""
+    from evals.retrieval_benchmark import cluster_bootstrap
+
+    routing = json.loads((RESULTS / "ablations" / "summary.json").read_text(encoding="utf-8"))["test"]["routing_overhead"]["routing_ms_median"]
+    groups, rows = duplicate_groups(), []
+    for e in entries:
+        gold, row = groups[e["meta"]["source_id"]], dict(scenario_id=e["meta"]["scenario_id"])
+        for name, first in (("v2", routes[e["query_id"]]), ("hybrid", "Hybrid")):
+            r = replay(e, first, threshold)
+            row[f"{name}_ndcg"], row[f"{name}_ms"] = score(r["shown"][:K], gold)["ndcg"], r["ms"] + (routing if name == "v2" else 0)
+        rows.append(row)
+    v2_ms, hybrid_ms = (float(median(r[f"{n}_ms"] for r in rows)) for n in ("v2", "hybrid"))
+    return dict(fixed_hybrid=evaluate(entries, {e["query_id"]: "Hybrid" for e in entries}, threshold),
+                router_v2_median_ms_with_routing=round(v2_ms, 1), fixed_hybrid_median_ms=round(hybrid_ms, 1),
+                latency_reduction=round(1 - v2_ms / hybrid_ms, 3),
+                ndcg_delta=round(mean(r["v2_ndcg"] - r["hybrid_ndcg"] for r in rows), 4),
+                ndcg_delta_ci95_scenario_bootstrap=cluster_bootstrap(rows, lambda r: r["v2_ndcg"] - r["hybrid_ndcg"]))
+
+
 def evaluate_out_of_scope(entries, routes, threshold, escalate=True):
     """Out-of-scope questions: every answer is a false answer, every abstention is correct."""
     out = [replay(e, routes[e["query_id"]], threshold, escalate) for e in entries]
@@ -172,7 +193,11 @@ def final():
                       without_escalation=dict(answerable=evaluate(answerable, routes, threshold, False),
                                               out_of_scope=evaluate_out_of_scope(oos, routes, threshold, False))),
                   milestone2_threshold_0_5=dict(answerable=evaluate(answerable, routes, 0.5),
-                                                out_of_scope=evaluate_out_of_scope(oos, routes, 0.5)))
+                                                out_of_scope=evaluate_out_of_scope(oos, routes, 0.5)),
+                  complete_loop_vs_fixed_hybrid={split: against_fixed_hybrid(entries, recorded, threshold)
+                                                 for split, entries in (("validation", logs("validation")), ("test", answerable))})
+    result["complete_loop_vs_fixed_hybrid"]["out_of_scope"] = evaluate_out_of_scope(
+        oos, {e["query_id"]: "Hybrid" for e in oos}, threshold)
     (OUT / "test_results.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
     print(json.dumps(result, indent=2))
 

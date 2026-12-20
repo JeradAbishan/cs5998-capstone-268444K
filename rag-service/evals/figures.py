@@ -58,8 +58,8 @@ def point(ax, x, y, label, color, marker="o", dx=12, dy=0.004, size=60, hollow=F
 
 
 # Label offsets (ms, nDCG) chosen so labels never overlap marks or each other.
-OFFSETS_VAL = {"Dense": (-30, -0.018), "Router v1": (15, 0.005), "BM25": (15, 0.005), "Hybrid": (15, 0.005),
-               "Hierarchical": (15, 0.005), "Rule-based": (15, -0.016), "Oracle": (15, 0.004)}
+OFFSETS_VAL = {"Dense": (-125, -0.004), "Router v1": (-150, 0.009), "BM25": (25, -0.014), "Hybrid": (15, 0.008),
+               "Hierarchical": (-60, -0.02), "Rule-based": (20, -0.004), "Oracle": (15, 0.004)}
 OFFSETS_TEST = {"Router v2": (20, 0.006), "Rule-based": (15, 0.006), "Dense": (-20, -0.018)}
 
 
@@ -85,7 +85,7 @@ def tradeoff_validation():
           dx=OFFSETS_VAL["Rule-based"][0], dy=OFFSETS_VAL["Rule-based"][1])
     v2 = config["router_v2"]
     point(ax, float(v2["median_ms"]), float(v2["ndcg"]), f"Router v2 (λ={float(v2['decision_lam']):g}, chosen)",
-          COLOR["Router v2"], marker="*", size=200, dx=-330, dy=0.012)
+          COLOR["Router v2"], marker="*", size=200, dx=-500, dy=0.011)
     oracle = (np.median([r[f"{r['oracle']}_ms"] for r in rows]), np.mean([r[f"{r['oracle']}_ndcg"] for r in rows]))
     point(ax, *oracle, "Oracle", COLOR["Oracle"], marker="P")
     ax.set(xlabel="Median retrieval latency (ms)", ylabel="Mean nDCG@10", xlim=(400, 2200), ylim=(0.38, 0.70),
@@ -110,7 +110,7 @@ def tradeoff_test():
               size=200 if key == "Router v2" else 60, dx=dx, dy=dy)
     single = read_json(RESULTS / "ablations" / "summary.json")["test"]["routing_overhead"]
     point(ax, single["router_v2_median_ms"], float(rows["Router v2"]["ndcg"]), "Router v2, single-threaded routing",
-          COLOR["Router v2"], marker="*", size=200, hollow=True, dx=-300, dy=0.012)
+          COLOR["Router v2"], marker="*", size=200, hollow=True, dx=-480, dy=0.012)
     ax.set(xlabel="Median retrieval latency (ms)", ylabel="Mean nDCG@10", xlim=(400, 2000), ylim=(0.48, 0.76),
            title="Test (frozen configuration): relevance vs latency")
     save(fig, "tradeoff_test.png")

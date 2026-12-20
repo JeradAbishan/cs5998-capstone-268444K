@@ -29,8 +29,8 @@ The best fixed strategy was chosen on validation: Hybrid. Relevance uses duplica
 | Oracle (best strategy per question) | 0.738 | 720 | 1609 | −0.030 | 60% |
 
 **Reading the result:**
-- **Latency target met.** Router v2 is 23.4% faster than Hybrid at the median. The frozen run's routing step was multi-threaded; run single-threaded it takes 33 ms instead of about 190 ms, which makes the router **34.7% faster** with identical decisions.
-- **Relevance target narrowly missed.** The nDCG@10 loss is 0.034 against a limit of 0.02. The 95% scenario-bootstrap CI for the difference is −0.082 to +0.002, so it includes zero. On validation the same configuration lost only 0.007 while being 27% faster.
+- **Latency target met for the first search.** Router v2 is 23.4% faster than Hybrid at the median. The frozen run's routing step was multi-threaded; run single-threaded it takes 33 ms instead of about 190 ms, which makes the router **34.7% faster** with identical decisions.
+- **Relevance target missed.** The nDCG@10 loss is 0.034 against a limit of 0.02. The 95% scenario-bootstrap CI for the difference is −0.082 to +0.002, so it includes zero. On validation the same configuration lost only 0.007 while being 27% faster.
 - **Measured labels help.** Router v2 cuts router v1's loss from 0.090 to 0.034. Router v1 was trained on rubric labels that matched the best strategy for only 27% of questions.
 - **Headroom remains.** The oracle beats Hybrid on relevance (0.738) and speed (720 ms), so better per-question choices are possible in principle.
 
@@ -48,12 +48,14 @@ The evidence threshold of 0.87 was tuned on validation by Youden's J (AUC 0.775)
 
 "Unsupported among answered" means the system answered but the gold passage was not in its top-5 evidence. Latencies in this table exclude the routing step (33 ms median). Escalation raises nDCG by 0.024 at a cost of about 560 ms. The tuned threshold cuts unsupported answers by about a third and abstains on 90% of out-of-scope questions. The cost is answering fewer in-scope questions.
 
+**Complete loop against fixed Hybrid.** The savings in section 1 cover the first search only. With the evidence check, retries and routing counted, router v2's median on test is 1,734 ms against 2,016 ms for Hybrid in the same loop: 14% faster, just under the 15% target. Its nDCG@10 is 0.697 against 0.707, a loss of 0.010 (95% CI −0.034 to +0.006), inside the 0.02 limit. On validation the saving is only 2% (2,205 ms against 2,242 ms), with router v2 0.016 more relevant. Source: [test_results.json](rag-service/evals/results/adaptive/test_results.json).
+
 ### 3. Ablations (test)
 
 | Ablation | Result |
 | --- | --- |
-| Cross-encoder reranker removed | nDCG@10 falls for every strategy: BM25 −0.046, Dense −0.082, Hybrid −0.044, Hierarchical −0.015, router v2 −0.062. Median latency falls by about 0.4–1.1 s |
-| One passage per section instead of 100-word windows | Router v2 nDCG@10 0.700 vs 0.673, but 400–620 ms slower per strategy because longer passages cost more to rerank |
+| Cross-encoder reranker removed | nDCG@10 falls for every strategy: BM25 −0.046, Dense −0.082, Hybrid −0.044, Hierarchical −0.015, router v2 −0.062. Median latency falls by about 0.4–0.9 s |
+| One passage per section instead of 100-word windows | Router v2 nDCG@10 0.700 vs 0.673, but 620 ms slower because longer passages cost more to rerank. BM25, Dense and Hybrid are 410–620 ms slower; Hierarchical is 130 ms faster |
 | Escalation removed | See table 2: −0.024 nDCG@10, about 560 ms faster |
 | Routing overhead | 33 ms median per question (single-threaded random forest) |
 
@@ -118,7 +120,7 @@ All figures are generated from the saved results by [rag-service/evals/figures.p
 
 ## Correction to the Milestone 2 results
 
-The Milestone 2 benchmark indexed source records as `L733.1`, while the split files use zero-padded IDs (`L0733.1`). Gold passages from source lines 1–999 could never match, so 24 of the 100 test questions were scored as misses by every strategy. This understated every relevance figure; for example, Hybrid's test nDCG@10 was reported as 0.526, and the corrected value is 0.707. The defect was fixed in `298c4b2`, together with a unit test that fails on the old code. The original files are kept unchanged in [rag-service/evals/results/m2_snapshot/](rag-service/evals/results/m2_snapshot/).
+The Milestone 2 benchmark indexed source records as `L733.1`, while the split files use zero-padded IDs (`L0733.1`). Gold passages from source lines 1–999 could never match, so 24 of the 100 test questions were scored as misses by every strategy. This understated every relevance figure; for example, Hybrid's test nDCG@10 was reported as 0.526. With the IDs corrected it is 0.677, and 0.707 with the duplicate-aware gold introduced afterwards. The defect was fixed in `298c4b2`, together with a unit test that fails on the old code. The original files are kept unchanged in [rag-service/evals/results/m2_snapshot/](rag-service/evals/results/m2_snapshot/).
 
 ## Data
 
@@ -134,7 +136,7 @@ The Milestone 2 benchmark indexed source records as `L733.1`, while the split fi
 | Solved by our logic | Query routing (a learned expected-relevance model), four retrieval strategies (BM25 in SQL, pgvector dense search, reciprocal rank fusion, section-to-passage hierarchical search), cross-encoder reranking, the evidence threshold, one-step escalation, abstention and citation validation |
 | Solved by the LLM | Writing the final answer from at most five supplied passages that passed the evidence check, with passage IDs on every claim |
 | Model | Google Gemini `gemini-3.1-flash-lite` through LangChain structured output |
-| Cost | Free tier (US$0). About 660 input and 130 output tokens per answered question |
+| Cost | Free tier (US$0). About 660 input and 130 output tokens per answered question, roughly US$0.36 per 1,000 answers at paid-tier list prices (December 2026) |
 | Dependency risk | External API availability, rate limits and model changes. Question text and excerpts are sent to Google |
 | Hallucination control | Claims citing passages that were not supplied are rejected. An empty claim list triggers escalation, then abstention. Measured by the citation audit above |
 | Fallback | If generation fails (outage, 503, timeout, quota or missing key), the API returns the retrieved passages with citations and `fallback=true` instead of an error |
@@ -150,7 +152,7 @@ The Milestone 2 benchmark indexed source records as `L733.1`, while the split fi
 
 ## Reproduce the results
 
-One command recomputes every table and figure from the committed ranking logs. It takes about 45 minutes, mostly the router cross-validation; relevance numbers reproduce exactly, and only router v2's own routing time is re-timed.
+One command recomputes the retrieval, routing, threshold and ablation results from the committed ranking logs. The generated answers and the PDF check are not re-run, because they need a Gemini key and the uploaded documents; their saved outputs are committed. It takes about 45 minutes, mostly the router cross-validation; relevance numbers reproduce exactly, and only router v2's own routing time is re-timed.
 
 ```powershell
 # Windows (run from the repository root)
