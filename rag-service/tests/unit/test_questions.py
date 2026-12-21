@@ -18,8 +18,10 @@ class QuestionTests(unittest.TestCase):
         store.search.return_value = [dict(id=7, title="Act", section="Page 1", body="Relevant text")]
         with patch("app.services.questions.rerank", side_effect=lambda q, rows: [dict(r, score=0.9) for r in rows]), \
              patch("app.services.questions.generate", side_effect=RuntimeError("503 UNAVAILABLE")), \
-             patch("app.services.questions.encoder.embed", return_value=[[0.0]]):
+             patch("app.services.questions.encoder.embed", return_value=[[0.0]]), \
+             self.assertLogs("app.services.questions", level="ERROR") as logs:
             result = ask("Which rules apply?", store, 0.5)
+        self.assertIn("extractive fallback", logs.output[0])
         self.assertTrue(result["fallback"])
         self.assertFalse(result["abstained"])
         self.assertIn("[7]", result["answer"])
