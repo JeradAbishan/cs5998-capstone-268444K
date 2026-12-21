@@ -124,7 +124,7 @@ The Milestone 2 benchmark indexed source records as `L733.1`, while the split fi
 
 ## Data
 
-- **Source:** a question-answer dataset of 4,798 records on Sri Lankan family and property law, created by a fellow student and shared privately. It is not a published dataset; a data card with its provenance and terms of use will be added.
+- **Source:** a question-answer dataset of 4,798 records on Sri Lankan family and property law, created by a fellow student and included here with the creator's permission. It is public on Kaggle as [SL_LAW_QA](https://www.kaggle.com/datasets/mathusigansenthan/sl-law-qa), and [data/data.json](data/data.json) is byte-identical to the published file. The data card [data/DATASET.md](data/DATASET.md) gives its provenance, known issues and terms of use.
 - **Preprocessing:** [notebooks/legal_data_preprocessing.ipynb](notebooks/legal_data_preprocessing.ipynb) recovers the records from a malformed JSON-lines file, profiles duplicates and citation conflicts, and curates 250 scenarios into 1,000 questions.
 - **Splits:** 800 train / 100 validation / 100 test, grouped by scenario so that no scenario crosses splits. Four topics never appear in training: marriage formation and servitudes (validation only), child custody and adoption and residential tenancy (test only). [scripts/rebuild_validation_split.py](scripts/rebuild_validation_split.py) regenerates `validation.csv` and first proves its method by rebuilding `train.csv` and `test.csv` byte for byte.
 - **Out-of-scope set:** [data/challenge.csv](data/challenge.csv) has 30 questions: non-legal, other Sri Lankan law, foreign family/property law, and in-domain questions not covered by the corpus. They are split 10 tuning / 20 held out. The questions were drafted with AI assistance and approved by the student on 12 Dec 2026; authorship is recorded in the file.
@@ -174,7 +174,7 @@ The script creates `rag-service/.venv` from [rag-service/requirements.lock.txt](
 | Dependencies | [rag-service/requirements.txt](rag-service/requirements.txt), exact versions in [requirements.lock.txt](rag-service/requirements.lock.txt), [frontend/package-lock.json](frontend/package-lock.json) |
 | Hardware | [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md): Intel i7-1355U, 13.6 GB RAM, no GPU, Windows 11 |
 | Random seeds | Listed in [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md) (42 for the benchmark and router v2; 2718 for router v1) |
-| Data availability | All source data and splits are committed in [data/](data/) |
+| Data availability | All source data and splits are committed in [data/](data/); the source dataset is also public on [Kaggle](https://www.kaggle.com/datasets/mathusigansenthan/sl-law-qa) ([data card](data/DATASET.md)) |
 | Splits | 800 / 100 / 100 by scenario; out-of-scope 10 tuning / 20 held out |
 | Preprocessing | [notebooks/legal_data_preprocessing.ipynb](notebooks/legal_data_preprocessing.ipynb) |
 | Hyperparameters | [configs/final.json](configs/final.json), checked against the code by a unit test |
