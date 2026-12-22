@@ -3,6 +3,8 @@
 **CS5998 Capstone · MSc Data Science and Artificial Intelligence · University of Moratuwa**
 Abishan Jerad · 268444K
 
+**Demo video (5 minutes):** https://youtu.be/4fdkGDFPf7E
+
 For each legal question, a learned router picks one of four retrieval strategies: BM25, dense, hybrid or hierarchical. The chosen strategy searches the indexed legal documents. A cross-encoder then reranks the candidates and checks whether the evidence is strong enough. If it is weak, the system retries once with an alternative strategy. It generates an answer only from cited passages that pass the check; otherwise it abstains.
 
 **Research question:** can learned routing preserve evidence relevance (nDCG@10) while reducing retrieval latency compared with the strongest fixed retriever?
